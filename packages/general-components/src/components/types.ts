@@ -685,3 +685,9 @@ export interface SocialBarProps extends React.ComponentProps<'div'> {
   githubHref?: string;
   codepenHref?: string;
 }
+
+export type YoutubeOnHoverProps = {
+  video: {
+    id: string;
+  }
+}
