@@ -7,6 +7,9 @@
       "image": {
         "src": "/img/shrines/stargate/207_messageinabottle_03.jpg",
         "alt": "A dark stone ring set against a starry backdrop"
+      },
+      "video": {
+        "id": "bS-4JP9w49Q"
       }
     },
     {
@@ -16,6 +19,9 @@
       "image": {
         "src": "/img/shrines/babylon5/1015747-most-popular-babylon-5-wallpaper-1920x1080-for-android-40.jpg",
         "alt": "A vast space station lit against the dark"
+      },
+      "video": {
+        "id": "nVXCE7bLgbo"
       }
     },
     {
@@ -25,6 +31,9 @@
       "image": {
         "src": "/img/shrines/foreverknight/p388336_b_h10_ab.jpg",
         "alt": "A rain-slicked city street at night"
+      },
+      "video": {
+        "id": "hvmiDMQ7FA8"
       }
     },
     {
@@ -34,6 +43,9 @@
       "image": {
         "src": "/img/shrines/twinpeaks/maxresdefault.jpg",
         "alt": "A red-curtained room lit in low light"
+      },
+      "video": {
+        "id": "rFuKtJjhBCQ"
       }
     },
     {
@@ -43,6 +55,9 @@
       "image": {
         "src": "/img/shrines/sanctuary/sanctuary.jpg",
         "alt": "A gothic sanctuary lit at dusk"
+      },
+      "video": {
+        "id": "oHjQG37T2-o"
       }
     }
   ],
