@@ -124,6 +124,7 @@ export { SidebarOld } from './components/2005/sidebar-old';
 export { ArtGallery } from './components/modern/art-gallery';
 export { ShrineListing } from './components/modern/shrine-listing';
 export { ShrineDetail } from './components/modern/shrine-detail';
+export { CharacterProfileCard } from './components/modern/character-profile-card';
 export { HomeLoadingOverlay } from './components/modern/home-loading-overlay';
 export { default as LoadInCard } from './components/modern/load-in-card';
 export { HomepageNavigation } from './components/modern/homepage-navigation';
@@ -133,7 +134,7 @@ export { ThemeToggle } from './components/modern/theme-toggle';
 export { Breadcrumb } from './components/modern/breadcrumb';
 export { Footer } from './components/modern/footer';
 export { SocialBar } from './components/modern/social-bar';
-
+export { ShrineDetailCharacter } from './components/modern/shrine-detail-character';
 export { ShrineListingCard } from './components/modern/shrine-listing-card';
 export { YoutubeOnHover } from './components/atoms/youtube-onhover';
 
