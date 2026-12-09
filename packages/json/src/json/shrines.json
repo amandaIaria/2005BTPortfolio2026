@@ -120,6 +120,11 @@
           "id": "ori-arc"
         }
       ],
+      "characters": [
+        {
+          "characterName": "sam"
+        }
+      ],
       "gallery": [
         {
           "src": "/img/shrines/stargate/213_spirits_05.jpg",

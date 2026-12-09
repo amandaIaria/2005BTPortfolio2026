@@ -39,7 +39,8 @@ import { Route as AppCaseStudiesIndexRouteImport } from './routes/_app.case-stud
 import { Route as AppCaseStudiesSlugRouteImport } from './routes/_app.case-studies.$slug'
 import { Route as AppShrinesIndexRouteImport } from './routes/_app.shrines.index'
 import { Route as AppShrinesSlugRouteImport } from './routes/_app.shrines.$slug'
-import { Route as AppShrinesSlugCharacterNameRouteImport } from './routes/_app.shrines.$slug.$characterName'
+import { Route as AppShrinesSlugCharacterIndexRouteImport } from './routes/_app.shrines.$slug.character.index'
+import { Route as AppShrinesSlugCharacterCharacterNameRouteImport } from './routes/_app.shrines.$slug.character.$characterName'
 
 const R2005RouteRoute = R2005RouteRouteImport.update({
   id: '/2005',
@@ -191,10 +192,16 @@ const AppShrinesSlugRoute = AppShrinesSlugRouteImport.update({
   path: '/$slug',
   getParentRoute: () => AppShrinesRoute,
 } as any)
-const AppShrinesSlugCharacterNameRoute =
-  AppShrinesSlugCharacterNameRouteImport.update({
-    id: '/$characterName',
-    path: '/$characterName',
+const AppShrinesSlugCharacterIndexRoute =
+  AppShrinesSlugCharacterIndexRouteImport.update({
+    id: '/character/',
+    path: '/character/',
+    getParentRoute: () => AppShrinesSlugRoute,
+  } as any)
+const AppShrinesSlugCharacterCharacterNameRoute =
+  AppShrinesSlugCharacterCharacterNameRouteImport.update({
+    id: '/character/$characterName',
+    path: '/character/$characterName',
     getParentRoute: () => AppShrinesSlugRoute,
   } as any)
 
@@ -228,7 +235,8 @@ export interface FileRoutesByFullPath {
   '/shrines/$slug': typeof AppShrinesSlugRouteWithChildren
   '/case-studies/': typeof AppCaseStudiesIndexRoute
   '/shrines/': typeof AppShrinesIndexRoute
-  '/shrines/$slug/$characterName': typeof AppShrinesSlugCharacterNameRoute
+  '/shrines/$slug/character/$characterName': typeof AppShrinesSlugCharacterCharacterNameRoute
+  '/shrines/$slug/character/': typeof AppShrinesSlugCharacterIndexRoute
 }
 export interface FileRoutesByTo {
   '/2005/about': typeof R2005AboutRoute
@@ -256,7 +264,8 @@ export interface FileRoutesByTo {
   '/shrines/$slug': typeof AppShrinesSlugRouteWithChildren
   '/case-studies': typeof AppCaseStudiesIndexRoute
   '/shrines': typeof AppShrinesIndexRoute
-  '/shrines/$slug/$characterName': typeof AppShrinesSlugCharacterNameRoute
+  '/shrines/$slug/character/$characterName': typeof AppShrinesSlugCharacterCharacterNameRoute
+  '/shrines/$slug/character': typeof AppShrinesSlugCharacterIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -290,7 +299,8 @@ export interface FileRoutesById {
   '/_app/shrines/$slug': typeof AppShrinesSlugRouteWithChildren
   '/_app/case-studies/': typeof AppCaseStudiesIndexRoute
   '/_app/shrines/': typeof AppShrinesIndexRoute
-  '/_app/shrines/$slug/$characterName': typeof AppShrinesSlugCharacterNameRoute
+  '/_app/shrines/$slug/character/$characterName': typeof AppShrinesSlugCharacterCharacterNameRoute
+  '/_app/shrines/$slug/character/': typeof AppShrinesSlugCharacterIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -324,7 +334,8 @@ export interface FileRouteTypes {
     | '/shrines/$slug'
     | '/case-studies/'
     | '/shrines/'
-    | '/shrines/$slug/$characterName'
+    | '/shrines/$slug/character/$characterName'
+    | '/shrines/$slug/character/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/2005/about'
@@ -352,7 +363,8 @@ export interface FileRouteTypes {
     | '/shrines/$slug'
     | '/case-studies'
     | '/shrines'
-    | '/shrines/$slug/$characterName'
+    | '/shrines/$slug/character/$characterName'
+    | '/shrines/$slug/character'
   id:
     | '__root__'
     | '/2005'
@@ -385,7 +397,8 @@ export interface FileRouteTypes {
     | '/_app/shrines/$slug'
     | '/_app/case-studies/'
     | '/_app/shrines/'
-    | '/_app/shrines/$slug/$characterName'
+    | '/_app/shrines/$slug/character/$characterName'
+    | '/_app/shrines/$slug/character/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -606,11 +619,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppShrinesSlugRouteImport
       parentRoute: typeof AppShrinesRoute
     }
-    '/_app/shrines/$slug/$characterName': {
-      id: '/_app/shrines/$slug/$characterName'
-      path: '/$characterName'
-      fullPath: '/shrines/$slug/$characterName'
-      preLoaderRoute: typeof AppShrinesSlugCharacterNameRouteImport
+    '/_app/shrines/$slug/character/': {
+      id: '/_app/shrines/$slug/character/'
+      path: '/character'
+      fullPath: '/shrines/$slug/character/'
+      preLoaderRoute: typeof AppShrinesSlugCharacterIndexRouteImport
+      parentRoute: typeof AppShrinesSlugRoute
+    }
+    '/_app/shrines/$slug/character/$characterName': {
+      id: '/_app/shrines/$slug/character/$characterName'
+      path: '/character/$characterName'
+      fullPath: '/shrines/$slug/character/$characterName'
+      preLoaderRoute: typeof AppShrinesSlugCharacterCharacterNameRouteImport
       parentRoute: typeof AppShrinesSlugRoute
     }
   }
@@ -681,11 +701,14 @@ const AppCaseStudiesRouteWithChildren = AppCaseStudiesRoute._addFileChildren(
 )
 
 interface AppShrinesSlugRouteChildren {
-  AppShrinesSlugCharacterNameRoute: typeof AppShrinesSlugCharacterNameRoute
+  AppShrinesSlugCharacterCharacterNameRoute: typeof AppShrinesSlugCharacterCharacterNameRoute
+  AppShrinesSlugCharacterIndexRoute: typeof AppShrinesSlugCharacterIndexRoute
 }
 
 const AppShrinesSlugRouteChildren: AppShrinesSlugRouteChildren = {
-  AppShrinesSlugCharacterNameRoute: AppShrinesSlugCharacterNameRoute,
+  AppShrinesSlugCharacterCharacterNameRoute:
+    AppShrinesSlugCharacterCharacterNameRoute,
+  AppShrinesSlugCharacterIndexRoute: AppShrinesSlugCharacterIndexRoute,
 }
 
 const AppShrinesSlugRouteWithChildren = AppShrinesSlugRoute._addFileChildren(

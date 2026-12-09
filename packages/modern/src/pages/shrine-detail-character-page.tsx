@@ -5,9 +5,10 @@ import type { ShrineItemProps } from '@general/components';
 
 function ModernShrineDetailCharacterPage() {
   const { slug } = useParams({ from: '/_app/shrines/$slug' });
+  const {characterName} = useParams({ from: '/_app/shrines/$slug/$characterName'});
   const character = Object.values(
-    json['shrine-pages'] as Record<string, ShrineItemProps>,
-  ).find((page) => page.slug === slug);
+    json['shrine-pages']['stargate']['characters'] as Record<string, ShrineItemProps>,
+  ).find((page) => page.characterName === characterName);
 
   if (!character) {
     throw notFound();
@@ -15,10 +16,10 @@ function ModernShrineDetailCharacterPage() {
 
   return (
     <Container
-      data-component="modern-shrine-detail-character-page"
+      data-component="modern-shrine-detail-character-page-blah"
       className="bg-background"
     >
-      <ShrineDetailCharacter character={character} />
+      {/* <ShrineDetailCharacter character={character} /> */}
     </Container>
   );
 }
