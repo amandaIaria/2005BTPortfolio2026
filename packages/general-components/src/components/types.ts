@@ -533,6 +533,7 @@ export interface ShrineItemProps {
   image: ImageProps;
   gallery?: ImageProps[];
   content?: ShrineContentBlockProps[];
+  characters?: ShrineCharacterProps[];
 }
 
 export interface ShrineListingProps {
@@ -690,4 +691,13 @@ export type YoutubeOnHoverProps = {
   video: {
     id: string;
   }
+}
+
+export interface ShrineCharacterProps {
+  characterName: string;
+  name: string;
+  image: ImageProps;
+  description: string;
+  biography?: string;
+  gallery?: ImageProps[];
 }

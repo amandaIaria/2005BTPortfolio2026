@@ -5,10 +5,10 @@ import { Footer } from './footer';
 import { Breadcrumb } from './breadcrumb';
 import { StickySideNav } from './sticky-side-nav';
 import { ImageModal } from '../image-modal';
-import type { ShrineDetailProps } from '@packages/general-components/src/components/types.ts';
+import type { ShrineCharacterProps } from '@packages/general-components/src/components/types.ts';
 import { PortfolioImage } from '../atoms/portfolio-image';
 
-function ShrineDetailCharacter({ shrine, className, ...props }: ShrineDetailProps) {
+function ShrineDetailCharacter({ shrine, className, ...props }: ShrineCharacterProps) {
   const { t } = useTranslation();
   const contentNavRef = React.useRef<HTMLDivElement | null>(null);
 

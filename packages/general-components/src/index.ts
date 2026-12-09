@@ -134,9 +134,9 @@ export { ThemeToggle } from './components/modern/theme-toggle';
 export { Breadcrumb } from './components/modern/breadcrumb';
 export { Footer } from './components/modern/footer';
 export { SocialBar } from './components/modern/social-bar';
-export { ShrineDetailCharacter } from './components/modern/shrine-detail-character';
 export { ShrineListingCard } from './components/modern/shrine-listing-card';
 export { YoutubeOnHover } from './components/atoms/youtube-onhover';
+export { ShrineDetailCharacter } from './components/modern/shrine-detail-character';
 
 // Pages
 export { default as UiKitPage } from './pages/ui-kit-page';

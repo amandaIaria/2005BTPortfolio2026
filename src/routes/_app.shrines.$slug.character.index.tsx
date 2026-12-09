@@ -1,6 +1,8 @@
 import { createFileRoute } from '@tanstack/react-router';
-import { ModernShrineDetailCharacterPage } from '@modern/feature';
+import { ModernShrineCharactersPage } from '@modern/feature';
 
-export const Route = createFileRoute('/_app/shrines/$slug/character/')({
-  component: ModernShrineDetailCharacterPage,
+export const Route = createFileRoute(
+  '/_app/shrines/$slug/character/',
+)({
+  component: ModernShrineCharactersPage,
 });
