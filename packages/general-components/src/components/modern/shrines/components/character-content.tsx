@@ -1,0 +1,239 @@
+import * as React from 'react';
+import { useTranslation } from 'react-i18next';
+import { cn } from '../../../../lib/utils';
+import { Footer } from '../../footer';
+import { Breadcrumb } from '../../breadcrumb';
+import { StickySideNav } from '../../sticky-side-nav';
+import { ImageModal } from '../../../image-modal';
+import type { ShrineCharacterProps } from '@packages/general-components/src/components/types.ts';
+import { PortfolioImage } from '../../../atoms/portfolio-image';
+import {
+  ArrowRightIcon,
+  CalendarBlankIcon,
+  CircleIcon,
+  StarIcon,
+} from '@phosphor-icons/react';
+import { CharacterSections } from './character-sections';
+import { PencilIcon } from '@phosphor-icons/react/dist/ssr';
+import { ExternalTransitionLink } from '../../../page-transition/external-transition-link';
+import { PortfolioButton } from '../../../atoms/portfolio-button';
+
+function Tags({ copy }) {
+  return (
+    <div className="w-auto flex flex-nowrap gap-2">
+      <div className="bg-foreground text-background uppercase font-black p-2">
+        {copy}
+      </div>
+      <div className="w-2 h-full bg-accent"></div>
+    </div>
+  );
+}
+
+function Stats({ stats, intro_label, summary }) {
+  const ArrayOfIcons = {
+    pencil: <PencilIcon className="text-foreground h-10 w-10" />,
+    star: <StarIcon className="text-foreground h-10 w-10" />,
+    calendar: <CalendarBlankIcon className="text-foreground h-10 w-10" />,
+  };
+  return (
+    <>
+      <div className="w-full">
+        <h3 className="pb-4 font-mono text-right font-bold">{intro_label}</h3>
+
+        <div className="w-full grid gap-6">
+          <div className="w-full">
+            <div className="flex gap-4 py-4 h-full">
+              <div className="w-full block basis-[58px] h-full strip-background text-foreground" />
+              <div className="w-full">
+                <div className="flex flex-col gap-4">
+                  <div className="w-full border-t border-foreground py-4">
+                    {summary}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="h-25 w-full strip-background text-accent" />
+      </div>
+
+      <div className="w-full grid gap-6">
+        <div className="w-full flex flex-col gap-4">
+          {stats.map((stat, idx) => (
+            <>
+              <div className="flex gap-4">
+                <div className="w-full basis-[58px] h-full">
+                  <div className="strip-background text-accent grid items-center justify-center rounded-full h-20 w-20">
+                    {ArrayOfIcons[stat.icon]}
+                  </div>
+                </div>
+                <div className="w-full">
+                  <div className="flex flex-col gap-4">
+                    <div className="w-full block">
+                      <span className="uppercase text-background bg-foreground p-2 font-black">
+                        {stat.label}
+                      </span>
+                    </div>
+                    <div className="w-full">
+                      <div className="uppercase font-bold">{stat.value}</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="h-6 bg-foreground w-full block"></div>
+            </>
+          ))}
+        </div>
+      </div>
+    </>
+  );
+}
+
+function History({ groups }) {
+  return groups.map((group) => (
+    <>
+      <div className="w-full">
+        <div>
+          <h3 className="pb-4 font-extrabold uppercase">{group.title}</h3>
+          <div className="flex flex-nowrap gap-4 h-2 mb-4">
+            <div className="w-full bg-foreground"></div>
+            <div className="w-full bg-accent basis-25"></div>
+            <div className="w-full bg-foreground"></div>
+          </div>
+        </div>
+        <div>
+          <ul>
+            {group.items.map((item, idx) => (
+              <li key={`groups__${idx}`}>{item}</li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </>
+  ));
+}
+
+function Images({ images }) {
+  return images.map((image, idx) => (
+    <div className="w-full" key={`images__${idx}`}>
+      <ImageModal
+        src={image.src}
+        alt={image.alt}
+        className="object-cover"
+        imageClassName="h-full object-cover"
+        figureClasses="h-full"
+      />
+    </div>
+  ));
+}
+
+function Episodes({ items }) {
+  return (
+    <div className="grid">
+      {Object.entries(items[0]).map(([seasonName, episodes]) => (
+        <div className="flex w-full gap-4" key={seasonName}>
+          <div className="w-full basis-1/4 bg-accent">
+            <div className="bg-foreground text-background p-2 uppercase text-center">
+              {seasonName.replace('_', ' ')}
+            </div>
+          </div>
+
+          <div className="w-full flex gap-4 mb-10">
+            <div className="w-full basis-10 strip-background text-[#ccc]" />
+
+            <div className="w-full grid gap-8">
+              {episodes.map((ep, idx) => (
+                <div
+                  className="flex gap-20 w-full"
+                  key={`${seasonName}__${idx}`}
+                >
+                  <div className="flex-1">
+                    <div className="grid gap-4 mb-4">
+                      <div className="uppercase text-foreground text-4xl font-inter font-black">
+                        {ep.title}
+                      </div>
+
+                      <div className="font-light bg-foreground text-background p-2">
+                        SEASON {ep.season}
+                        <span className="text-accent"> /// </span>
+                        EPISODE {ep.episode}
+                      </div>
+
+                      <div>{ep.description}</div>
+                    </div>
+
+                    <div className="flex justify-between">
+                      <div className="w-auto flex flex-col gap-4">
+                        {ep?.character_tags?.map((tag, tagIdx) => (
+                          <Tags copy={tag} key={`${tag}__${tagIdx}`} />
+                        ))}
+                      </div>
+
+                      <div className="grid items-end">
+                        <PortfolioButton
+                          asChild
+                          size="lg"
+                          className="flex gap-1"
+                        >
+                          <ExternalTransitionLink href="#">
+                            <span>IMDB</span>
+                            <ArrowRightIcon className="h-10 w-10" />
+                          </ExternalTransitionLink>
+                        </PortfolioButton>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="grid items-center justify-center h-full">
+                    
+                    <PortfolioImage
+                      cn="rounded-full h-[185px] w-[185px] aspect-square overflow-hidden"
+                      imageClasses="h-full"
+                      image={{
+                        src: ep?.image?.src,
+                        alt: ep?.image?.alt,
+                      }}
+                    />  
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+export function CharacterContent({ content }) {
+  return (
+    <div className="relative z-5">
+      <div className="absolute z-1 bg-background/95 blur-3xl inset-0" />
+      <div className="relative z-2">
+        {content.map((section, indx) => (
+          <>
+            <CharacterSections title={section.title} className="">
+              {section.type === 'stats' && (
+                <Stats
+                  stats={section.stats}
+                  intro_label={section.intro_label}
+                  summary={section.summary}
+                />
+              )}
+              {section.type === 'history' && (
+                <History groups={section.groups} />
+              )}
+              {section.type === 'image-gallery' && (
+                <Images images={section.items} />
+              )}
+              {section.type === 'episode-list' && (
+                <Episodes items={section.items} />
+              )}
+            </CharacterSections>
+          </>
+        ))}
+      </div>
+    </div>
+  );
+}

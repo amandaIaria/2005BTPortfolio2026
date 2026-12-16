@@ -7,25 +7,25 @@ function Breadcrumb({ href, label, className, ...props }: BreadcrumbProps) {
   return (
     <div
       data-component="breadcrumb"
-      className={cn('flex items-center gap-4 pb-0 md:pb-20 w-full', className)}
+      className={cn('flex flex-col gap-4 pb-0 md:py-7 w-full', className)}
       {...props}
     >
       <InternalTransitionLink
         href={href}
-        className="flex gap-2 cursor w-fit text-sm group ease-in-out duration-300"
+        className="flex gap-4 cursor w-fit text-sm group ease-in-out duration-300 pl-0 pr-4 before:bg-transparent hover:before:bg-foreground"
       >
         <span className="flex items-center">
           <ArrowDownIcon
             weight="bold"
             aria-hidden="true"
-            className="text-accent h-4 w-4 rotate-90 group-hover:-translate-x-2 ease-in-out duration-300"
+            className="text-accent  h-6 w-6 rotate-90 group-hover:-translate-x-2 ease-in-out duration-300"
           />
         </span>
-        <span className="text-white dark:text-foreground group-hover:border-b-accent border-b-transparent font-bold ease-in-out duration-300 pb-1 border-b-2 mt-1">
+        <span className="text-background group-hover:border-b-accent border-b-transparent font-bold ease-in-out duration-300 pb-1 border-b-2 mt-2 text-base">
           {label}
         </span>
       </InternalTransitionLink>
-      <div className="flex-1 h-px bg-accent" />
+      <div className="w-full h-0.5 bg-background" />
     </div>
   );
 }

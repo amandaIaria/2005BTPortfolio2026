@@ -1,12 +1,12 @@
 import * as React from 'react';
 import { useTranslation } from 'react-i18next';
-import { cn } from '../../lib/utils';
-import { Footer } from './footer';
-import { Breadcrumb } from './breadcrumb';
-import { StickySideNav } from './sticky-side-nav';
-import { ImageModal } from '../image-modal';
+import { cn } from '../../../lib/utils';
+import { Footer } from '../footer';
+import { Breadcrumb } from '../breadcrumb';
+import { StickySideNav } from '../sticky-side-nav';
+import { ImageModal } from '../../image-modal';
 import type { ShrineDetailProps } from '@packages/general-components/src/components/types.ts';
-import { PortfolioImage } from '../atoms/portfolio-image';
+import { PortfolioImage } from '../../atoms/portfolio-image';
 
 function ShrineDetail({ shrine, className, ...props }: ShrineDetailProps) {
   const { t } = useTranslation();

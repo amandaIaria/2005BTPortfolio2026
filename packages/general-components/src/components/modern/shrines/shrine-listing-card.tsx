@@ -1,7 +1,7 @@
-import { InternalTransitionLink } from '../page-transition/internal-transition-link';
+import { InternalTransitionLink } from '../../page-transition/internal-transition-link';
 import type { ShrineListingProps } from '@general/types';
-import { PortfolioImage } from '../atoms/portfolio-image';
-import { YoutubeOnHover } from '../atoms/youtube-onhover';
+import { PortfolioImage } from '../../atoms/portfolio-image';
+import { YoutubeOnHover } from '../../atoms/youtube-onhover';
 import { useState } from 'react';
 
 function ShrineListingCard({ slug, image, video }: ShrineListingProps) {

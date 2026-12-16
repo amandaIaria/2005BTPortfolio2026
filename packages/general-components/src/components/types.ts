@@ -42,6 +42,7 @@ interface ImageModalBaseProps extends React.ComponentProps<'button'> {
   thumbnail?: ImageProps;
   imageClassName?: string;
   className?: string;
+  figureClasses?: string;
 }
 
 export interface ImageModalDefaultProps

@@ -18,7 +18,7 @@ import { ImageComparison } from './image-comparison';
 import { PortfolioImage } from './atoms/portfolio-image';
 
 function ImageModal(props: ImageModalProps) {
-  const { thumbnail, className, imageClassName } = props;
+  const { thumbnail, className, imageClassName, figureClasses } = props;
   const [open, setOpen] = useState(false);
   const { t } = useTranslation();
 
@@ -49,10 +49,16 @@ function ImageModal(props: ImageModalProps) {
             />
           ) : (
             <div className={cn('h-full w-full object-cover', className)}>
-              <PortfolioImage image={{
-                src: thumbSrc,
-                alt: thumbnailAlt
-              }} />
+              <PortfolioImage 
+                image={{
+                  src: thumbSrc,
+                  alt: thumbnailAlt
+                }} 
+                imageClasses={cn(imageClassName)}
+                cn={cn(figureClasses)}
+              />
+
+              
             </div>
           )}
         </button>

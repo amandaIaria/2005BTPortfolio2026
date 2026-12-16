@@ -309,3 +309,7 @@
   -webkit-text-stroke-color: #ffffff;
   text-stroke: 1px #ffffff;
 }
+
+@utility strip-background {
+  background: repeating-linear-gradient(45deg, transparent 0 4px, currentColor 4px 8px);
+}

@@ -52,7 +52,7 @@ export function PortfolioImage({
         className={imageClasses}
         style={style ?? ''}
       />
-      ;{children}
+      {children}
     </figure>
   );
 }
