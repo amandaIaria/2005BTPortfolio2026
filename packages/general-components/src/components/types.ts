@@ -696,8 +696,8 @@ export type YoutubeOnHoverProps = {
 }
 
 export interface ShrineCharacterProps {
-  characterName: string;
-  name?: string;
+  characterName?: string;
+  type: "series" | "character";
   quote?: string;
   series: string | Node;
   image: ImageProps;

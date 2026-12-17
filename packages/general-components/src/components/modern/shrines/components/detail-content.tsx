@@ -1,3 +1,129 @@
-export function DetailContent() {
-    return <></>
+import { useTranslation } from 'react-i18next';
+import { StickySideNav } from '../../sticky-side-nav';
+import { CharacterSections } from './character-sections';
+import { ImageModal } from '../../../image-modal';
+import React from 'react';
+import { PortfolioImage } from '../../../atoms/portfolio-image';
+import DOMPurify from 'dompurify';
+
+interface CopyImage {
+  src: string;
+  alt: string;
+}
+
+interface CopyWithImagesProps {
+  copy: string;
+  images?: CopyImage[];
+}
+
+export const CopyWithImages = ({ copy, images }: CopyWithImagesProps) => {
+  const parts = copy.split('<__IMAGE__>');
+
+  return (
+    <div className="grid items-center text-foreground">
+      {parts.map((part, index) => (
+        <React.Fragment key={index}>
+          {part && (
+            <div
+              className="max-w-200 mx-auto w-full"
+              dangerouslySetInnerHTML={{
+                __html: DOMPurify.sanitize(part),
+              }}
+            />
+          )}
+
+          {index < parts.length - 1 && images && (
+            <PortfolioImage
+              imageClasses="h-full w-full object-cover object-center"
+              cn="h-100 w-full overflow-hidden bg-(--surface) pt-7 pb-10"
+              image={{
+                src: images.src,
+                alt: images.alt,
+              }}
+            />
+          )}
+        </React.Fragment>
+      ))}
+    </div>
+  );
+};
+
+export function DetailContent({ shrine }) {
+  const { t } = useTranslation();
+
+  return (
+    <div className="relative z-5">
+      <div className="absolute z-1 bg-background/95 blur-3xl inset-0" />
+      <div className="relative z-2  ml-[150px] ">
+        <div className="flex gap-10 max-w-[1400px] mx-auto">
+          <div className="basis-[1200px]">
+            <CharacterSections
+              title={shrine.content[0].title}
+              id={shrine.content[0].id}
+              className=""
+            >
+              <p className="m-0 pt-10 pb-0 max-w-200 w-full mx-auto text-foreground text-3xl leading-10">
+                {shrine.content[0].copy}
+              </p>
+            </CharacterSections>
+
+            <CharacterSections
+              title="Main Characters"
+              id="main-characters"
+              className=""
+            >
+              ds
+            </CharacterSections>
+
+            <CharacterSections title="arcs" id="main-characters" className="">
+              <div className="w-full grid gap-6">
+                {shrine.content.map(
+                  (section, indx) =>
+                    indx > 0 && (
+                      <React.Fragment key={`${section.id}__${indx}_${indx}`}>
+                        {section.title && (
+                          <h3
+                            id={section.id}
+                            className="border-b-2 pb-4 mb-4 block w-full text-foreground scroll-mt-30.5"
+                          >
+                            {section.title}
+                          </h3>
+                        )}
+                        {section.copy && (
+                          <CopyWithImages
+                            copy={section.copy}
+                            images={section.image}
+                          />
+                        )}
+                      </React.Fragment>
+                    ),
+                )}
+              </div>
+            </CharacterSections>
+
+            <CharacterSections title="Gallery" id="gallery" className="">
+              {shrine.gallery.map((image, index) => (
+                <div
+                  key={index}
+                  className="aspect-square overflow-hidden bg-(--surface)"
+                >
+                  <ImageModal
+                    src={image.src}
+                    alt={image.alt}
+                    className="object-cover h-full"
+                    imageClassName="h-full"
+                    figureClasses="h-full"
+                  />
+                </div>
+              ))}
+            </CharacterSections>
+          </div>
+          <StickySideNav
+            content={{ content: shrine.content }}
+            navLabel={t('shrines.navSidebarLabel')}
+          />
+        </div>
+      </div>
+    </div>
+  );
 }

@@ -1,16 +1,10 @@
-import * as React from 'react';
 import { useTranslation } from 'react-i18next';
-import { cn } from '../../../../lib/utils';
-import { Footer } from '../../footer';
-import { Breadcrumb } from '../../breadcrumb';
 import { StickySideNav } from '../../sticky-side-nav';
 import { ImageModal } from '../../../image-modal';
-import type { ShrineCharacterProps } from '@packages/general-components/src/components/types.ts';
 import { PortfolioImage } from '../../../atoms/portfolio-image';
 import {
   ArrowRightIcon,
   CalendarBlankIcon,
-  CircleIcon,
   StarIcon,
 } from '@phosphor-icons/react';
 import { CharacterSections } from './character-sections';

@@ -81,43 +81,34 @@
           "title": "Overview",
           "id": "overview"
         },
+        
+       
         {
-          "copy": "",
-          "title": "",
-          "id": "overview-2",
+          "copy": "<p>The pilot episode (\"Children of the Gods\"), set one year after the events of the original feature film, introduces the Goa'uld System Lord Apophis as the main antagonist when he attacks Earth's mothballed SGC military base through the Stargate and kidnaps an airman. The SGC is brought back into action when the Stargate is revealed to be part of an interplanetary network connecting countless planets.</p><__IMAGE__><p>SG teams are created to help defend Earth against the Goa'uld, who have interstellar pyramid warships and vast armies of Jaffa at their disposal. Earth's flagship team SG-1, which includes Apophis's defected First Prime Teal'c, initiates several alliances with other cultures in the galaxy, such as the Tok'ra, the Tollan, the Nox, the Asgard and remnants of the powerful Ancients.</p><p>Another alien threat arises in the Season 3 finale (\"Nemesis\") in the form of sentient machines called Replicators. Meanwhile, rogue agents of a shadowy intelligence agency on Earth, the NID, repeatedly attempt to take control of the Stargate and other alien technology. Despite Apophis's death in the Season 5 premiere (\"Enemies\"), the Goa'uld Empire remains a major foe in Stargate SG-1 until the end of Season 8.</p>",
+          "title": "Apophis Arc",
+          "id": "apophis-arc",
           "image": {
-            "src": "/img/shrines/stargate/sg1_202_055.JPG",
-            "alt": "Still from the show: gate room, chevrons lit"
-          }
-        },
-        {
-          "copy": "Jack O'Neill: Leader of SG1. Specializes in Black ops and explosives.\n\nSam Carter: Second in command. Ph. D. in astrophysics.\n\nTeal'c: A jaffa who was the first Prime of Apophis and now fights with SG1.\n\nDaniel Jackson: An archeologist who traveled with the original team to Abydos. Now he searches for his wife.\n\nHammond: The head of the SGC.\n\nJanet Fraiser: Head surgeon at the SGC.",
-          "title": "Cast",
-          "id": "cast"
-        },
-        {
-          "copy": "",
-          "title": "",
-          "id": "cast-2",
-          "image": {
-            "src": "/img/shrines/stargate/sg1_202_057.JPG",
+            "src": "/img/shrines/stargate/apophis.png",
             "alt": "Still from the show: team gearing up"
           }
         },
         {
-          "copy": "The pilot episode (\"Children of the Gods\"), set one year after the events of the original feature film, introduces the Goa'uld System Lord Apophis as the main antagonist when he attacks Earth's mothballed SGC military base through the Stargate and kidnaps an airman. The SGC is brought back into action when the Stargate is revealed to be part of an interplanetary network connecting countless planets. SG teams are created to help defend Earth against the Goa'uld, who have interstellar pyramid warships and vast armies of Jaffa at their disposal. Earth's flagship team SG-1, which includes Apophis's defected First Prime Teal'c, initiates several alliances with other cultures in the galaxy, such as the Tok'ra, the Tollan, the Nox, the Asgard and remnants of the powerful Ancients. Another alien threat arises in the Season 3 finale (\"Nemesis\") in the form of sentient machines called Replicators. Meanwhile, rogue agents of a shadowy intelligence agency on Earth, the NID, repeatedly attempt to take control of the Stargate and other alien technology. Despite Apophis's death in the Season 5 premiere (\"Enemies\"), the Goa'uld Empire remains a major foe in Stargate SG-1 until the end of Season 8.",
-          "title": "Apophis Arc",
-          "id": "apophis-arc"
-        },
-        {
-          "copy": "After Apophis's defeat, the half-Ascended Goa'uld System Lord Anubis assumes the role of the primary antagonist of the show. This new villain possesses much of the knowledge of the Ancients and their technology. While Earth builds its first interstellar spaceship (the Prometheus) in seasons 6 and 7, Anubis creates an army of almost invincible Kull Warriors and wipes out or subordinates most of his adversaries amongst the System Lords. In the Season 7 finale (\"Lost City\"), SG-1 discovers a powerful weapon in an Ancient outpost in Antarctica that annihilates Anubis's entire fleet and also sets the stage for the spin-off series Stargate Atlantis. Ba'al subsumes much of Anubis's power in Season 8, while Anubis, who survived the destruction of his fleet in a disembodied form, quietly begins to re-assert his influence. Human-form Replicators begin to conquer the System Lords, but SG-1 finds and adjusts an Ancient weapon to destroy all Replicators throughout the galaxy. Near the end of Season 8 (\"Threads\"), it is revealed that the benevolent Ascended being Oma Desala is responsible for Anubis's original ascension. When she engages Anubis in an eternal stalemated battle on the Ascended plane, the Replicators and most System Lords have already been annihilated and the Jaffa win their freedom from Goa'uld rule.",
+          "copy": "<p>After Apophis's defeat, the half-Ascended Goa'uld System Lord Anubis assumes the role of the primary antagonist of the show. This new villain possesses much of the knowledge of the Ancients and their technology. While Earth builds its first interstellar spaceship (the Prometheus) in seasons 6 and 7, Anubis creates an army of almost invincible Kull Warriors and wipes out or subordinates most of his adversaries amongst the System Lords.</p><__IMAGE__><p> In the Season 7 finale (\"Lost City\"), SG-1 discovers a powerful weapon in an Ancient outpost in Antarctica that annihilates Anubis's entire fleet and also sets the stage for the spin-off series Stargate Atlantis. Ba'al subsumes much of Anubis's power in Season 8, while Anubis, who survived the destruction of his fleet in a disembodied form, quietly begins to re-assert his influence. Human-form Replicators begin to conquer the System Lords, but SG-1 finds and adjusts an Ancient weapon to destroy all Replicators throughout the galaxy.</p><p> Near the end of Season 8 (\"Threads\"), it is revealed that the benevolent Ascended being Oma Desala is responsible for Anubis's original ascension. When she engages Anubis in an eternal stalemated battle on the Ascended plane, the Replicators and most System Lords have already been annihilated and the Jaffa win their freedom from Goa'uld rule.</p>",
           "title": "Anubis Arc",
-          "id": "anubis-arc"
+          "id": "anubis-arc",
+          "image": {
+            "src": "/img/shrines/stargate/anubis.png",
+            "alt": "Still from the show: team gearing up"
+          }
         },
         {
-          "copy": "The original SG-1 team disbands after the events of Season 8 but slowly reunites under new team leader Lt Col. Cameron Mitchell after the SGC inadvertently draws the attention of the Ori to the existence of sentient life in the Milky Way; the Ori are revealed to be a faction of ascended Ancients residing in another galaxy that are diametrically opposed to the Ancients' belief in strict noninterference in the lower planes of existence, sapping the energy from untold billions of \"lower beings\" by means of their worship in a religion called Origin. While the Ori send enhanced human beings named Priors to the Milky Way to convert the galaxy to Origin, Ba'al and some minor Goa'uld infiltrate Earth through The Trust to rebuild their power. At the end of Season 9 (\"Camelot\"), the Ori begin an evangelistic crusade with their warships and effortlessly wipe out the combined fleet of Earth and its allies. The leader of the Ori, Adria, is introduced in the premiere of Season 10. SG-1 searches for the Sangraal, an Ancient weapon that might defeat the Ori, while Ba'al and his clones attempt to find the weapon for their own purposes. With the help of the powerful Ancient Merlin, SG-1 finds the construction plans of the Sangraal and sends a working version to the Ori galaxy. Shortly thereafter, Adria ascends. The direct-to-DVD film Stargate: The Ark of Truth ends the Ori Arc. The only influential Goa'uld in the last two seasons of Stargate SG-1 is the System Lord Ba'al, who is defeated in the direct-to-DVD film Stargate: Continuum.",
+          "copy": "<p>The original SG-1 team disbands after the events of Season 8 but slowly reunites under new team leader Lt Col. Cameron Mitchell after the SGC inadvertently draws the attention of the Ori to the existence of sentient life in the Milky Way; the Ori are revealed to be a faction of ascended Ancients residing in another galaxy that are diametrically opposed to the Ancients' belief in strict noninterference in the lower planes of existence, sapping the energy from untold billions of \"lower beings\" by means of their worship in a religion called Origin.</p><p> While the Ori send enhanced human beings named Priors to the Milky Way to convert the galaxy to Origin, Ba'al and some minor Goa'uld infiltrate Earth through The Trust to rebuild their power. At the end of Season 9 (\"Camelot\"), the Ori begin an evangelistic crusade with their warships and effortlessly wipe out the combined fleet of Earth and its allies. The leader of the Ori, Adria, is introduced in the premiere of Season 10. </p><__IMAGE__><p>SG-1 searches for the Sangraal, an Ancient weapon that might defeat the Ori, while Ba'al and his clones attempt to find the weapon for their own purposes. With the help of the powerful Ancient Merlin, SG-1 finds the construction plans of the Sangraal and sends a working version to the Ori galaxy. Shortly thereafter, Adria ascends. The direct-to-DVD film Stargate: The Ark of Truth ends the Ori Arc. The only influential Goa'uld in the last two seasons of Stargate SG-1 is the System Lord Ba'al, who is defeated in the direct-to-DVD film Stargate: Continuum.</p>",
           "title": "Ori Arc",
-          "id": "ori-arc"
+          "id": "ori-arc",
+          "image": {
+            "src": "/img/shrines/stargate/ori.png",
+            "alt": "Still from the show: team gearing up"
+          }
         }
       ],
       "characters": [
@@ -312,23 +303,56 @@
               ]
             }
           ]
+        },
+        {
+          "id": "jack-oneill",
+          "name": "Jack O'Neill",
+          "series": "<span className=\"text-4xl\">stargate</span><br /><span className=\"text-5xl text-accent\">SG-1</span>",
+          "quote": "That's O'Neill with two L's. There is one with one L but he has no sense of humor.",
+          "image": {
+            "src": "/img/shrines/stargate/characters/sam/Rectangle 31.png",
+            "alt": "kjh",
+            "width": "300"
+          }
+        },
+        {
+          "id": "daneill-jackson",
+          "name": "Daneill Jackson",
+          "series": "<span className=\"text-4xl\">stargate</span><br /><span className=\"text-5xl text-accent\">SG-1</span>",
+          "quote": "That's just how I feel about it. What do you think?",
+          "image": {
+            "src": "/img/shrines/stargate/characters/sam/Rectangle 31.png",
+            "alt": "kjh",
+            "width": "300"
+          }
+        },
+        {
+          "id": "tealc",
+          "name": "Teal'c",
+          "series": "<span className=\"text-4xl\">stargate</span><br /><span className=\"text-5xl text-accent\">SG-1</span>",
+          "quote": "Indeed.",
+          "image": {
+            "src": "/img/shrines/stargate/characters/sam/Rectangle 31.png",
+            "alt": "kjh",
+            "width": "300"
+          }
         }
       ],
       "gallery": [
         {
-          "src": "/img/shrines/stargate/213_spirits_05.jpg",
+          "src": "/img/shrines/stargate/sg1_1.png",
           "alt": "Still from the show: gate room, chevrons lit"
         },
         {
-          "src": "/img/shrines/stargate/304_legacy_01b.jpg",
+          "src": "/img/shrines/stargate/sg1_2.png",
           "alt": "Still from the show: team gearing up"
         },
         {
-          "src": "/img/shrines/stargate/308_demons_05b.jpg",
+          "src": "/img/shrines/stargate/sg1_3.png",
           "alt": "Still from the show: desert planet vista"
         },
         {
-          "src": "/img/shrines/stargate/313_thedevilyouknow_01.jpg",
+          "src": "/img/shrines/stargate/sg1_4.png",
           "alt": "Still from the show: control room monitors"
         }
       ]
