@@ -1,13 +1,10 @@
-import * as React from 'react';
 import { useTranslation } from 'react-i18next';
 import { cn } from '../../../../lib/utils';
-import { Footer } from '../../footer';
 import { Breadcrumb } from '../../breadcrumb';
-import { StickySideNav } from '../../sticky-side-nav';
-import { ImageModal } from '../../../image-modal';
 import type { ShrineCharacterProps } from '@packages/general-components/src/components/types.ts';
 import { PortfolioImage } from '../../../atoms/portfolio-image';
 import { CircleIcon } from '@phosphor-icons/react';
+import DOMPurify from 'dompurify';
 
 export function ShrineHeader({
   characterName,
@@ -18,7 +15,7 @@ export function ShrineHeader({
   ...props
 }: ShrineCharacterProps) {
   const { t } = useTranslation();
-  const contentNavRef = React.useRef<HTMLDivElement | null>(null);
+  // const contentNavRef = React.useRef<HTMLDivElement | null>(null);
 
   return (
     <header className="bg-black w-screen dark:bg-(--surface) pt-22 md:pt-20 relative block pb-10 z-9">
@@ -47,7 +44,8 @@ export function ShrineHeader({
               <div className="basis-10">
                 <CircleIcon className="text-accent h-21 w-21" />
               </div>
-              <div className="text-white uppercase font-mono font-black -leading-1" __dangerouslySetInnerHTML={{html: series}} />
+              <div className="text-white uppercase font-mono font-black -leading-1" 
+              dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(series)}} />
                 
               <div className="block text-accent strip-background w-full h-21"></div>
             </div>

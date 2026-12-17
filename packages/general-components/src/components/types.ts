@@ -13,6 +13,7 @@ import type { TooltipContent } from './ui/tooltip';
 export interface ImageProps {
   src: string;
   alt: string;
+  width?: string;
   className?: string;
 }
 
@@ -696,9 +697,67 @@ export type YoutubeOnHoverProps = {
 
 export interface ShrineCharacterProps {
   characterName: string;
-  name: string;
+  name?: string;
+  quote?: string;
+  series: string | Node;
   image: ImageProps;
-  description: string;
+  description?: string;
   biography?: string;
   gallery?: ImageProps[];
+  // character?: ShrineCharaterDetailProps[];
+  className?: string;
 }
+
+export type ShrineCharaterDetailProps = {
+  character: {
+    id: string;
+    type: string;
+    title: string;
+    name: string;
+    image: ImageProps;
+    quote: string;
+    series: string;
+    sections: CharacterSections[];
+    content: CharacterSections[];
+  };
+  className: string;
+}
+
+export type CharacterSections = {
+  id: string;
+  title: string;
+  intro_label: string;
+  character: {
+    name: string;
+    quote: string;
+    series: string;
+    content: object;
+    image: ImageProps;
+  };
+  summary: string;
+  name: string;
+  quote: string;
+  series: string;
+  groups?: {
+    id: string;
+    title: string;
+    items: string[];
+  }[];
+  items?: {
+    id: string;
+    title: string;
+    description: string;
+    character_tags: string[];
+    image: ImageProps;
+    src?: string;
+    alt?: string;
+  }
+  stats?: {
+    id: string;
+    label: string;
+    icon: string;
+    value: string;
+  }[];
+  image: ImageProps;
+}
+

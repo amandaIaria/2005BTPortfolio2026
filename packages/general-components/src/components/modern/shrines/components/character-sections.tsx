@@ -9,9 +9,9 @@ import type { ShrineCharacterProps } from '@packages/general-components/src/comp
 import { PortfolioImage } from '../../../atoms/portfolio-image';
 import { CircleIcon } from '@phosphor-icons/react';
 
-function Title({copy}) {
+function Title({copy, id}) {
     return (
-        <div className="p-10 bg-foreground mb-6">
+        <div className="p-10 bg-foreground mb-6" id={id}>
             <h2 className="border-0 font-black uppercase text-background font-inter">
                 {copy}
             </h2>
@@ -44,14 +44,14 @@ function Columns({columns, content}) {
     )
 }
 
-export function CharacterSections({ children, title, className }) {
+export function CharacterSections({ children, title, className, id }) {
     return (
         <section 
-                className="max-w-300 mx-auto w-full">
+                className=" w-full">
             <div 
                 className="px-4 md:px-0 w-full"
                 data-component="character-section">
-                    <Title copy={title} />
+                    <Title copy={title} id={id} />
                     <div className={ `flex flex-nowrap gap-6 ${className}` }>
                         { children }
                     </div>

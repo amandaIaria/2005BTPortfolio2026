@@ -186,7 +186,6 @@ function Episodes({ items }) {
                   </div>
 
                   <div className="grid items-center justify-center h-full">
-                    
                     <PortfolioImage
                       cn="rounded-full h-[185px] w-[185px] aspect-square overflow-hidden"
                       imageClasses="h-full"
@@ -194,7 +193,7 @@ function Episodes({ items }) {
                         src: ep?.image?.src,
                         alt: ep?.image?.alt,
                       }}
-                    />  
+                    />
                   </div>
                 </div>
               ))}
@@ -207,32 +206,45 @@ function Episodes({ items }) {
 }
 
 export function CharacterContent({ content }) {
+  const { t } = useTranslation();
   return (
     <div className="relative z-5">
       <div className="absolute z-1 bg-background/95 blur-3xl inset-0" />
-      <div className="relative z-2">
-        {content.map((section, indx) => (
-          <>
-            <CharacterSections title={section.title} className="">
-              {section.type === 'stats' && (
-                <Stats
-                  stats={section.stats}
-                  intro_label={section.intro_label}
-                  summary={section.summary}
-                />
-              )}
-              {section.type === 'history' && (
-                <History groups={section.groups} />
-              )}
-              {section.type === 'image-gallery' && (
-                <Images images={section.items} />
-              )}
-              {section.type === 'episode-list' && (
-                <Episodes items={section.items} />
-              )}
-            </CharacterSections>
-          </>
-        ))}
+      <div className="relative z-2  ml-[150px] ">
+        <div className="flex gap-10 max-w-[1400px] mx-auto">
+            <div className="basis-[1200px]">
+            {content.map((section, indx) => (
+                <>
+                <CharacterSections
+                    title={section.title}
+                    id={section.id}
+                    className=""
+                >
+                    {section.type === 'stats' && (
+                    <Stats
+                        stats={section.stats}
+                        intro_label={section.intro_label}
+                        summary={section.summary}
+                    />
+                    )}
+                    {section.type === 'history' && (
+                    <History groups={section.groups} />
+                    )}
+                    {section.type === 'image-gallery' && (
+                    <Images images={section.items} />
+                    )}
+                    {section.type === 'episode-list' && (
+                    <Episodes items={section.items} />
+                    )}
+                </CharacterSections>
+                </>
+            ))}
+            </div>
+            <StickySideNav
+            content={{content: content}}
+            navLabel={t('shrines.navSidebarLabel')}
+            />
+        </div>
       </div>
     </div>
   );
