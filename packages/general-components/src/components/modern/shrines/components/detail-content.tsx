@@ -5,15 +5,11 @@ import { ImageModal } from '../../../image-modal';
 import React from 'react';
 import { PortfolioImage } from '../../../atoms/portfolio-image';
 import DOMPurify from 'dompurify';
-
-interface CopyImage {
-  src: string;
-  alt: string;
-}
+import type { ImageProps, DetailCharacterProps } from '../../../types';
 
 interface CopyWithImagesProps {
   copy: string;
-  images?: CopyImage[];
+  images?: ImageProps;
 }
 
 export const CopyWithImages = ({ copy, images }: CopyWithImagesProps) => {
@@ -48,7 +44,7 @@ export const CopyWithImages = ({ copy, images }: CopyWithImagesProps) => {
   );
 };
 
-export function DetailContent({ shrine }) {
+export function DetailContent({ shrine }: DetailCharacterProps) {
   const { t } = useTranslation();
 
   return (
@@ -72,27 +68,27 @@ export function DetailContent({ shrine }) {
               id="main-characters"
               className=""
             >
-              ds
+              <div>sdf</div>
             </CharacterSections>
 
             <CharacterSections title="arcs" id="main-characters" className="">
               <div className="w-full grid gap-6">
                 {shrine.content.map(
-                  (section, indx) =>
+                  (content, indx: number) =>
                     indx > 0 && (
-                      <React.Fragment key={`${section.id}__${indx}_${indx}`}>
-                        {section.title && (
+                      <React.Fragment key={`${content.id}__${indx}_${indx}`}>
+                        {content.title && (
                           <h3
-                            id={section.id}
+                            id={content.id}
                             className="border-b-2 pb-4 mb-4 block w-full text-foreground scroll-mt-30.5"
                           >
-                            {section.title}
+                            {content.title}
                           </h3>
                         )}
-                        {section.copy && (
+                        {content.copy && (
                           <CopyWithImages
-                            copy={section.copy}
-                            images={section.image}
+                            copy={content.copy}
+                            images={content.image}
                           />
                         )}
                       </React.Fragment>
@@ -102,7 +98,7 @@ export function DetailContent({ shrine }) {
             </CharacterSections>
 
             <CharacterSections title="Gallery" id="gallery" className="">
-              {shrine.gallery.map((image, index) => (
+              {shrine.gallery.map((image: ImageProps, index: number) => (
                 <div
                   key={index}
                   className="aspect-square overflow-hidden bg-(--surface)"

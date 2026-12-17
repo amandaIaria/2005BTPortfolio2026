@@ -536,6 +536,7 @@ export interface ShrineItemProps {
   gallery?: ImageProps[];
   content?: ShrineContentBlockProps[];
   characters?: ShrineCharacterProps[];
+  shrine?: DetailCharacterProps[];
 }
 
 export interface ShrineListingProps {
@@ -706,6 +707,18 @@ export interface ShrineCharacterProps {
   gallery?: ImageProps[];
   // character?: ShrineCharaterDetailProps[];
   className?: string;
+}
+
+export interface DetailCharacterProps {
+  shrine: {
+    content: {
+      title: string;
+      id: string;
+      copy: string  ;
+      image: ImageProps;
+    }[];
+    gallery: ImageProps[];
+  };
 }
 
 export type ShrineCharaterDetailProps = {
