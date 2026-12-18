@@ -44,6 +44,7 @@ export function PortfolioImage({
         {...dimensions}
         breakpoints={[400, 800, 1200, 1980]}
         transformer={transform}
+        loading='lazy'
         operations={{
           fit: 'cover',
           fm: 'webp',

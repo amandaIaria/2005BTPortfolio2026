@@ -125,7 +125,6 @@ export { SidebarOld } from './components/2005/sidebar-old';
 export { ArtGallery } from './components/modern/art-gallery';
 export { ShrineListing } from './components/modern/shrines/shrine-listing';
 export { ShrineDetail } from './components/modern/shrines/shrine-detail';
-export { CharacterProfileCard } from './components/modern/character-profile-card';
 export { HomeLoadingOverlay } from './components/modern/home-loading-overlay';
 export { default as LoadInCard } from './components/modern/load-in-card';
 export { HomepageNavigation } from './components/modern/homepage-navigation';

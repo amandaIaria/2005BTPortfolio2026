@@ -229,7 +229,10 @@
                       "season": 2,
                       "episode": 2,
                       "description": "Samantha Carter becomes the host of a Goa'uld when she was trying to save the life of the previous host.",
-                      "character_tags": ["Tok'ra", "assassin"],
+                      "character_tags": [
+                        "Tok'ra",
+                        "assassin"
+                      ],
                       "image": {
                         "src": "/img/shrines/stargate/characters/sam/Rectangle 30.png",
                         "alt": "kjh",
@@ -244,7 +247,10 @@
                       "season": 3,
                       "episode": 4,
                       "description": "An alien incursion takes control of the base.",
-                      "character_tags": ["Tok'ra", "assassin"],
+                      "character_tags": [
+                        "Tok'ra",
+                        "assassin"
+                      ],
                       "image": {
                         "src": "/img/shrines/stargate/characters/sam/Rectangle 32.png",
                         "alt": "kjh",
@@ -259,7 +265,10 @@
                       "season": 4,
                       "episode": 4,
                       "description": "The SGC is visited by a Tok'ra named Anise who brings some armbands used by the soldiers of a long extinct race, which are supposed to increase the abilities of the wearers. O'Neill, Carter and Jackson put the armbands on and it increases their physical strength, but it also causes them to make rash decisions. Can they get the armbands off before they cause their deaths?",
-                      "character_tags": ["Tok'ra", "assassin"],
+                      "character_tags": [
+                        "Tok'ra",
+                        "assassin"
+                      ],
                       "image": {
                         "src": "/img/shrines/stargate/characters/sam/Rectangle 33.png",
                         "alt": "kjh",
@@ -272,7 +281,10 @@
                       "season": 4,
                       "episode": 5,
                       "description": "When an SG-team member tries to assassinate the Tok'ra leader, it is believed that some of the SGC have been converted into Za'tarc - programmed assassins. The Tok'ra Freya comes to the SGC with Martouf to try and test all SG-team members. But the Za'tarc detector suggests that O'Neill and Carter are actually Za'tarcs. Is this correct and is there another Za'tarc at the SGC?",
-                      "character_tags": ["Tok'ra", "assassin"],
+                      "character_tags": [
+                        "Tok'ra",
+                        "assassin"
+                      ],
                       "image": {
                         "src": "/img/shrines/stargate/characters/sam/Rectangle 34.png",
                         "alt": "kjh",
@@ -287,7 +299,10 @@
                       "season": 7,
                       "episode": 4,
                       "description": "During an engine cool down break from hyperspace travel the crew of the Prometheus, with Major Carter as an advisor, encounter a space craft of unknown configuration. They hail the ship to no avail; the unknown craft opens fire upon the Prometheus. Carter attempts to override the safety protocols on the hyperdrive to make a short jump into a gas cloud, but in the attempt is knocked unconscious. She awakes to find the ship devoid of all its crew and, as she tries to escape the gas cloud by herself, she begins to hallucinate.",
-                      "character_tags": ["Tok'ra", "assassin"],
+                      "character_tags": [
+                        "Tok'ra",
+                        "assassin"
+                      ],
                       "image": {
                         "src": "/img/shrines/stargate/characters/sam/Rectangle 35.png",
                         "alt": "kjh",
@@ -338,7 +353,7 @@
           "id": "tealc",
           "name": "Teal'c",
           "series": "<span className=\"text-4xl\">stargate</span><br /><span className=\"text-5xl text-accent\">SG-1</span>",
-          "quote": "Indeed.",
+          "quote": "A serpent guard, a Horus guard and a Setesh guard meet on a neutral planet. It is a tense moment. The serpent guard's eyes glow. The Horus guard's beak glistens.The Setesh guard's nose drips.",
           "cardImage": {
             "src": "/img/shrines/stargate/characters/tealc.png",
             "alt": "kjh",

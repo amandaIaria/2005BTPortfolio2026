@@ -18,6 +18,7 @@ import type {
   CharacterStatsSection,
   ImageProps,
 } from '../../../types';
+import React, { useRef } from 'react';
 
 function Tags({ copy }: { copy: string }) {
   return (
@@ -31,10 +32,13 @@ function Tags({ copy }: { copy: string }) {
 }
 
 function Stats({
+  id,
   stats,
   intro_label,
   summary,
-}: Pick<CharacterStatsSection, 'stats' | 'intro_label' | 'summary'>) {
+}: Pick<CharacterStatsSection, 'stats' | 'intro_label' | 'summary'> & {
+  id: string;
+}) {
   const ArrayOfIcons = {
     pencil: <PencilIcon className="text-foreground h-10 w-10" />,
     star: <StarIcon className="text-foreground h-10 w-10" />,
@@ -43,7 +47,9 @@ function Stats({
   return (
     <>
       <div className="w-full">
-        <h3 className="pb-4 font-mono text-right font-bold">{intro_label}</h3>
+        <h3 id={`${id}-intro`} className="pb-4 font-mono text-right font-bold">
+          {intro_label}
+        </h3>
 
         <div className="w-full grid gap-6">
           <div className="w-full">
@@ -65,8 +71,8 @@ function Stats({
 
       <div className="w-full grid gap-6">
         <div className="w-full flex flex-col gap-4">
-          {stats.map((stat) => (
-            <>
+          {stats.map((stat, idx) => (
+            <React.Fragment key={`stats__${idx}`}>
               <div className="flex gap-4">
                 <div className="w-full basis-[58px] h-full">
                   <div className="strip-background text-accent grid items-center justify-center rounded-full h-20 w-20">
@@ -87,7 +93,7 @@ function Stats({
                 </div>
               </div>
               <div className="h-6 bg-foreground w-full block"></div>
-            </>
+            </React.Fragment>
           ))}
         </div>
       </div>
@@ -96,11 +102,13 @@ function Stats({
 }
 
 function History({ groups }: Pick<CharacterHistorySection, 'groups'>) {
-  return groups.map((group) => (
-    <>
+  return groups.map((group, idx) => (
+    <React.Fragment key={`History__${idx}`}>
       <div className="w-full">
         <div>
-          <h3 className="pb-4 font-extrabold uppercase">{group.title}</h3>
+          <h3 id={group.id} className="pb-4 font-extrabold uppercase">
+            {group.title}
+          </h3>
           <div className="flex flex-nowrap gap-4 h-2 mb-4">
             <div className="w-full bg-foreground"></div>
             <div className="w-full bg-accent basis-25"></div>
@@ -115,7 +123,8 @@ function History({ groups }: Pick<CharacterHistorySection, 'groups'>) {
           </ul>
         </div>
       </div>
-    </>
+    </React.Fragment>
+    
   ));
 }
 
@@ -155,9 +164,9 @@ function Episodes({ items }: Pick<CharacterEpisodeListSection, 'items'>) {
                 >
                   <div className="flex-1">
                     <div className="grid gap-4 mb-4">
-                      <div className="uppercase text-foreground text-4xl font-inter font-black">
+                      <h3 className="uppercase text-foreground text-4xl font-inter font-black">
                         {ep.title}
-                      </div>
+                      </h3>
 
                       <div className="font-light bg-foreground text-background p-2">
                         SEASON {ep.season}
@@ -216,41 +225,45 @@ export function CharacterContent({
   content: CharacterContentSection[];
 }) {
   const { t } = useTranslation();
+  const detailRef = useRef<HTMLDivElement | null>(null);
   return (
     <div className="relative z-5">
       <div className="absolute z-1 bg-background/95 blur-3xl inset-0" />
-      <div className="relative z-2  ml-[150px] ">
-        <div className="flex gap-10 max-w-[1400px] mx-auto">
-          <div className="basis-[1200px]">
+      <div className="relative z-2  ml-[250px] ">
+        <div className="flex gap-10 max-w-[1500px] mx-auto">
+          <div className="basis-[1200px]" ref={detailRef}>
             {content.map((section) => (
-              <CharacterSections
-                key={section.id}
-                title={section.title}
-                id={section.id}
-                className=""
-              >
-                {section.type === 'stats' && (
-                  <Stats
-                    stats={section.stats}
-                    intro_label={section.intro_label}
-                    summary={section.summary}
-                  />
-                )}
-                {section.type === 'history' && (
-                  <History groups={section.groups} />
-                )}
-                {section.type === 'image-gallery' && (
-                  <Images images={section.items} />
-                )}
-                {section.type === 'episode-list' && (
-                  <Episodes items={section.items} />
-                )}
-              </CharacterSections>
+              <React.Fragment key={section.id}>
+                <CharacterSections
+                  title={section.title}
+                  id={section.id}
+                  className=""
+                >
+                  {section.type === 'stats' && (
+                    <Stats
+                      id={section.id}
+                      stats={section.stats}
+                      intro_label={section.intro_label}
+                      summary={section.summary}
+                    />
+                  )}
+                  {section.type === 'history' && (
+                    <History groups={section.groups} />
+                  )}
+                  {section.type === 'image-gallery' && (
+                    <Images images={section.items} />
+                  )}
+                  {section.type === 'episode-list' && (
+                    <Episodes items={section.items} />
+                  )}
+                </CharacterSections>
+              </React.Fragment>
             ))}
           </div>
           <StickySideNav
             content={{ content: content }}
             navLabel={t('shrines.navSidebarLabel')}
+            containerRef={detailRef}
           />
         </div>
       </div>

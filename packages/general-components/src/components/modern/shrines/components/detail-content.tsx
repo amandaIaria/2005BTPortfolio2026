@@ -47,13 +47,14 @@ export const CopyWithImages = ({ copy, images }: CopyWithImagesProps) => {
 
 export function DetailContent({ shrine }: DetailCharacterProps) {
   const { t } = useTranslation();
+  const detailRef = React.useRef<HTMLDivElement | null>(null);
 
   return (
     <div className="relative z-5">
       <div className="absolute z-1 bg-background/95 blur-3xl inset-0" />
-      <div className="relative z-2  ml-[150px] ">
-        <div className="flex gap-10 max-w-[1400px] mx-auto">
-          <div className="basis-[1200px]">
+      <div className="relative z-2  ml-[250px] ">
+        <div className="flex gap-10 max-w-[1500px] mx-auto">
+          <div className="basis-[1200px]" ref={detailRef}>
             <CharacterSections
               title={shrine.content[0].title}
               id={shrine.content[0].id}
@@ -82,11 +83,12 @@ export function DetailContent({ shrine }: DetailCharacterProps) {
                   series=""
                   content={character.content}
                   key={`${character.name}_${index}`}
+                  align={index > 1 ? 'right' : 'left'}
                 />
               ))}
             </CharacterSections>
 
-            <CharacterSections title="arcs" id="main-characters" className="">
+            <CharacterSections title="arcs" id="arcs" className="">
               <div className="w-full grid gap-6">
                 {shrine.content.map(
                   (content, indx: number) =>
@@ -132,6 +134,7 @@ export function DetailContent({ shrine }: DetailCharacterProps) {
           <StickySideNav
             content={{ content: shrine.content }}
             navLabel={t('shrines.navSidebarLabel')}
+            containerRef={detailRef}
           />
         </div>
       </div>

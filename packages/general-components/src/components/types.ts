@@ -627,6 +627,7 @@ export interface CaseStudyDetailProps extends React.ComponentProps<'div'> {
 export interface StickySideNavProps {
   content: { content?: Array<{ id: string; title: string }> };
   navLabel: string;
+  containerRef?: React.RefObject<HTMLElement | null>;
 }
 
 // modern/load-in-card.tsx
