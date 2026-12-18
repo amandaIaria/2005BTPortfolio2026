@@ -1,9 +1,7 @@
 import { Container, ShrineDetailCharacter } from '@general/components';
 import json from '@json/data/json/shrines.json';
 import { notFound, useParams } from '@tanstack/react-router';
-import type {
-  ShrineItemProps,
-} from '@general/components';
+import type { ShrineItemProps } from '@general/components';
 
 function ModernShrineDetailCharacterPage() {
   const { slug, characterName } = useParams({
@@ -27,8 +25,11 @@ function ModernShrineDetailCharacterPage() {
   }
 
   return (
-    <Container className="bg-background" data-component="shrine-detail-character-page">
-      <ShrineDetailCharacter character={character} />
+    <Container
+      className="bg-background"
+      data-component="shrine-detail-character-page"
+    >
+      <ShrineDetailCharacter character={character} shrineSlug={shrine.slug} />
     </Container>
   );
 }

@@ -98,6 +98,7 @@ export { AppHeader } from './components/app-header';
 export { AnimatedTitle } from './components/2005/animated-title';
 export { GlitchEffect } from './components/glitch-effect';
 export { Slider } from './components/slider';
+export { CharacterDetailCard } from './components/modern/shrines/components/character-detail-card';
 export {
   Tooltip,
   TooltipContent,
@@ -114,7 +115,7 @@ export { PageTransitionProvider } from './components/page-transition/page-transi
 export { usePageTransition } from './components/page-transition/page-transition-context';
 export { ExternalTransitionLink } from './components/page-transition/external-transition-link';
 export { InternalTransitionLink } from './components/page-transition/internal-transition-link';
-export { PortfolioImage } from './components/atoms/portfolio-image'
+export { PortfolioImage } from './components/atoms/portfolio-image';
 
 // 2005 theme components
 export { ImageHeader } from './components/2005/image-header';
@@ -138,8 +139,8 @@ export { ShrineListingCard } from './components/modern/shrines/shrine-listing-ca
 export { YoutubeOnHover } from './components/atoms/youtube-onhover';
 export { ShrineDetailCharacter } from './components/modern/shrines/shrine-detail-character';
 export { ShrineHeader } from './components/modern/shrines/components/shrine-header';
-export {CharacterContent} from './components/modern/shrines/components/character-content';
-export {DetailContent} from './components/modern/shrines/components/detail-content';
+export { CharacterContent } from './components/modern/shrines/components/character-content';
+export { DetailContent } from './components/modern/shrines/components/detail-content';
 
 // Pages
 export { default as UiKitPage } from './pages/ui-kit-page';
@@ -203,6 +204,13 @@ export type {
   ShrineListItemProps,
   ShrineContentBlockProps,
   ShrineItemProps,
+  CharacterContentSection,
+  CharacterEpisode,
+  CharacterHistorySection,
+  CharacterImageGallerySection,
+  CharacterEpisodeListSection,
+  CharacterStat,
+  CharacterStatsSection,
   ShrineListingProps,
   ShrineDetailProps,
   ArtItemProps,

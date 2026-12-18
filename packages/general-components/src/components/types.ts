@@ -535,7 +535,7 @@ export interface ShrineItemProps {
   image: ImageProps;
   gallery?: ImageProps[];
   content?: ShrineContentBlockProps[];
-  characters?: ShrineCharacterProps[];
+  characters?: ShrineCharacterEntryProps[];
   shrine?: DetailCharacterProps[];
 }
 
@@ -693,12 +693,13 @@ export interface SocialBarProps extends React.ComponentProps<'div'> {
 export type YoutubeOnHoverProps = {
   video: {
     id: string;
-  }
-}
+  };
+};
 
 export interface ShrineCharacterProps {
+  shrineSlug: string;
   characterName?: string;
-  type: "series" | "character";
+  type: 'series' | 'character';
   quote?: string;
   series: string | Node;
   image: ImageProps;
@@ -709,44 +710,107 @@ export interface ShrineCharacterProps {
   className?: string;
 }
 
+export interface ShrineCharacterEntryProps {
+  id: string;
+  name: string;
+  quote: string;
+  series: string;
+  cardImage: ImageProps;
+  image: ImageProps;
+  content: CharacterContentSection[];
+  link?: NavLinkProps;
+}
+
+export interface CharacterStat {
+  id: string;
+  label: string;
+  icon: 'calendar' | 'star' | 'pencil';
+  value: string;
+}
+
+export interface CharacterEpisode {
+  id: string;
+  title: string;
+  season: number;
+  episode: number;
+  description: string;
+  character_tags: string[];
+  image: ImageProps;
+}
+
+interface CharacterContentBase {
+  id: string;
+  title: string;
+}
+
+export interface CharacterStatsSection extends CharacterContentBase {
+  type: 'stats';
+  intro_label: string;
+  summary: string;
+  stats: CharacterStat[];
+}
+
+export interface CharacterHistorySection extends CharacterContentBase {
+  type: 'history';
+  groups: {
+    id: string;
+    title: string;
+    items: string[];
+    raw_text?: string;
+    itemization_status?: string;
+  }[];
+}
+
+export interface CharacterImageGallerySection extends CharacterContentBase {
+  type: 'image-gallery';
+  items: ImageProps[];
+  placeholder_count?: number;
+  captions_status?: string;
+}
+
+export interface CharacterEpisodeListSection extends CharacterContentBase {
+  type: 'episode-list';
+  items: Record<string, CharacterEpisode[]>[];
+}
+
+export type CharacterContentSection =
+  | CharacterStatsSection
+  | CharacterHistorySection
+  | CharacterImageGallerySection
+  | CharacterEpisodeListSection;
+
 export interface DetailCharacterProps {
   shrine: {
+    slug: string;
     content: {
       title: string;
       id: string;
-      copy: string  ;
+      copy: string;
       image: ImageProps;
     }[];
     gallery: ImageProps[];
+    characters: CharacterCardProps[];
   };
 }
 
 export type ShrineCharaterDetailProps = {
+  shrineSlug: string;
   character: {
     id: string;
-    type: string;
-    title: string;
     name: string;
     image: ImageProps;
     quote: string;
     series: string;
-    sections: CharacterSections[];
-    content: CharacterSections[];
+    content: CharacterContentSection[];
   };
-  className: string;
-}
+  className?: string;
+};
 
 export type CharacterSections = {
   id: string;
   title: string;
   intro_label: string;
-  character: {
-    name: string;
-    quote: string;
-    series: string;
-    content: object;
-    image: ImageProps;
-  };
+  character: CharacterCardProps;
   summary: string;
   name: string;
   quote: string;
@@ -764,7 +828,7 @@ export type CharacterSections = {
     image: ImageProps;
     src?: string;
     alt?: string;
-  }
+  };
   stats?: {
     id: string;
     label: string;
@@ -772,5 +836,11 @@ export type CharacterSections = {
     value: string;
   }[];
   image: ImageProps;
-}
+};
 
+export type CharacterCardProps = Pick<
+  ShrineCharacterEntryProps,
+  'id' | 'name' | 'quote' | 'series' | 'content' | 'cardImage' | 'link'
+> & {
+  align: 'left' | 'right';
+};

@@ -7,6 +7,7 @@ import { CharacterContent } from './components/character-content';
 
 function ShrineDetailCharacter({
   character,
+  shrineSlug,
   className,
   ...props
 }: ShrineCharaterDetailProps) {
@@ -18,15 +19,16 @@ function ShrineDetailCharacter({
       {...props}
     >
       <ShrineHeader
+        shrineSlug={shrineSlug}
         type="character"
         characterName={character.name}
         image={character.image}
         quote={character.quote}
         series={character.series}
       />
-      
+
       <CharacterContent content={character.content} />
-      
+
       <Footer />
     </div>
   );

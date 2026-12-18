@@ -11,8 +11,15 @@ import { CharacterSections } from './character-sections';
 import { PencilIcon } from '@phosphor-icons/react/dist/ssr';
 import { ExternalTransitionLink } from '../../../page-transition/external-transition-link';
 import { PortfolioButton } from '../../../atoms/portfolio-button';
+import type {
+  CharacterContentSection,
+  CharacterEpisodeListSection,
+  CharacterHistorySection,
+  CharacterStatsSection,
+  ImageProps,
+} from '../../../types';
 
-function Tags({ copy }) {
+function Tags({ copy }: { copy: string }) {
   return (
     <div className="w-auto flex flex-nowrap gap-2">
       <div className="bg-foreground text-background uppercase font-black p-2">
@@ -23,7 +30,11 @@ function Tags({ copy }) {
   );
 }
 
-function Stats({ stats, intro_label, summary }) {
+function Stats({
+  stats,
+  intro_label,
+  summary,
+}: Pick<CharacterStatsSection, 'stats' | 'intro_label' | 'summary'>) {
   const ArrayOfIcons = {
     pencil: <PencilIcon className="text-foreground h-10 w-10" />,
     star: <StarIcon className="text-foreground h-10 w-10" />,
@@ -54,7 +65,7 @@ function Stats({ stats, intro_label, summary }) {
 
       <div className="w-full grid gap-6">
         <div className="w-full flex flex-col gap-4">
-          {stats.map((stat, idx) => (
+          {stats.map((stat) => (
             <>
               <div className="flex gap-4">
                 <div className="w-full basis-[58px] h-full">
@@ -84,7 +95,7 @@ function Stats({ stats, intro_label, summary }) {
   );
 }
 
-function History({ groups }) {
+function History({ groups }: Pick<CharacterHistorySection, 'groups'>) {
   return groups.map((group) => (
     <>
       <div className="w-full">
@@ -108,7 +119,7 @@ function History({ groups }) {
   ));
 }
 
-function Images({ images }) {
+function Images({ images }: { images: ImageProps[] }) {
   return images.map((image, idx) => (
     <div className="w-full" key={`images__${idx}`}>
       <ImageModal
@@ -122,7 +133,7 @@ function Images({ images }) {
   ));
 }
 
-function Episodes({ items }) {
+function Episodes({ items }: Pick<CharacterEpisodeListSection, 'items'>) {
   return (
     <div className="grid">
       {Object.entries(items[0]).map(([seasonName, episodes]) => (
@@ -159,7 +170,7 @@ function Episodes({ items }) {
 
                     <div className="flex justify-between">
                       <div className="w-auto flex flex-col gap-4">
-                        {ep?.character_tags?.map((tag, tagIdx) => (
+                        {ep.character_tags.map((tag, tagIdx) => (
                           <Tags copy={tag} key={`${tag}__${tagIdx}`} />
                         ))}
                       </div>
@@ -184,8 +195,8 @@ function Episodes({ items }) {
                       cn="rounded-full h-[185px] w-[185px] aspect-square overflow-hidden"
                       imageClasses="h-full"
                       image={{
-                        src: ep?.image?.src,
-                        alt: ep?.image?.alt,
+                        src: ep.image.src,
+                        alt: ep.image.alt,
                       }}
                     />
                   </div>
@@ -199,45 +210,48 @@ function Episodes({ items }) {
   );
 }
 
-export function CharacterContent({ content }) {
+export function CharacterContent({
+  content,
+}: {
+  content: CharacterContentSection[];
+}) {
   const { t } = useTranslation();
   return (
     <div className="relative z-5">
       <div className="absolute z-1 bg-background/95 blur-3xl inset-0" />
       <div className="relative z-2  ml-[150px] ">
         <div className="flex gap-10 max-w-[1400px] mx-auto">
-            <div className="basis-[1200px]">
-            {content.map((section, indx) => (
-                <>
-                <CharacterSections
-                    title={section.title}
-                    id={section.id}
-                    className=""
-                >
-                    {section.type === 'stats' && (
-                    <Stats
-                        stats={section.stats}
-                        intro_label={section.intro_label}
-                        summary={section.summary}
-                    />
-                    )}
-                    {section.type === 'history' && (
-                    <History groups={section.groups} />
-                    )}
-                    {section.type === 'image-gallery' && (
-                    <Images images={section.items} />
-                    )}
-                    {section.type === 'episode-list' && (
-                    <Episodes items={section.items} />
-                    )}
-                </CharacterSections>
-                </>
+          <div className="basis-[1200px]">
+            {content.map((section) => (
+              <CharacterSections
+                key={section.id}
+                title={section.title}
+                id={section.id}
+                className=""
+              >
+                {section.type === 'stats' && (
+                  <Stats
+                    stats={section.stats}
+                    intro_label={section.intro_label}
+                    summary={section.summary}
+                  />
+                )}
+                {section.type === 'history' && (
+                  <History groups={section.groups} />
+                )}
+                {section.type === 'image-gallery' && (
+                  <Images images={section.items} />
+                )}
+                {section.type === 'episode-list' && (
+                  <Episodes items={section.items} />
+                )}
+              </CharacterSections>
             ))}
-            </div>
-            <StickySideNav
-            content={{content: content}}
+          </div>
+          <StickySideNav
+            content={{ content: content }}
             navLabel={t('shrines.navSidebarLabel')}
-            />
+          />
         </div>
       </div>
     </div>

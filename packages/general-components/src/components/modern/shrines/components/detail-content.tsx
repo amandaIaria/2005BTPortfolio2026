@@ -6,6 +6,7 @@ import React from 'react';
 import { PortfolioImage } from '../../../atoms/portfolio-image';
 import DOMPurify from 'dompurify';
 import type { ImageProps, DetailCharacterProps } from '../../../types';
+import { CharacterDetailCard } from './character-detail-card';
 
 interface CopyWithImagesProps {
   copy: string;
@@ -68,7 +69,21 @@ export function DetailContent({ shrine }: DetailCharacterProps) {
               id="main-characters"
               className=""
             >
-              <div>sdf</div>
+              {shrine.characters.map((character, index) => (
+                <CharacterDetailCard
+                  id={character.id}
+                  name={character.name}
+                  quote={character.quote}
+                  cardImage={character.cardImage}
+                  link={{
+                    href: `/shrines/${shrine.slug}/character/${character.id}`,
+                    label: 'To Profile',
+                  }}
+                  series=""
+                  content={character.content}
+                  key={`${character.name}_${index}`}
+                />
+              ))}
             </CharacterSections>
 
             <CharacterSections title="arcs" id="main-characters" className="">

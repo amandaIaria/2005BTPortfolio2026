@@ -7,21 +7,24 @@ import { DetailContent } from './components/detail-content';
 function ShrineDetail({ shrine, className, ...props }: ShrineDetailProps) {
   return (
     <div data-component="shrine-detail" className={cn(className)} {...props}>
-       <ShrineHeader
-              type="series"
-              image={shrine.image}
-              quote={shrine.description}
-              series={shrine.title}
-            />
+      <ShrineHeader
+        shrineSlug={shrine.slug}
+        type="series"
+        image={shrine.image}
+        quote={shrine.description}
+        series={shrine.title}
+      />
 
       <DetailContent
         shrine={{
           ...shrine,
-          content: shrine.content?.map((block) => ({
-            ...block,
-            image: block.image!,
-          })) ?? [],
+          content:
+            shrine.content?.map((block) => ({
+              ...block,
+              image: block.image!,
+            })) ?? [],
           gallery: shrine.gallery ?? [],
+          characters: shrine.characters ?? [],
         }}
       />
 
