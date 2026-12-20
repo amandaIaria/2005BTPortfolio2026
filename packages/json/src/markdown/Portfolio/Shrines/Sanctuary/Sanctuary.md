@@ -2,6 +2,10 @@
 
 Sanctuary For All
 
+## Image
+"src": "/img/shrines/sanctuary/sanctuary.jpg",
+"alt": "A gothic sanctuary lit at dusk"
+
 ## Tagline
 
 A refuge for the abnormal, keeping the world safe from what it cannot understand.
@@ -20,30 +24,116 @@ At the center of it is Dr. Helen Magnus, a 157 year old scientist who runs a net
 
 Where it gets really good is the Victorian backstory. Magnus was part of a group called the Five, along with Nikola Tesla, John Druitt, James Watson, and Nigel Griffin, all of them Victorian era scientists who experimented on themselves with abnormal source blood and came out the other side with extended life and strange abilities. Half the fun of the show is those flashbacks and how they tie into what's happening in the present day plotlines with the Cabal.
 
-It only ran four seasons before Syfy cancelled it, and the ending feels a little rushed because of that, but I still go back to it.
+It only ran four seasons before Syfy cancelled it, and the ending feels a little rushed because of that (which it was), but I still go back to it.
 
 ### Cast
 
-Dr. Helen Magnus: Founder and head of the Sanctuary network. Over 150 years old thanks to abnormal blood, brilliant, and carrying about a century and a half of guilt and secrets around with her.
+#### Dr. Helen Magnus: 
+Quote:  
 
-Will Zimmerman: A criminal psychologist Magnus recruits early on. He's the audience surrogate for a while, the normal guy getting pulled into her world, but he grows into it fast.
+CardImage: "/img/shrines/sanctuary/",
 
-Kate Freelander: A former con artist and thief who ends up working security for the Sanctuary. Prickly, funny, good in a fight.
+#### Will Zimmerman: 
+Quote:  
 
-Henry Foss: The resident tech genius who also happens to be a werewolf, or an "HAP" as the show insists on calling it. Builds most of the gadgets and holds the place together.
+CardImage: "/img/shrines/sanctuary/",
 
-John Druitt: Also known as Jack the Ripper. Magnus's former lover from her Victorian days, gained the ability to teleport through space after the Five's experiments, and spends most of the show somewhere between villain and tragic ally.
+#### Kate Freelander: 
+Quote:  
 
-Ashley Magnus: Helen's daughter, a field agent for the Sanctuary. Leaves the show partway through, which changes the whole family dynamic for the back half.
+CardImage: "/img/shrines/sanctuary/",
+
+#### Henry Foss: 
+Quote:  
+
+CardImage: "/img/shrines/sanctuary/",
+
+#### John Druitt: 
+Quote:  
+
+CardImage: "/img/shrines/sanctuary/",
+
+#### Ashley Magnus: 
+Quote:  
+
+CardImage: "/img/shrines/sanctuary/",
 
 ### Seasons
 
-Season one is mostly setup, introducing Will, the concept of abnormals, and the network of sanctuaries, while dropping hints about Magnus's past with the Five.
+### First season
 
-Season two digs further into the Cabal, a shadowy organization that wants to weaponize abnormals, and it's also where Ashley's arc comes to a head.
+Main article: [Sanctuary (season 1)](https://en.wikipedia.org/wiki/Sanctuary_\(season_1\) "Sanctuary (season 1)")
 
-Season three shifts things again after the Cabal storyline wraps, bringing John Druitt further into the fold and leaning harder into the Victorian era mythology.
+The history of Dr. Magnus is gradually revealed. In her youth she was trained by her father, a gifted Victorian-era scientist, to study the world and protect the unusual. Helen was a member of a group of experimental scientists known as "The Five", which also included [Nikola Tesla](https://en.wikipedia.org/wiki/List_of_Sanctuary_characters#Nikola_Tesla "List of Sanctuary characters") ([Jonathon Young](https://en.wikipedia.org/wiki/Jonathon_Young "Jonathon Young")), [Nigel Griffin](https://en.wikipedia.org/wiki/List_of_Sanctuary_characters#Clara_Griffin "List of Sanctuary characters"), [Dr. James Watson](https://en.wikipedia.org/wiki/List_of_Sanctuary_characters#James_Watson "List of Sanctuary characters") ([Peter Wingfield](https://en.wikipedia.org/wiki/Peter_Wingfield "Peter Wingfield")), and Magnus' lover [John Druitt](https://en.wikipedia.org/wiki/List_of_Sanctuary_characters#John_Druitt "List of Sanctuary characters") (Heyerdahl again), who wanted to push the boundaries of their understanding of the physical world through unconventional means. At some point during their partnership, Magnus acquired a vial of untainted vampire blood and used it in a serum that "The Five" injected into themselves. After the injection, they each developed Abnormal traits: Magnus experienced drastically slowed aging, and longevity with no clear limit; Nigel Griffin acquired the power to become invisible at will; Dr. James Watson's intellect was tremendously heightened; Nikola Tesla underwent transformation into a vampire, with the additional power of electrical manipulation; John Druitt developed longevity and the ability to teleport through time and space, but, already unstable and soon possessed by a malevolent energy creature (explained Season 2 Episode 11), he was driven to give in to his dark impulses, and becomes [Jack the Ripper](https://en.wikipedia.org/wiki/Jack_the_Ripper "Jack the Ripper").
 
-Season four goes in a different direction entirely with the Hollow Earth arc, and it's where you can really feel the show trying to wrap things up before cancellation caught up with it.
+__IMAGE__
+
+Episode 3 introduces "the Cabal", a powerful shadow organization that captures, studies, and experiments on Abnormals, in the belief that the Abnormal population is a threat to the human species. During the first-season finale, "[Revelations](https://en.wikipedia.org/wiki/List_of_Sanctuary_episodes#Episodes "List of Sanctuary episodes")", they test a small amount of a biological weapon named Lazarus that causes all types of Abnormals to become extremely violent, attacking anyone nearby and then dying painfully. This is part of The Cabal's overall plan to incite humanity against the Abnormals so that they can wipe out the entire Abnormal population and gain greater influence over humanity. They brainwash Ashley, and in season two, convert her into a vampiric supersoldier, using her as a template for a small army which attacks the Sanctuary network. Against all odds, Magnus and her teams stop them at the Old City Sanctuary, and Ashley, in a moment of clarity, apparently sacrifices herself. Her father, Druitt, hunts down and kills the heads of the Cabal, which seems to disband.
+
+image
+src: "/img/shrines/sanctuary/",
+alt: 
+
+### Second season
+
+Main article: [Sanctuary (season 2)](https://en.wikipedia.org/wiki/Sanctuary_\(season_2\) "Sanctuary (season 2)")
+
+As season two progresses, Magnus grapples with denial, then grief, and finally accepts the loss of Ashley. Meanwhile, the team adjusts to newcomer Kate Freelander ([Agam Darshi](https://en.wikipedia.org/wiki/Agam_Darshi "Agam Darshi")), a former freelance Cabal operative. They also deal with their relationships (Magnus's in particular) to the remaining members of the Five, and increased international coordination in the wake of the Cabal's attacks on the Global Sanctuary Network that Magnus had established. 
+
+__IMAGE__
+
+It emerges that an enormous marine Abnormal, Big Bertha, had been preserved rather than euthanized by Magnus, and that Bertha is, somehow, a sapient being named [Kali](https://en.wikipedia.org/wiki/Kali "Kali") existing on a psychic or spirit plane, intricately tied to nature and Abnormals around the world. At the end of the second season and beginning of the third, a man named Edward Forsythe ([Callum Blue](https://en.wikipedia.org/wiki/Callum_Blue "Callum Blue")) tries to take control of Bertha, and NY Sanctuary House Head Terrence Wexford ([Paul McGillion](https://en.wikipedia.org/wiki/Paul_McGillion "Paul McGillion")) goes rogue trying to destroy her, even attempting to depose and kill Magnus.
+
+image
+src: "/img/shrines/sanctuary/",
+alt: 
+
+### Third season
+
+Main article: [Sanctuary (season 3)](https://en.wikipedia.org/wiki/Sanctuary_\(season_3\) "Sanctuary (season 3)")
+
+Ultimately, Bertha/Kali is saved and Wexford is ousted, but more questions are raised than answered. Will visits the spirit plane via induced cardiac arrest, and while there he sees two other powerful beings in addition to Kali; encounters Helen's father, who gives Will a message for her; and then spontaneously returns to life with no brain damage after an unprecedented length of time. 
+
+The Sanctuary team speculate that the beings are avatars of Abnormals as powerful as Big Bertha, one of which may have been the source of the earthquake that stopped a destructive tidal wave started by Kali's wrath. Meanwhile, Gregory Magnus's message leads the Sanctuary team to old birthday gifts that he had given to Helen years before, which in conjunction produce a tangible holographic map or miniature representing an unknown [steampunk](https://en.wikipedia.org/wiki/Steampunk "Steampunk")-style city. This is eventually revealed to be Praxis, an advanced underground civilization of humans and Abnormals. 
+
+__IMAGE__
+
+After an initial period of mistrust (exacerbated by the antics of Adam Worth ([Ian Tracey](https://en.wikipedia.org/wiki/Ian_Tracey "Ian Tracey")), an old enemy of Helen's who inspired [Jekyll and Hyde](https://en.wikipedia.org/wiki/Jekyll_and_Hyde "Jekyll and Hyde")), Helen and her team save the world and reach an entente, with Gregory acting as ambassador. However, the peace does not last long. Worth, who escaped, manipulated unhappy Abnormals in Praxis while experimenting with a dangerously unstable energy source to power a time machine. The end results of his machinations were the destruction of Praxis, several armies of displaced Abnormals marching on the upper world, and his escape to the past to attempt to save his daughter, with Magnus hot on his heels.
+
+image
+src: "/img/shrines/sanctuary/",
+alt: 
+
+### Fourth season
+
+Main article: [Sanctuary (season 4)](https://en.wikipedia.org/wiki/Sanctuary_\(season_4\) "Sanctuary (season 4)")
+
+Magnus is able to thwart Worth and prevent any major changes to the timeline, then returns to the present by living through the intervening years again. She and her team manage to end the Abnormal assault on humanity without too much bloodshed, but still must contend with increasing persecution from the Special Counter-Insurgency Unit (SCIU), an anti-Abnormal agency. Magnus is forced to cut the Sanctuary network's ties to the UN, reputable banking institutions, etc. in order to maintain independence, a move made possible by her extensive preparations during her second trip through the twentieth century. 
+
+__IMAGE__
+
+Additionally, a number of Hollow Earth Abnormals refuse to remain quietly underground and engage in terrorist activities against humans. Matters come to a head when a contingent of these Abnormals, led by Caleb, agree to cease their violent activities in exchange for Magnus' help in establishing a homeland in Old City. She agrees, but SCIU is highly suspicious due to the group's former attacks. This skepticism proves justified, since Caleb plans to release a substance that would bring out latent Abnormal traits in normal humans, effectively eradicating the species. Magnus is also prepared for this betrayal, taking Caleb out with a massive explosion that destroys the Sanctuary. 
+
+Now presumed dead, she is free to begin anew in an Edenic underground city based on the work of [Buckminster Fuller](https://en.wikipedia.org/wiki/Buckminster_Fuller "Buckminster Fuller") and [Albert Einstein](https://en.wikipedia.org/wiki/Albert_Einstein "Albert Einstein"), one last secret from her repeated century.
+
+image
+src: "/img/shrines/sanctuary/",
+alt: 
+
+## Images
+
+
+"src": "/img/shrines/sanctuary/sanctuary-characters-ready.jpg",
+"alt": "Still from the show: the main cast"
+
+"src": "/img/shrines/sanctuary/sanctuary-bigfoot-ashley.jpg",
+"alt": "Still from the show: Bigfoot and Ashley"
+
+"src": "/img/shrines/sanctuary/sanctuary-402-helen-magnus.jpg",
+"alt": "Still from the show: Helen Magnus"
+
+"src": "/img/shrines/sanctuary/thumb-1920-323348.jpg",
+"alt": "Still from the show: the sanctuary halls"
+
 
 ## Links and other fan sites

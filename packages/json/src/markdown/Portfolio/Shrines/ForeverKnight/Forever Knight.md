@@ -2,6 +2,10 @@
 
 "Nick Knight's Confessional"
 
+## Image
+
+src: "/img/shrines/foreverknight/p388336_b_h10_ab.jpg",
+alt: "A rain-slicked city street at night"
 ## Tagline
 
 Eight hundred years of guilt, one homicide at a time.
@@ -28,32 +32,66 @@ It's 1992 where's your 800 year old vampire?
 
 #### The Vampires
 
-We've got as said before Nicholas, a french vampire from the times of the crusades. He "used" to be evil and being something that you might have found in a Dark Ages Vampire the Masquerade game, but after certain altercations he needed to be saved. He seeks a way to become human again.
+#### Nick Knight
+Quote:  
 
-Next was Jeanette, a 1000 year old french vampire who was saved and empowered by her maker. As an adult she's become my favorite character. She's sudective, pragmatic, and tired of Nick's shit. She becomes the emotional support for Nick, even in 1000 years she's still doing emotional labor for men.
+CardImage: "/img/shrines/foreverknight/characters/",
 
-Their maker was Lucian LaCroix, a vampire from antiquity who was a witness to the eruption of Mount Vesuvius at Pompeii. If it wasn't for his maker he would have died and been another corpse buried by ash. His relationship, to not spoil to much, is the opposite of Lestat and Gabrielle. It was not something he wanted.
+#### Jeanette
+Quote:  
+
+CardImage: "/img/shrines/foreverknight/characters/",
+
+#### Lucian Lacriox
+Quote:  
+
+CardImage: "/img/shrines/foreverknight/characters/",
+
 
 #### The Humans
 
-Don Schanke is Nick's homicide partner. He's what I would think a vice cop from the 80s would be like. He's annoying, in your face, and can be rather off putting at times. His actor is the only one to originally be from the tv movie.
+#### Don Schanke
+Quote:  
 
-A change from the TV movie (which I think was the best idea), was to make Nick's bestie and person who is trying to make him human, was to make them a woman. Natalie is a forensic scientist who met Nick one night at the morgue. He was just a body that was served a pipe bomb, but instead of a corpse she met a vampire. She becomes a love interest for Nick, which doesn't end well.
+CardImage: "/img/shrines/foreverknight/characters/",
 
-In the last season Don is killed in a bombing of a air plane. Nick's new partner is Tracy Vetter, a cop from a family of cops who just wants to strike it herself. There's a tale of nepotism that often feels like they could have gone more into, but never really do.
+#### Natalie
+Quote:  
+
+CardImage: "/img/shrines/foreverknight/characters/",
+
+#### Tracy Vetter
+Quote:  
+
+CardImage: "/img/shrines/foreverknight/characters/",
+
 
 ### Seasons
 
-#### season one
+#### Season one
 
 Where we meet our caste of characters. This season is more supernatural then police procedural and we slowly learn about the vampire world. Some of the best atmospher can be found in this season.
 
-#### season two
+#### Season two
 
 This season has some of my favorite episodes in it. There's a fever dream where Nick's guilt is so powerful that he hallucinates a life as a human. Another where Nick has to save Nat from Lacroix or else she will be turned, which it's a bit of the "save the woman" troupe of the 90s.
 
-#### season three
+#### Season three
 
 Season three is well a season. It has some "choices" from vampire dogs to a fever dream episoide where HIV/AIDS save's vampire kind from their own epidemics. It's a choice is what I can say.
+
+## Images
+
+src: "/img/shrines/foreverknight/ata041.JPG",
+alt: "Still from the show: precinct at night"
+
+src: "/img/shrines/foreverknight/bb019.JPG",
+alt: "Still from the show: rooftop chase"
+
+src: "/img/shrines/foreverknight/dk054.jpg",
+alt: "Still from the show: forensics lab"
+
+src: "/img/shrines/foreverknight/dk063.jpg",
+alt: "Still from the show: fog over the harbor"
 
 ## Links and other fan sites
