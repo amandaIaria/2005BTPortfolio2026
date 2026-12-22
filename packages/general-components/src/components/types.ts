@@ -517,6 +517,19 @@ export interface ShrineListItemProps {
   title: string;
   description?: string;
   image: ImageProps;
+  video?: {
+    id: string;
+  };
+}
+
+export interface ShrineCitationProps {
+  link?: NavLinkProps;
+}
+
+export interface ShrineExternalLinkProps {
+  label: string;
+  href: string;
+  image?: ImageProps;
 }
 
 // shrines.json `shrine-pages` content blocks
@@ -525,6 +538,7 @@ export interface ShrineContentBlockProps {
   title: string;
   copy: string;
   image?: ImageProps;
+  citation?: ShrineCitationProps;
 }
 
 // shrines.json `shrine-pages` entries — full detail page data
@@ -533,7 +547,13 @@ export interface ShrineItemProps {
   title: string;
   description?: string;
   image: ImageProps;
+  'color-scheme'?: {
+    primary: string;
+    secondary: string;
+    accent: string;
+  };
   gallery?: ImageProps[];
+  links?: ShrineExternalLinkProps[];
   content?: ShrineContentBlockProps[];
   characters?: ShrineCharacterEntryProps[];
   shrine?: DetailCharacterProps[];
@@ -720,6 +740,7 @@ export interface ShrineCharacterEntryProps {
   image: ImageProps;
   content: CharacterContentSection[];
   link?: NavLinkProps;
+  length: number;
 }
 
 export interface CharacterStat {
@@ -735,6 +756,7 @@ export interface CharacterEpisode {
   season: number;
   episode: number;
   description: string;
+  link?: string;
   character_tags: string[];
   image: ImageProps;
 }
@@ -841,7 +863,5 @@ export type CharacterSections = {
 
 export type CharacterCardProps = Pick<
   ShrineCharacterEntryProps,
-  'id' | 'name' | 'quote' | 'series' | 'content' | 'cardImage' | 'link'
-> & {
-  align: 'left' | 'right';
-};
+  'id' | 'name' | 'quote' | 'series' | 'content' | 'cardImage' | 'link' | 'length'
+>;

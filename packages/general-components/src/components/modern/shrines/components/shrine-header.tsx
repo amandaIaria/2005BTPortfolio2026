@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import { cn } from '../../../../lib/utils';
+// import { cn } from '../../../../lib/utils';
 import { Breadcrumb } from '../../breadcrumb';
 import type { ShrineCharacterProps } from '@packages/general-components/src/components/types.ts';
 import { PortfolioImage } from '../../../atoms/portfolio-image';
@@ -28,10 +28,18 @@ export function ShrineHeader({
         <div className="flex gap-4">
           <div className="flex-1/2 flex gap-4 flex-col">
             <div className="">
-              <Breadcrumb
-                href={`/shrines/${shrineSlug}`}
-                label={t('shrines.detail.backLink')}
-              />
+              {type === 'character' 
+                ?
+                <Breadcrumb
+                  href={`/shrines/${shrineSlug}`}
+                  label={t('shrines.detail.backLink')}
+                />
+                :
+                <Breadcrumb
+                  href={`/shrines`}
+                  label={t('shrines.detail.backLink')}
+                />
+              }
             </div>
             <div>
               <h1 className="uppercase text-background text-8xl font-bold">

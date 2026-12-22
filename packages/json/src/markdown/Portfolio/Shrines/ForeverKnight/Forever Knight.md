@@ -28,7 +28,7 @@ This show inspired other creative works like Vampire The Masquraide, Angel, Midn
 
 It's 1992 where's your 800 year old vampire?
 
-### Cast
+## Cast
 
 #### The Vampires
 
@@ -66,7 +66,7 @@ Quote:
 CardImage: "/img/shrines/foreverknight/characters/",
 
 
-### Seasons
+## Seasons
 
 #### Season one
 

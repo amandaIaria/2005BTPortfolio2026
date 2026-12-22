@@ -1,0 +1,1887 @@
+{
+  "listing": [
+    {
+      "slug": "shrine-of-the-stargate",
+      "title": "Stargate Command",
+      "description": "Chevron seven, locked. A gate address dialed a thousand times in my head.",
+      "image": {
+        "src": "/img/shrines/stargate/207_messageinabottle_03.jpg",
+        "alt": "A dark stone ring set against a starry backdrop"
+      },
+      "video": {
+        "id": "bS-4JP9w49Q"
+      }
+    },
+    {
+      "slug": "shrine-of-babylon-5",
+      "title": "The Last, Best Hope",
+      "description": "The last of the Babylon stations. Five years in the making.",
+      "image": {
+        "src": "/img/shrines/babylon5/1015747-most-popular-babylon-5-wallpaper-1920x1080-for-android-40.jpg",
+        "alt": "A vast space station lit against the dark"
+      },
+      "video": {
+        "id": "nVXCE7bLgbo"
+      }
+    },
+    {
+      "slug": "nick-knights-confessional",
+      "title": "Nick Knight's Confessional",
+      "description": "Eight hundred years of guilt, one homicide at a time.",
+      "image": {
+        "src": "/img/shrines/foreverknight/p388336_b_h10_ab.jpg",
+        "alt": "A rain-slicked city street at night"
+      },
+      "video": {
+        "id": "hvmiDMQ7FA8"
+      }
+    },
+    {
+      "slug": "the-black-lodge",
+      "title": "The Black Lodge",
+      "description": "Where nightmares come true.",
+      "image": {
+        "src": "/img/shrines/twinpeaks/maxresdefault.jpg",
+        "alt": "A red-curtained room lit in low light"
+      },
+      "video": {
+        "id": "rFuKtJjhBCQ"
+      }
+    },
+    {
+      "slug": "sanctuary",
+      "title": "Sanctuary For All",
+      "description": "A refuge for the abnormal, keeping the world safe from what it cannot understand.",
+      "image": {
+        "src": "/img/shrines/sanctuary/sanctuary.jpg",
+        "alt": "A gothic sanctuary lit at dusk"
+      },
+      "video": {
+        "id": "oHjQG37T2-o"
+      }
+    }
+  ],
+  "shrine-pages": {
+    "stargate": {
+      "slug": "shrine-of-the-stargate",
+      "title": "Stargate Command",
+      "description": "Chevron seven, locked. A gate address dialed a thousand times in my head.",
+      "image": {
+        "src": "/img/shrines/stargate/207_messageinabottle_03.jpg",
+        "alt": "A dark stone ring set against a starry backdrop"
+      },
+      "color-scheme": {
+        "primary": "darkblues",
+        "secondary": "greys",
+        "accent": "bright blue"
+      },
+      "content": [
+        {
+          "copy": "<p>In 1994 the movie Stargate came out. I was a kid who was still obsessed with anything scifi and Egypt. What a perfect storm! Then in 97 it was announced that a TV show would air, and boi it did. Set as a sequal to the movie a new team is started to retrive Daniel, who stayed behind after the original mission.</p><p>This was a show that I grew up with and still watch to this day. Even though the Egypt and Ancient world inspirations were soon pushed away for the Ancients, it was still a show I devoured.</p>",
+          "title": "Overview",
+          "id": "overview"
+        },
+        {
+          "copy": "<p>The pilot episode (\"Children of the Gods\"), set one year after the events of the original feature film, introduces the Goa'uld System Lord Apophis as the main antagonist when he attacks Earth's mothballed SGC military base through the Stargate and kidnaps an airman. The SGC is brought back into action when the Stargate is revealed to be part of an interplanetary network connecting countless planets.</p><<__IMAGE__>><p>SG teams are created to help defend Earth against the Goa'uld, who have interstellar pyramid warships and vast armies of Jaffa at their disposal. Earth's flagship team SG-1, which includes Apophis's defected First Prime Teal'c, initiates several alliances with other cultures in the galaxy, such as the Tok'ra, the Tollan, the Nox, the Asgard and remnants of the powerful Ancients.</p><p>Another alien threat arises in the Season 3 finale (\"Nemesis\") in the form of sentient machines called Replicators. Meanwhile, rogue agents of a shadowy intelligence agency on Earth, the NID, repeatedly attempt to take control of the Stargate and other alien technology. Despite Apophis's death in the Season 5 premiere (\"Enemies\"), the Goa'uld Empire remains a major foe in Stargate SG-1 until the end of Season 8.</p>",
+          "title": "Apophis Arc",
+          "id": "apophis-arc",
+          "image": {
+            "src": "/img/shrines/stargate/apophis.png",
+            "alt": "Still from the show: team gearing up"
+          },
+          "citation": {}
+        },
+        {
+          "copy": "<p>After Apophis's defeat, the half-Ascended Goa'uld System Lord Anubis assumes the role of the primary antagonist of the show. This new villain possesses much of the knowledge of the Ancients and their technology. While Earth builds its first interstellar spaceship (the Prometheus) in seasons 6 and 7, Anubis creates an army of almost invincible Kull Warriors and wipes out or subordinates most of his adversaries amongst the System Lords.</p><<__IMAGE__>><p> In the Season 7 finale (\"Lost City\"), SG-1 discovers a powerful weapon in an Ancient outpost in Antarctica that annihilates Anubis's entire fleet and also sets the stage for the spin-off series Stargate Atlantis. Ba'al subsumes much of Anubis's power in Season 8, while Anubis, who survived the destruction of his fleet in a disembodied form, quietly begins to re-assert his influence. Human-form Replicators begin to conquer the System Lords, but SG-1 finds and adjusts an Ancient weapon to destroy all Replicators throughout the galaxy.</p><p> Near the end of Season 8 (\"Threads\"), it is revealed that the benevolent Ascended being Oma Desala is responsible for Anubis's original ascension. When she engages Anubis in an eternal stalemated battle on the Ascended plane, the Replicators and most System Lords have already been annihilated and the Jaffa win their freedom from Goa'uld rule.</p>",
+          "title": "Anubis Arc",
+          "id": "anubis-arc",
+          "image": {
+            "src": "/img/shrines/stargate/anubis.png",
+            "alt": "Still from the show: team gearing up"
+          }
+        },
+        {
+          "copy": "<p>The original SG-1 team disbands after the events of Season 8 but slowly reunites under new team leader Lt Col. Cameron Mitchell after the SGC inadvertently draws the attention of the Ori to the existence of sentient life in the Milky Way; the Ori are revealed to be a faction of ascended Ancients residing in another galaxy that are diametrically opposed to the Ancients' belief in strict noninterference in the lower planes of existence, sapping the energy from untold billions of \"lower beings\" by means of their worship in a religion called Origin.</p><p> While the Ori send enhanced human beings named Priors to the Milky Way to convert the galaxy to Origin, Ba'al and some minor Goa'uld infiltrate Earth through The Trust to rebuild their power. At the end of Season 9 (\"Camelot\"), the Ori begin an evangelistic crusade with their warships and effortlessly wipe out the combined fleet of Earth and its allies. The leader of the Ori, Adria, is introduced in the premiere of Season 10. </p><<__IMAGE__>><p>SG-1 searches for the Sangraal, an Ancient weapon that might defeat the Ori, while Ba'al and his clones attempt to find the weapon for their own purposes. With the help of the powerful Ancient Merlin, SG-1 finds the construction plans of the Sangraal and sends a working version to the Ori galaxy. Shortly thereafter, Adria ascends. The direct-to-DVD film Stargate: The Ark of Truth ends the Ori Arc. The only influential Goa'uld in the last two seasons of Stargate SG-1 is the System Lord Ba'al, who is defeated in the direct-to-DVD film Stargate: Continuum.</p>",
+          "title": "Ori Arc",
+          "id": "ori-arc",
+          "image": {
+            "src": "/img/shrines/stargate/ori.png",
+            "alt": "Still from the show: team gearing up"
+          }
+        }
+      ],
+      "characters": [
+        {
+          "id": "jack-oneill",
+          "name": "Jack O'Neill",
+          "series": "<span className=\"text-4xl\">stargate</span><br /><span className=\"text-5xl text-accent\">SG-1</span>",
+          "quote": "That's O'Neill with two L's. There is one with one L but he has no sense of humor.",
+          "cardImage": {
+            "src": "/img/shrines/stargate/characters/jack.png",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": [
+            {
+              "id": "who-he-is",
+              "type": "stats",
+              "title": "Who He Is",
+              "intro_label": "General Jonathon \"Jack\" O'Neill — STATS",
+              "summary": "From leading to the first team through the Stargate to running the whole program. Jack has become one of the most trust member of the Stargate program.",
+              "stats": [
+                {
+                  "id": "date-of-birth",
+                  "label": "DATE OF BIRTH",
+                  "icon": "calendar",
+                  "value": "October 20 1952 <accent>///</accent> Chicago Illinois USA"
+                },
+                {
+                  "id": "current-rank",
+                  "label": "CURRENT RANK",
+                  "icon": "star",
+                  "value": "As of SGU <accent>///</accent> Three star general"
+                },
+                {
+                  "id": "specialty",
+                  "label": "SPECIALTY",
+                  "icon": "pencil",
+                  "value": "Explosivies <accent>///</accent> stealth <accent>///</accent> strategy"
+                }
+              ]
+            },
+            {
+              "id": "history",
+              "type": "history",
+              "title": "HISTORY",
+              "groups": [
+                {
+                  "id": "accomplishments",
+                  "title": "ACCOMPLISHMENTS",
+                  "items": [
+                    "Became General and ran the SGC",
+                    "Later Ran the whole homeworld program"
+                  ]
+                },
+                {
+                  "id": "challenges",
+                  "title": "CHALLENGES",
+                  "items": [
+                    "Lost his son"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "images",
+              "type": "image-gallery",
+              "title": "IMAGES",
+              "items": [
+                {
+                  "src": "/img/shrines/stargate/characters/jack/cast_season4_03.jpg",
+                  "alt": "Cast photo of Jack"
+                },
+                {
+                  "src": "/img/shrines/stargate/characters/jack/cast_season3_01.jpg",
+                  "alt": "Jack in ready to go gear"
+                },
+                {
+                  "src": "/img/shrines/stargate/characters/jack/215_thefifthrace_01.jpg",
+                  "alt": "Jack looking into the ancient repository"
+                },
+                {
+                  "src": "/img/shrines/stargate/characters/jack/608_theotherguys_02.jpg",
+                  "alt": "Jack with a zat, looking to shoot some ...."
+                }
+              ]
+            },
+            {
+              "id": "best-jack-episodes",
+              "type": "episode-list",
+              "title": "BEST Jack EPISODES",
+              "items": [
+                {
+                  "season_1": [
+                    {
+                      "id": "cold-lazarus",
+                      "title": "Cold Lazarus",
+                      "season": 1,
+                      "episode": 6,
+                      "description": "After accidentally knocking O'Neill unconscious, an alien double replaces him, and the team quickly senses trouble as the mission teeters on disaster.",
+                      "link": "https://www.imdb.com/title/tt0709059/",
+                      "character_tags": [
+                        "Charlie",
+                        "doubles",
+                        "aliens"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/jack106_coldlazarus_02.jpg",
+                        "alt": "Jack and the team on a desert planet with crystal life."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "season_4": [
+                    {
+                      "id": "upgrades",
+                      "title": "Upgrades",
+                      "season": 4,
+                      "episode": 4,
+                      "description": "The SGC is visited by a Tok'ra named Anise who brings some armbands used by the soldiers of a long extinct race, which are supposed to increase the abilities of the wearers. O'Neill, Carter and Jackson put the armbands on and it increases their physical strength, but it also causes them to make rash decisions. Can they get the armbands off before they cause their deaths?",
+                      "link": "https://www.imdb.com/title/tt0709215/",
+                      "character_tags": [
+                        "funny",
+                        "tok'ra"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/jack403_upgrades_02.jpg",
+                        "alt": "Jack has a new toy to use"
+                      }
+                    },
+                    {
+                      "id": "window-exterme",
+                      "title": "Window Exterme",
+                      "season": 4,
+                      "episode": 6,
+                      "description": "Col. O'Neill and Teal'c realize they and their friends are trapped in a time loop.",
+                      "link": "https://www.imdb.com/title/tt0709218/?_ssoLoop=1",
+                      "character_tags": [
+                        "funny",
+                        "time loop"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/jack406_windowofopportunity_06.jpg",
+                        "alt": "Jack and the team investigating Ancient Tech"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "season_6": [
+                    {
+                      "id": "abyss",
+                      "title": "Abyss",
+                      "season": 6,
+                      "episode": 6,
+                      "description": "O'Neill's symbiont Kanan drags him to a planet ruled by the Goa'uld Ba'al, where Kanan was undercover. Ba'al captures and tortures O'Neil, whose only hope may lie with - Daniel Jackson?!?",
+                      "link": "https://www.imdb.com/title/tt0709035/",
+                      "character_tags": [
+                        "tok'ra",
+                        "BAAL",
+                        "torture"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/jack606_abyss_02.jpg",
+                        "alt": "Jack and Ascended Daniel in a cell ran by BAAL"
+                      }
+                    },
+                    {
+                      "id": "paradise-lost",
+                      "title": "Paradise Lost",
+                      "season": 6,
+                      "episode": 6,
+                      "description": "Former Colonel Harry Maybourne comes to Jack with a proposition: Jack gets him a presidential pardon and Harry shows them the advanced weapons cache that Simmons was trying to get to. They go through with the deal, but Harry attempts to double cross SG-1. He manages to get through the portal leading to the cache, but with one unexpected item, Jack. They find themselves in a field and Harry's zat is missing. Jack, however, still has his P-90. Harry reveals that they are not at a weapons cache, but rather a utopia. He meant to live out the rest of his life there and believes that there is no way back.",
+                      "link": "https://www.imdb.com/title/tt0709138/",
+                      "character_tags": [
+                        "Mayborne",
+                        "hallucinations"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/jack615_paradiselost_03.jpg",
+                        "alt": "Jack lost on a deserted moon, trying to find Mayborne"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "season_8": [
+                    {
+                      "id": "zero-hour",
+                      "title": "Zero Hour",
+                      "season": 8,
+                      "episode": 4,
+                      "description": "As the new head of the SGC, General O'Neill is beginning to feel the weight of his load, and he starts to have second thoughts about the whole idea, questioning his own competency.",
+                      "link": "https://www.imdb.com/title/tt0709221/",
+                      "character_tags": [
+                        "funny",
+                        "general o'neil",
+                        "it's a plant"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/jack804_zerohour_07.jpog",
+                        "alt": "Jack studying the new plant"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "samantha-carter",
+          "name": "SAMANTHA CARTER",
+          "series": "<span className=\"text-4xl\">stargate</span><br /><span className=\"text-5xl text-accent\">SG-1</span>",
+          "quote": "Amazing. This is what was missing from the dig at Giza. This is how they controlled it. It took us 15 years and 3 supercomputers to MacGyver a system for the gate on Earth. Look how small it is!",
+          "cardImage": {
+            "src": "/img/shrines/stargate/characters/sam.png",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": [
+            {
+              "id": "who-she-is",
+              "type": "stats",
+              "title": "WHO SHE IS",
+              "intro_label": "Col. Dr. SAMANTHA CARTER Ph.D — STATS",
+              "summary": "From saving the galaxy to designing the x300 series she has done a lot for hummanity.",
+              "stats": [
+                {
+                  "id": "date-of-birth",
+                  "label": "DATE OF BIRTH",
+                  "icon": "calendar",
+                  "value": "DECEMBER 29, 1968"
+                },
+                {
+                  "id": "current-rank",
+                  "label": "CURRENT RANK",
+                  "icon": "star",
+                  "value": "AS OF SGU <accent>///</accent> COLONEL"
+                },
+                {
+                  "id": "specialty",
+                  "label": "SPECIALTY",
+                  "icon": "pencil",
+                  "value": "ASTROPHYSICS <accent>///</accent> COMPUTERS <accent>///</accent> ANCIENT TECH"
+                }
+              ]
+            },
+            {
+              "id": "history",
+              "type": "history",
+              "title": "HISTORY",
+              "groups": [
+                {
+                  "id": "accomplishments",
+                  "title": "ACCOMPLISHMENTS",
+                  "items": [
+                    "Blew up a star",
+                    "Created the first generation Naqada Reactors",
+                    "Was on SG-1",
+                    "Created the gun that kills the super solder",
+                    "Saved Lives",
+                    "Became a tokra",
+                    "Help designed the X300 Series",
+                    "Was in charge of Atlantis",
+                    "Helped design the Carter and Mac’ Kay Bridge"
+                  ]
+                },
+                {
+                  "id": "challenges",
+                  "title": "CHALLENGES",
+                  "items": [
+                    "Dead boyfriends",
+                    "Working with MacKay",
+                    "Captured by Fifth"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "images",
+              "type": "image-gallery",
+              "title": "IMAGES",
+              "items": [
+                {
+                  "src": "/img/shrines/stargate/characters/sam/Rectangle 7.png",
+                  "alt": "Cast photo of Sam"
+                },
+                {
+                  "src": "/img/shrines/stargate/characters/sam/Rectangle 8.png",
+                  "alt": "Sam ready to shoot up some ...."
+                },
+                {
+                  "src": "/img/shrines/stargate/characters/sam/Rectangle 9.png",
+                  "alt": "Sam excitingly explaining something"
+                },
+                {
+                  "src": "/img/shrines/stargate/characters/sam/Rectangle 20.png",
+                  "alt": "Sam in her Atlantis uniform"
+                }
+              ]
+            },
+            {
+              "id": "best-sam-episodes",
+              "type": "episode-list",
+              "title": "BEST SAM EPISODES",
+              "items": [
+                {
+                  "season_2": [
+                    {
+                      "id": "in-the-line-of-duty",
+                      "title": "In the Line of Duty",
+                      "season": 2,
+                      "episode": 2,
+                      "description": "Samantha Carter becomes the host of a Goa'uld when she was trying to save the life of the previous host.",
+                      "link": "https://www.imdb.com/title/tt0709107/",
+                      "character_tags": [
+                        "tok'ra",
+                        "subterfuge"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/sam/Rectangle 30.png",
+                        "alt": "Sam giving CPR but wait something isn't right ..."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "season_3": [
+                    {
+                      "id": "foothold",
+                      "title": "Foothold",
+                      "season": 3,
+                      "episode": 4,
+                      "description": "An alien incursion takes control of the base.",
+                      "link": "https://www.imdb.com/title/tt0709092/",
+                      "character_tags": [
+                        "foothold",
+                        "unkown aliens"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/sam/Rectangle 32.png",
+                        "alt": "Sam talking to Mayborne. He's such an ass."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "season_4": [
+                    {
+                      "id": "upgrades",
+                      "title": "Upgrades",
+                      "season": 4,
+                      "episode": 3,
+                      "description": "The SGC is visited by a Tok'ra named Anise who brings some armbands used by the soldiers of a long extinct race, which are supposed to increase the abilities of the wearers. O'Neill, Carter and Jackson put the armbands on and it increases their physical strength, but it also causes them to make rash decisions. Can they get the armbands off before they cause their deaths?",
+                      "link": "https://www.imdb.com/title/tt0709215/",
+                      "character_tags": [
+                        "funny",
+                        "alien tech",
+                        "tok'ra"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/sam/Rectangle 33.png",
+                        "alt": "Sam's a bit hungry for steak"
+                      }
+                    },
+                    {
+                      "id": "divide-and-conquer",
+                      "title": "Divide and Conquer",
+                      "season": 4,
+                      "episode": 5,
+                      "description": "When an SG-team member tries to assassinate the Tok'ra leader, it is believed that some of the SGC have been converted into Za'tarc - programmed assassins. The Tok'ra Freya comes to the SGC with Martouf to try and test all SG-team members. But the Za'tarc detector suggests that O'Neill and Carter are actually Za'tarcs. Is this correct and is there another Za'tarc at the SGC?",
+                      "link": "https://www.imdb.com/title/tt0709073/",
+                      "character_tags": [
+                        "shipping",
+                        "assassins",
+                        "tokra"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/sam/Rectangle 34.png",
+                        "alt": "Sam telling the truth"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "season_7": [
+                    {
+                      "id": "grace",
+                      "title": "Grace",
+                      "season": 7,
+                      "episode": 4,
+                      "description": "During an engine cool down break from hyperspace travel the crew of the Prometheus, with Major Carter as an advisor, encounter a space craft of unknown configuration. They hail the ship to no avail; the unknown craft opens fire upon the Prometheus. Carter attempts to override the safety protocols on the hyperdrive to make a short jump into a gas cloud, but in the attempt is knocked unconscious. She awakes to find the ship devoid of all its crew and, as she tries to escape the gas cloud by herself, she begins to hallucinate.",
+                      "link": "https://www.imdb.com/title/tt0709100/",
+                      "character_tags": [
+                        "alone",
+                        "hallucinations"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/sam/Rectangle 35.png",
+                        "alt": "Sam's about to pass out from a head wound"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "link": {
+            "href": ""
+          }
+        },
+        {
+          "id": "tealc",
+          "name": "Teal'c",
+          "series": "<span className=\"text-4xl\">stargate</span><br /><span className=\"text-5xl text-accent\">SG-1</span>",
+          "quote": "A serpent guard, a Horus guard and a Setesh guard meet on a neutral planet. It is a tense moment. The serpent guard's eyes glow. The Horus guard's beak glistens.The Setesh guard's nose drips.",
+          "cardImage": {
+            "src": "/img/shrines/stargate/characters/tealc.png",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": [
+            {
+              "id": "who-he-is",
+              "type": "stats",
+              "title": "Who He Is",
+              "intro_label": "Teal'c Former First Prime to Apophis — STATS",
+              "summary": "He's the strong silent type who know's his way through a gould's skull.",
+              "stats": [
+                {
+                  "id": "date-of-birth",
+                  "label": "DATE OF BIRTH",
+                  "icon": "calendar",
+                  "value": "1899"
+                },
+                {
+                  "id": "current-rank",
+                  "label": "CURRENT RANK",
+                  "icon": "star",
+                  "value": "Civilian <accent>///</accent> Special Jaffa Liaison"
+                },
+                {
+                  "id": "specialty",
+                  "label": "SPECIALTY",
+                  "icon": "pencil",
+                  "value": "Combat <accent>///</accent> Jaffa Tatics"
+                }
+              ]
+            },
+            {
+              "id": "history",
+              "type": "history",
+              "title": "HISTORY",
+              "groups": [
+                {
+                  "id": "accomplishments",
+                  "title": "ACCOMPLISHMENTS",
+                  "items": [
+                    "Was First Prime to Apophis",
+                    "Has a son",
+                    "Helped bridge the knowledge of the Jaffa and Gou'ald",
+                    "started the rebellion and became a liaison to earth"
+                  ]
+                },
+                {
+                  "id": "challenges",
+                  "title": "CHALLENGES",
+                  "items": [
+                    "Wife died to not being able to get a new symbot",
+                    "Has had his family used against him"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "images",
+              "type": "image-gallery",
+              "title": "IMAGES",
+              "items": [
+                {
+                  "src": "/img/shrines/stargate/characters/tealc/cast_season1_08.jpg",
+                  "alt": "Cast Photo of Teal'c"
+                },
+                {
+                  "src": "/img/shrines/stargate/characters/tealc/210_bane_02.jpg",
+                  "alt": "That's a big bug on Teal'c"
+                },
+                {
+                  "src": "/img/shrines/stargate/characters/tealc/714_fallout_02.jpg",
+                  "alt": "Teal'c looking over the drill monitors"
+                },
+                {
+                  "src": "/img/shrines/stargate/characters/tealc/605_nightwalkers_01.jpg",
+                  "alt": "Teal'c about to smack a bastard"
+                }
+              ]
+            },
+            {
+              "id": "best-teal-c-episodes",
+              "type": "episode-list",
+              "title": "BEST Teal'c EPISODES",
+              "items": [
+                {
+                  "season_1": [
+                    {
+                      "id": "bloodlines",
+                      "title": "Bloodlines",
+                      "season": 1,
+                      "episode": 11,
+                      "description": "Teal'c returns to Chulak to stop the Goa'uld from enslaving his son, Rya'c, as the SG1- team races to support his mission amid threats at every turn.",
+                      "link": "https://www.imdb.com/title/tt0709051/",
+                      "character_tags": [
+                        "family",
+                        "jaffa rituals"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/tealc/111_bloodlines_04.jpg",
+                        "alt": "Teal'c Looking over his son with his angry wife"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "season_3": [
+                    {
+                      "id": "rules-of-engagement",
+                      "title": "Rules of Engagement",
+                      "season": 3,
+                      "episode": 9,
+                      "description": "SG-1 come across another SG team being attacked by Jaffa. They offer to help but are shot by the SG team members. When they awake, they find out that the other SG team are Jaffa, loyal to Apophis, who are planning to infiltrate Earth. Can SG-1 convince them that Apophis is dead before the Jaffa fight to the death?",
+                      "link": "https://www.imdb.com/title/tt0709161/",
+                      "character_tags": [
+                        "lost boys",
+                        "training"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/tealc/309_rulesofengagement_04.jpg",
+                        "alt": "Teal'c looking over the \"new recruits\""
+                      }
+                    }
+                  ]
+                },
+                {
+                  "season_4": [
+                    {
+                      "id": "crossroad",
+                      "title": "Crossroad",
+                      "season": 4,
+                      "episode": 4,
+                      "description": "An old love of Teal'c approaches the SGC and the Tok'ra claiming that her Goa'uld symbiote has been convinced to defect with their help.",
+                      "link": "https://www.imdb.com/title/tt0709063/",
+                      "character_tags": [
+                        "lost loves",
+                        "jaffa",
+                        "tok'ra"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/tealc/404_crossroads_01.jpb",
+                        "alt": "Teal'c admiring his lost love ... even though he's still married"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "season_6": [
+                    {
+                      "id": "the-changeling",
+                      "title": "The Changeling",
+                      "season": 6,
+                      "episode": 19,
+                      "description": "Teal'c is having strange nightmares featuring Apophis in which he is human and a firefighter with the rest of his team alongside him.",
+                      "link": "https://www.imdb.com/title/tt0709182/",
+                      "character_tags": [
+                        "daniel",
+                        "dying"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/tealc/619_thechangeling_02.jpg",
+                        "alt": "Teal'c and Bra'tac dying and switching symbotes in order to stay alive"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "season_7": [
+                    {
+                      "id": "birthright",
+                      "title": "Birthright",
+                      "season": 7,
+                      "episode": 10,
+                      "description": "After being saved by a group of free female Jaffa, SG-1 is taken to the females' home world to meet their leader, Ishta. Ishta proposes an alliance between her all-female rebel group, the Hak'tyl, and the Tau'ri. The Tau'ri offer her Tretonin to supplant their practice of taking the symbiotes from defeated Jaffa in the service of the Goa'uld. However, since Tretonin has only had two test subjects, Teal'c and Bra'tac, they are cautious to spread it among their ranks.",
+                      "link": "https://www.imdb.com/title/tt0709050/",
+                      "character_tags": [
+                        "Jaffa",
+                        "Amazons"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/tealc/710_birthright_13.jpg",
+                        "alt": "Teal'c and the team joining an ambush"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "daniel-jackson",
+          "name": "Daniel Jackson",
+          "series": "<span className=\"text-4xl\">stargate</span><br /><span className=\"text-5xl text-accent\">SG-1</span>",
+          "quote": "That's just how I feel about it. What do you think?",
+          "cardImage": {
+            "src": "/img/shrines/stargate/characters/daniel.png",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": [
+            {
+              "id": "who-he-is",
+              "type": "stats",
+              "title": "Who He Is",
+              "intro_label": "DR. Daniel Jackson Ph.D  — STATS",
+              "summary": "From speaking fluently ancient Egyptian to being an ascended being. He's the expert you want on your team.",
+              "stats": [
+                {
+                  "id": "date-of-birth",
+                  "label": "DATE OF BIRTH",
+                  "icon": "calendar",
+                  "value": "July 8, 1965"
+                },
+                {
+                  "id": "current-rank",
+                  "label": "CURRENT RANK",
+                  "icon": "star",
+                  "value": "Civilian"
+                },
+                {
+                  "id": "specialty",
+                  "label": "SPECIALTY",
+                  "icon": "pencil",
+                  "value": "Archeology <accent>///</accent>  Ancient Languages <accent>///</accent>  Anthropology"
+                }
+              ]
+            },
+            {
+              "id": "history",
+              "type": "history",
+              "title": "HISTORY",
+              "groups": [
+                {
+                  "id": "accomplishments",
+                  "title": "ACCOMPLISHMENTS",
+                  "items": [
+                    "Ascended to a higher state",
+                    "Diplomat",
+                    "Was able to figure out ancient egyptian and speak it to the abydonians",
+                    "Figures out Ancient and become fluent in it"
+                  ]
+                },
+                {
+                  "id": "challenges",
+                  "title": "CHALLENGES",
+                  "items": [
+                    "Dies a lot",
+                    "Can be head strong",
+                    "Was addicted to the sarcophagus"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "images",
+              "type": "image-gallery",
+              "title": "IMAGES",
+              "items": [
+                {
+                  "src": "/img/shrines/stargate/characters/daniel/113_hathor_05.jpg",
+                  "alt": "Daniel After Hathor is done with him"
+                },
+                {
+                  "src": "/img/shrines/stargate/characters/daniel/204_thegamekeeper_02.jpg",
+                  "alt": "Stuck in VR"
+                },
+                {
+                  "src": "/img/shrines/stargate/characters/daniel/408_thefirstones_01.jpg",
+                  "alt": "Daniel searching for Guald bones"
+                },
+                {
+                  "src": "/img/shrines/stargate/characters/daniel/812_prometheusunbound_09.jpg",
+                  "alt": "It's San, Sans Holo"
+                }
+              ]
+            },
+            {
+              "id": "best-daniel-episodes",
+              "type": "episode-list",
+              "title": "BEST Daniel EPISODES",
+              "items": [
+                {
+                  "season_3": [
+                    {
+                      "id": "forever-in-a-day",
+                      "title": "Forever In a Day",
+                      "season": 3,
+                      "episode": 10,
+                      "description": "Jackson deals with the apparent death of his wife, Sha’re, at the hands of Teal’c.",
+                      "link": "https://www.imdb.com/title/tt0709093/",
+                      "character_tags": [
+                        "hallucinations",
+                        "death",
+                        "sad"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/daniel/310_foreverinaday_05.jpg",
+                        "alt": "Daniel and Sha'ra on Abydos. Or are they?"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "season_4": [
+                    {
+                      "id": "the-first-ones",
+                      "title": "The First Ones",
+                      "season": 4,
+                      "episode": 8,
+                      "description": "While on an archaeological dig at the original Goa'uld home world, Daniel is captured by a young Unas. He tries to communicate with it and slowly builds a rapport. Meanwhile, SG-1 comes to the planet to find Daniel and they soon realise that some of the SG-team members there may have been taken over by Goa'uld. Will they be able to discover which ones in time to rescue Daniel?",
+                      "link": "https://www.imdb.com/title/tt0709189/",
+                      "character_tags": [
+                        "Unas",
+                        "kidnapping"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/daniel/408_thefirstones_06.jpg",
+                        "alt": ""
+                      }
+                    }
+                  ]
+                },
+                {
+                  "season_5": [
+                    {
+                      "id": "meridian",
+                      "title": "Meridian",
+                      "season": 5,
+                      "episode": 21,
+                      "description": "As Daniel Jackson suffers from a fatal dose of radiation, he struggles with the value of his life while his friends deal with the emotional and diplomatic repercussions.",
+                      "link": "https://www.imdb.com/title/tt0709122/",
+                      "character_tags": [
+                        "death",
+                        "ascension"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/daniel/521_meridian_03.jpg",
+                        "alt": "Janet looking over a dying Daniel."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "season_7": [
+                    {
+                      "id": "lifeboat",
+                      "title": "Lifeboat",
+                      "season": 7,
+                      "episode": 6,
+                      "description": "While SG-1 is exploring a crashed alien ship full of passengers in cryostasis, an alien force downloads a number of their consciousnesses into Daniel.",
+                      "link": "https://www.imdb.com/title/tt0709115/",
+                      "character_tags": [
+                        "alien tech"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/daniel/706_lifeboat_06.jpg",
+                        "alt": "Daniel Screaming"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "season_8": [
+                    {
+                      "id": "prometheus-unbound",
+                      "title": "Prometheus Unbound",
+                      "season": 8,
+                      "episode": 12,
+                      "description": "General Hammond returns to SGC to take Dr. Jackson with him on a trip to Atlantis onboard the Prometheus. In the middle of their trip, the Prometheus picks up a distress signal and Hammond decides to investigate. Things get sticky when a Kull Warrior takes control of the Prometheus, leaving Hammond and his crew, minus Daniel Jackson, behind in a damaged Alkesh.",
+                      "link": "https://www.imdb.com/title/tt0709147/",
+                      "character_tags": [
+                        "funny",
+                        "Sans Holo",
+                        "Vala"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/daniel/812_prometheusunbound_12.jpg",
+                        "alt": "Vala seducing Daniel"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/img/shrines/stargate/sg1_1.png",
+          "alt": "Still from the show: gate room, chevrons lit"
+        },
+        {
+          "src": "/img/shrines/stargate/sg1_2.png",
+          "alt": "Still from the show: team gearing up"
+        },
+        {
+          "src": "/img/shrines/stargate/sg1_3.png",
+          "alt": "Still from the show: desert planet vista"
+        },
+        {
+          "src": "/img/shrines/stargate/sg1_4.png",
+          "alt": "Still from the show: control room monitors"
+        }
+      ],
+      "links": [
+        {
+          "label": "Gateworld",
+          "href": "",
+          "image": {
+            "src": "",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    "babylon5": {
+      "slug": "shrine-of-babylon-5",
+      "title": "The Last, Best Hope",
+      "description": "The last of the Babylon stations. Five years in the making.",
+      "image": {
+        "src": "/img/shrines/babylon5/1015747-most-popular-babylon-5-wallpaper-1920x1080-for-android-40.jpg",
+        "alt": "A vast space station lit against the dark"
+      },
+      "color-scheme": {
+        "primary": "dark blue",
+        "secondary": "green",
+        "accent": "silver"
+      },
+      "content": [
+        {
+          "copy": "<p>Babylon 5 is a Scifi show that came out in the mid 90s and was create by [JMS]. This was a show that had had strong anti-facist thoughts, some ideas did need to be thought out more, but it added something to my kid brain.</p><p>Not to long in the future, humanity is among the stars. In their \"Last, Best, Hope,\" a station called Babylon 5 gathers leaders from across the galaxy to stop war and conflict. ST: DS9 was often thought of as a rip off of B5, maybe the first season was. But by the time DS9 really kicked off with their own stories the two were very different. Both of them dealt with stories about facism, but each took their own spin.</p><p>Babylon 5 will always be relavant. There are some ideas that could use updating but the story is timeless.</p>",
+          "title": "Overview",
+          "id": "overview"
+        },
+        {
+          "copy": "<p>Commander Sinclair, a hero of the Minbari war, is troubled by his inability to remember events of the war's last day. Though supported by Minbari ambassador Delenn, who is secretly a member of the Minbari ruling Grey Council, other Minbari remain distrustful of him.</p><__IMAGE__><p>The Narn ambassador G'Kar continually presses for concessions from their former overlords the Centauri Republic. Centauri ambassador Londo Mollari finds a new ally in the enigmatic Mr. Morden to strike back at the Narn. Meanwhile, xenophobic groups on Earth challenge humanity's tolerance of aliens. This tension culminates in the assassination of Earth's President Santiago, who favored such contact.</p>",
+          "title": "Season 1: Signs and Portents (1994)",
+          "id": "season-1-signs-and-portents-1994",
+          "image": {
+            "src": "",
+            "alt": ""
+          },
+          "citation": {
+            "link": {
+              "label": "Taken from wikipedia",
+              "href": "https://en.wikipedia.org/wiki/Babylon_5"
+            }
+          }
+        },
+        {
+          "copy": "<p>Sinclair is transferred to be ambassador to Minbar, and General Hague assigns captain John Sheridan command of the station. Hague and Sheridan believe now-president Clark conspired in Santiago's death but have no proof. Clark gradually moves Earth in an isolationist direction and takes steps to install a totalitarian government. When the aging Centauri Emperor Turhan dies, Mollari and his ally Lord Refa install Turhan's unstable nephew Cartagia as emperor and force a war against the Narn.</p><__IMAGE__><p>Aided by Mr. Morden's \"associates\" the Shadows, the Centauri decimate the Narn. The war ends with a planetary bombardment of the Narn homeworld, followed by the enslavement of the surviving Narns. Delenn and Vorlon ambassador Kosh request Sheridan's help to fight against their ancient foe, the Shadows.</p>",
+          "title": "Season 2: The Coming of Shadows (1994–1995)",
+          "id": "season-2-the-coming-of-shadows-1994-1995",
+          "image": {
+            "src": "",
+            "alt": ""
+          }
+        },
+        {
+          "copy": "<p>Sheridan and Delenn establish a \"conspiracy of light\" to fight the influence of the Shadows. When Clark declares martial law, Sheridan declares <em>Babylon 5</em>'s independence from the Earth government. Mollari realizes his deal with Mr. Morden has become dangerous but is unable to end it. As the Shadows cause conflict and chaos throughout the galaxy, Sheridan confronts Kosh and successfully convinces the Vorlons to provide military assistance against them. In retaliation for Vorlon intervention, the Shadows assassinate Kosh.</p><__IMAGE__><p>Sinclair travels back in time a thousand years to aid the Minbari in the previous Shadow War, becoming the legendary Minbari religious leader Valen. Sheridan discovers vulnerabilities in the Shadow vessels and learns to predict their objectives, leading to the first major military defeat of the Shadows. Despite Kosh's warnings, Sheridan confronts the Shadows on their homeworld Z'ha'dum. He crashes a spacecraft packed with nuclear weapons into the planet, seemingly dying in the explosion.</p>",
+          "title": "Season 3: Point of No Return (1995–1996)",
+          "id": "season-3-point-of-no-return-1995-1996",
+          "image": {
+            "src": "",
+            "alt": ""
+          }
+        },
+        {
+          "copy": "<p>Sheridan is rescued from Z'ha'dum by the mysterious Lorien. With the Shadows in retreat, the Vorlons begin destroying any planet allied with or influenced by the Shadows. Mollari overthrows the mad emperor Cartagia with the aid of G'Kar in exchange for the liberation of the Narn from Centauri rule. Mollari betrays the Shadows in order to save the Centauri homeworld from the Vorlons.</p><__IMAGE__><p>Sheridan realizes the Vorlons and Shadows have used the younger races in a <a href=\"https://en.wikipedia.org/wiki/Proxy_war\">proxy war</a>, and convinces both sides to permanently end their conflict and to leave the younger races alone in peace. Sheridan next refocuses on returning democracy to Earth. He forges a new Interstellar Alliance along with the Minbari, Centauri, and Narn governments. With their help, Sheridan is able to win the Earth civil war and forces President Clark out of office. Sheridan is forced to resign from the Earth military, but is named president of the Interstellar Alliance.</p>",
+          "title": "Season 4: No Surrender, No Retreat (1996–1997)",
+          "id": "season-4-no-surrender-no-retreat-1996-1997",
+          "image": {
+            "src": "",
+            "alt": ""
+          }
+        },
+        {
+          "copy": "<p>An ex-wife of Sheridan's, Elizabeth Lochley, is assigned to command the station. A group of rogue human telepaths take sanctuary on the station, seeking Sheridan's aid to escape the control of Psi Corps, the autocratic Earth agency that oversees telepaths. The Interstellar Alliance refuses to grant them a planet of their own, and they are eventually expelled from the station. Meanwhile, the Drakh, former supporters of the Shadows, seek revenge for the Shadows' defeat.</p><__IMAGE__><p>They infiltrate the Centauri government and orchestrate attacks against other Alliance members. Mollari attempts to purge the alien manipulation of his government but is too late. After a devastating attack by Alliance forces on Centauri Prime, Mollari is installed as emperor, but under Drakh control. He then withdraws the Centauri from the Interstellar Alliance. Twenty years later, Sheridan has a last reunion with his friends before leaving to join Lorien and the older races \"beyond the rim\".</p>",
+          "title": "Season 5: The Wheel of Fire (1998)",
+          "id": "season-5-the-wheel-of-fire-1998",
+          "image": {
+            "src": "",
+            "alt": ""
+          }
+        }
+      ],
+      "characters": [
+        {
+          "id": "commander-sinclair",
+          "name": "Commander Sinclair",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "captain-sheridan",
+          "name": "Captain Sheridan",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "lt-commander-ivanova",
+          "name": "Lt. Commander Ivanova",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "ambassador-g-kar",
+          "name": "Ambassador G'Kar",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "ambassador-londo",
+          "name": "Ambassador Londo",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "ambassador-delenn",
+          "name": "Ambassador Delenn",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/img/shrines/babylon5/814382.jpg",
+          "alt": "Still from the show: station promenade"
+        },
+        {
+          "src": "/img/shrines/babylon5/823170.jpg",
+          "alt": "Still from the show: command and control"
+        },
+        {
+          "src": "/img/shrines/babylon5/thumb-1920-823167.jpg",
+          "alt": "Still from the show: starfuries launching"
+        },
+        {
+          "src": "/img/shrines/babylon5/1015744-vertical-babylon-5-wallpaper-1920x1080.jpg",
+          "alt": "Still from the show: ambassadorial wing"
+        }
+      ],
+      "links": []
+    },
+    "foreverknight": {
+      "slug": "nick-knights-confessional",
+      "title": "Nick Knight's Confessional",
+      "description": "Eight hundred years of guilt, one homicide at a time.",
+      "image": {
+        "src": "/img/shrines/foreverknight/p388336_b_h10_ab.jpg",
+        "alt": "A rain-slicked city street at night"
+      },
+      "color-scheme": {
+        "primary": "black",
+        "secondary": "silver",
+        "accent": "red"
+      },
+      "content": [
+        {
+          "copy": "<p>Forever Knight is supernatural police procedural that was one of the key reasons why I became a vampire media fan. It started as a made for TV movie in the late 80s staring Rick Springfield and was going to be a pilot for a tv series. Well, that didn't happen. When it was finally picked up, the city change, 99% of the caste changed, and well the atmosphere changed.</p><p>I caught this show on Scifi (back when it was good) and watched it on monday's not knowing that it was on every weekday. It's 1997 middle school me is still trying to figure out who I am and my favorite show is on reruns on scifi. I kind of wonder what my parents thought at the time, but who cares. It's dark, moody, and set up some wish full fillment for me.</p><p>Nick is a french 800 year old vampire looking for redemption. He does this by becomeing a cop and \"hunting\" down evil people. Too bad no one told him what cops where. You'd think someone who is on the edge of humanity would have figured it out.</p><p>This show inspired other creative works like Vampire The Masquraide, Angel, Midnight, and a few others that I don't know about. Now that's not to say it's the perfect show; it has it's problems. For instance some of the powers and rules may or may not be consistant.</p><p>It's 1992 where's your 800 year old vampire?</p>",
+          "title": "Overview",
+          "id": "overview"
+        },
+        {
+          "copy": "<p>Where we meet our caste of characters. This season is more supernatural then police procedural and we slowly learn about the vampire world. Some of the best atmospher can be found in this season.</p>",
+          "title": "Season one",
+          "id": "season-one"
+        },
+        {
+          "copy": "<p>This season has some of my favorite episodes in it. There's a fever dream where Nick's guilt is so powerful that he hallucinates a life as a human. Another where Nick has to save Nat from Lacroix or else she will be turned, which it's a bit of the \"save the woman\" troupe of the 90s.</p>",
+          "title": "Season two",
+          "id": "season-two"
+        },
+        {
+          "copy": "<p>Season three is well a season. It has some \"choices\" from vampire dogs to a fever dream episoide where HIV/AIDS save's vampire kind from their own epidemics. It's a choice is what I can say.</p>",
+          "title": "Season three",
+          "id": "season-three"
+        }
+      ],
+      "characters": [
+        {
+          "id": "nick-knight",
+          "name": "Nick Knight",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "jeanette",
+          "name": "Jeanette",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "lucian-lacriox",
+          "name": "Lucian Lacriox",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "don-schanke",
+          "name": "Don Schanke",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "natalie",
+          "name": "Natalie",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "tracy-vetter",
+          "name": "Tracy Vetter",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/img/shrines/foreverknight/ata041.JPG",
+          "alt": "Still from the show: precinct at night"
+        },
+        {
+          "src": "/img/shrines/foreverknight/bb019.JPG",
+          "alt": "Still from the show: rooftop chase"
+        },
+        {
+          "src": "/img/shrines/foreverknight/dk054.jpg",
+          "alt": "Still from the show: forensics lab"
+        },
+        {
+          "src": "/img/shrines/foreverknight/dk063.jpg",
+          "alt": "Still from the show: fog over the harbor"
+        }
+      ],
+      "links": []
+    },
+    "twinpeaks": {
+      "slug": "the-black-lodge",
+      "title": "The Black Lodge",
+      "description": "Where nightmares come true.",
+      "image": {
+        "src": "/img/shrines/twinpeaks/maxresdefault.jpg",
+        "alt": "A red-curtained room lit in low light"
+      },
+      "color-scheme": {
+        "primary": "red",
+        "secondary": "green",
+        "accent": "yellow"
+      },
+      "content": [
+        {
+          "copy": "<p>Twin Peaks wasn't my introduction to David Lynch, but it was the thing that made me love his style. Suralism and dreams are some things that I find interesting and they are fully present in this searies.</p><p>Who Kill Laura Palmer?</p>",
+          "title": "Overview",
+          "id": "overview"
+        },
+        {
+          "copy": "<p>In 1989, local logger <a href=\"https://en.wikipedia.org/wiki/Pete_Martell\">Pete Martell</a> discovers a naked corpse wrapped in plastic on the bank of a river outside the town of <a href=\"https://en.wikipedia.org/wiki/Twin_Peaks,_Washington\">Twin Peaks, Washington</a>. When <a href=\"https://en.wikipedia.org/wiki/Harry_S._Truman_(Twin_Peaks)\">Sheriff Harry S. Truman</a>, his deputies, and doctor <a href=\"https://en.wikipedia.org/wiki/List_of_Twin_Peaks_characters#Will_Hayward\">Will Hayward</a> arrive, the body is identified as high school senior and <a href=\"https://en.wikipedia.org/wiki/Homecoming_queen\">homecoming queen</a> <a href=\"https://en.wikipedia.org/wiki/Laura_Palmer\">Laura Palmer</a>. A second girl, <a href=\"https://en.wikipedia.org/wiki/Ronette_Pulaski\">Ronette Pulaski</a>, is discovered as well, who is badly injured and <a href=\"https://en.wikipedia.org/wiki/Fugue_state\">dissociative</a> just across the state border.</p><p>FBI Special Agent <a href=\"https://en.wikipedia.org/wiki/Dale_Cooper\">Dale Cooper</a> is called in to investigate. Cooper's initial examination of Laura's body reveals a tiny typed letter \"R\" inserted under her fingernail. At a town conference, Cooper informs the community that Laura's death matches the signature of a killer who murdered another girl in southwestern Washington the previous year, and that the evidence potentially indicates the killer being from Twin Peaks.</p><p>Through Laura's diaries, local law enforcement alongside Agent Cooper discover that she had been living a <a href=\"https://en.wikipedia.org/wiki/Double_life\">double life</a>. She was cheating on her boyfriend, football captain <a href=\"https://en.wikipedia.org/wiki/Bobby_Briggs\">Bobby Briggs</a>, with biker <a href=\"https://en.wikipedia.org/wiki/James_Hurley_(Twin_Peaks)\">James Hurley</a>, and prostituting herself with the help of truck driver <a href=\"https://en.wikipedia.org/wiki/Leo_Johnson_(Twin_Peaks)\">Leo Johnson</a> and drug dealer <a href=\"https://en.wikipedia.org/wiki/Jacques_Renault\">Jacques Renault</a>. Laura was also addicted to cocaine, which she obtained through coercing Bobby into doing business with Jacques.</p><__IMAGE__><p>Laura's father, attorney <a href=\"https://en.wikipedia.org/wiki/Leland_Palmer\">Leland Palmer</a>, suffers a <a href=\"https://en.wikipedia.org/wiki/Nervous_breakdown\">nervous breakdown</a> after her death. Her best friend <a href=\"https://en.wikipedia.org/wiki/Donna_Hayward\">Donna Hayward</a> begins a relationship with James. With the help of Laura's cousin <a href=\"https://en.wikipedia.org/wiki/Maddy_Ferguson\">Maddy Ferguson</a>, Donna and James discover that Laura's psychiatrist, <a href=\"https://en.wikipedia.org/wiki/Dr._Lawrence_Jacoby\">Dr. Lawrence Jacoby</a>, was obsessed with her, but he is proven innocent of the murder.</p><p>Hotelier <a href=\"https://en.wikipedia.org/wiki/Ben_Horne\">Ben Horne</a>, the wealthiest man in Twin Peaks, plans to destroy the town's lumber mill along with its owner, <a href=\"https://en.wikipedia.org/wiki/Josie_Packard\">Josie Packard</a>, and murder his lover, Josie's sister-in-law and Pete's wife <a href=\"https://en.wikipedia.org/wiki/Catherine_Martell\">Catherine Martell</a>, so he can purchase the land at a reduced price and complete a development project called Ghostwood. Horne's sultry, troubled daughter, <a href=\"https://en.wikipedia.org/wiki/Audrey_Horne\">Audrey</a>, becomes infatuated with Agent Cooper and spies on her father for clues in an effort to win Agent Cooper's affection.</p><p>Cooper has a dream in which he is approached by a one-armed otherworldly being who calls himself <a href=\"https://en.wikipedia.org/wiki/Mike_(Twin_Peaks)\">Mike</a>. Mike says that Laura's murderer is a similar entity, <a href=\"https://en.wikipedia.org/wiki/Killer_Bob\">Killer Bob</a>, a feral, denim-clad man with long gray hair. Cooper finds himself decades older with Laura and <a href=\"https://en.wikipedia.org/wiki/The_Man_from_Another_Place\">a dwarf in a red business suit</a>, who engages in coded dialogue with Cooper. The next morning, Cooper tells Truman that if they can decipher the dream, they can find out who murdered Laura.</p><__IMAGE__><p>Cooper and the sheriff's department find the one-armed man from Cooper's dream, a traveling shoe salesman named Phillip Gerard. Gerard knows a Bob, the veterinarian who treats Renault's pet bird. Cooper interprets these events to mean that Renault is the murderer, and with Truman's help, tracks Renault to One-Eyed Jack's, a brothel owned by Horne across the border in Canada. He lures Renault back onto U.S. soil to arrest him, but Renault is shot while trying to escape and is hospitalized.</p><p>Leland, learning that Renault has been arrested, sneaks into the hospital and smothers him to death. The same night, Horne orders Leo to burn down the lumber mill with Catherine trapped inside and has Leo gunned down by <a href=\"https://en.wikipedia.org/wiki/Hank_Jennings\">Hank Jennings</a> to ensure Leo's silence. Cooper returns to his room following Renault's arrest and is shot by a masked gunman.</p>",
+          "title": "Season 1",
+          "id": "season-1",
+          "image": {
+            "src": "",
+            "alt": ""
+          },
+          "citation": {
+            "link": {
+              "label": "Main article: List of Twin Peaks episodes",
+              "href": "https://en.wikipedia.org/wiki/List_of_Twin_Peaks_episodes"
+            }
+          }
+        },
+        {
+          "copy": "<p>Lying hurt in his hotel room, Cooper has a vision in which a <a href=\"https://en.wikipedia.org/wiki/The_Giant_(Twin_Peaks)\">giant</a> appears and reveals three clues: \"There is a man in a smiling bag,\" \"the owls are not what they seem,\" and \"without chemicals, he points.\" He takes a gold ring off Cooper's finger and explains that when Cooper understands the three premonitions, his ring will be returned.</p><p>Leo Johnson survives his shooting but is left brain-damaged. Catherine Martell disappears, presumed killed in the mill fire. Leland Palmer, whose hair has turned white overnight, returns to work but behaves erratically. Cooper deduces that the \"man in the smiling bag\" is the corpse of Jacques Renault in a body bag.</p><__IMAGE__><p>Mike is inhabiting the body of Phillip Gerard. His personality surfaces when Gerard forgoes the use of a certain drug. Mike reveals that he and Bob once collaborated in killing humans and that Bob is similarly inhabiting a man in the town. Cooper and the sheriff's department use Mike, in control of Gerard's body, to help find Bob (\"without chemicals, he points\").</p><p>Donna befriends an <a href=\"https://en.wikipedia.org/wiki/Agoraphobia\">agoraphobic</a> orchid grower named Harold Smith whom Laura entrusted with her second, secret diary. Harold catches Donna and Maddy attempting to steal the diary from him and hangs himself in despair. Cooper and the sheriff's department take possession of Laura's secret diary and learn that Bob, a friend of her father's, had been sexually abusing her since childhood and she used drugs to cope. They initially suspect that the killer is Ben Horne and arrest him, but Leland Palmer is revealed to be Bob's host when he kills Maddy.</p><__IMAGE__><p>Catherine has returned to town disguised as a Japanese businessman, having survived the mill fire, and manipulates Ben Horne into signing the Ghostwood project over to her. Cooper begins to doubt Horne's guilt, so he gathers all of his suspects in the belief that he will receive a sign to help him identify the killer. The Giant appears and confirms that Leland is Bob's host and Laura's and Maddy's killer, giving Cooper back his ring. Cooper and Truman take Leland into custody. In control of Leland's body, Bob admits to a string of murders, before forcing Leland to commit suicide. As Leland dies, he is freed of Bob's influence and begs for forgiveness. Bob's spirit disappears into the woods in the form of an owl and the lawmen wonder if he will reappear.</p>",
+          "title": "Season 2 - Episodes 1–9",
+          "id": "season-2-episodes-1-9",
+          "image": {
+            "src": "",
+            "alt": ""
+          }
+        },
+        {
+          "copy": "<p>Cooper is set to leave Twin Peaks when he is framed for drug trafficking by <a href=\"https://en.wikipedia.org/wiki/Jean_Renault\">Jean Renault</a> and is suspended from the FBI. Another FBI agent, Denise Bryson, comes to Twin Peaks to help him. Renault holds Cooper responsible for the death of his brothers, Jacques and Bernard. Jean Renault is killed in a shootout with police, and Cooper is cleared of all charges.</p><p><a href=\"https://en.wikipedia.org/wiki/Windom_Earle\">Windom Earle</a>, Cooper's former mentor and FBI partner, escapes from a mental institution and comes to Twin Peaks. Cooper had previously been having an affair with Earle's wife, Caroline, while she was under his protection as a witness to a federal crime. Earle murdered Caroline and wounded Cooper. He now engages Cooper in a twisted game of <a href=\"https://en.wikipedia.org/wiki/Chess\">chess</a> during which Earle murders someone whenever a piece is captured.</p><__IMAGE__><p>Investigating Bob's origin and whereabouts with the help of Major Garland Briggs, Cooper learns of the existence of the White Lodge and the <a href=\"https://en.wikipedia.org/wiki/Black_Lodge\">Black Lodge</a>, two extra-dimensional realms whose entrances are somewhere in the woods surrounding Twin Peaks.</p><p>Andrew Packard, Josie's husband, is revealed to be still alive while Josie Packard is revealed to be the person who shot Cooper at the end of the first season. Andrew forces Josie to confront his business rival and her tormentor from Hong Kong, the sinister Thomas Eckhardt. Josie kills Eckhardt, but she mysteriously dies when Truman and Cooper try to apprehend her.</p><p>Cooper falls in love with a new arrival in town, <a href=\"https://en.wikipedia.org/wiki/Annie_Blackburn\">Annie Blackburn</a>. Earle captures the brain-damaged Leo for use as a henchman and abandons his chess game with Cooper. When Annie wins the Miss Twin Peaks contest, Earle kidnaps her and takes her to the entrance to the Black Lodge, whose power he seeks to use for himself.</p><__IMAGE__><p>Through a series of clues Cooper discovers the entrance to the Black Lodge, which turns out to be the strange, red-curtained room from his dream. He is greeted by the Dwarf, the Giant, and Laura Palmer, who each give Cooper cryptic messages. Searching for Annie and Earle, Cooper encounters <a href=\"https://en.wikipedia.org/wiki/Doppelgänger\">doppelgängers</a> of various people, including Maddy Ferguson and Leland Palmer. Cooper finds Earle, who demands Cooper's soul in exchange for Annie's life. Cooper agrees but Bob appears and takes Earle's soul for himself. Bob then turns to Cooper, who is chased through the lodge by a doppelgänger of himself.</p><p>Outside the lodge, Andrew Packard, Pete Martell and Audrey Horne are caught in an explosion at a bank vault, a trap laid by the dead Eckhardt.</p><p>Cooper and Annie reappear in the woods, both injured. Annie is taken to the hospital but Cooper recovers in his room at the Great Northern Hotel. It becomes clear that the \"Cooper\" who emerged from the Lodge is in fact his doppelgänger, under Bob's control. He smashes his head into a bathroom mirror and laughs maniacally.</p>",
+          "title": "Season 2 - Episodes 10–22",
+          "id": "season-2-episodes-10-22",
+          "image": {
+            "src": "",
+            "alt": ""
+          }
+        },
+        {
+          "copy": "<p>The third season takes place 25 years after the <a href=\"https://en.wikipedia.org/wiki/Episode_29_(Twin_Peaks)\">cliffhanger ending</a> of season two,<a href=\"https://en.wikipedia.org/wiki/Twin_Peaks#cite_note-21\">[20]</a> and also expands on narrative elements introduced in the prequel film, _<a href=\"https://en.wikipedia.org/wiki/Twin_Peaks:_Fire_Walk_with_Me\">Twin Peaks: Fire Walk with Me</a>_, released after the second season. Cooper remains trapped in the Black Lodge and prepares his return to the world. For the previous two decades, Cooper's evil doppelgänger has lived in Cooper's place and works to prevent his own imminent return to the Black Lodge with the help of various associates. Meanwhile, the mysterious murder of a librarian in Buckhorn, <a href=\"https://en.wikipedia.org/wiki/South_Dakota\">South Dakota</a> attracts the attention of Cole and his colleagues, while a message from the <a href=\"https://en.wikipedia.org/wiki/Log_Lady\">Log Lady</a> (<a href=\"https://en.wikipedia.org/wiki/Catherine_Coulson\">Catherine Coulson</a>) leads members of the <a href=\"https://en.wikipedia.org/wiki/List_of_Twin_Peaks_characters#Twin_Peaks_Sheriff&#x27;s_Department\">Twin Peaks Sheriff's Department</a> to reopen investigations into the events surrounding the 1989 murder of Laura Palmer and Cooper's subsequent disappearance.</p><__IMAGE__><p>Season 3 of <em>Twin Peaks</em> was announced on October 6, 2014, as a <a href=\"https://en.wikipedia.org/wiki/Television_show#Limited_series\">limited series</a> that would air on <a href=\"https://en.wikipedia.org/wiki/Showtime_(TV_network)\">Showtime</a>. David Lynch and Mark Frost wrote all the episodes, and Lynch directed. Frost emphasized that the new episodes were not a remake or reboot, but a continuation of the series and film, and the passage of 25 years is an important element of the plot.<a href=\"https://en.wikipedia.org/wiki/Twin_Peaks#cite_note-revival-22\">[21]</a> The third season is also known as <em>Twin Peaks: The Return</em> and <em>Twin Peaks: A Limited Event Series</em>.</p>",
+          "title": "Season 3",
+          "id": "season-3",
+          "image": {
+            "src": "",
+            "alt": ""
+          },
+          "citation": {
+            "link": {
+              "label": "Main article: Twin Peaks season 3",
+              "href": "https://en.wikipedia.org/wiki/Twin_Peaks_season_3"
+            }
+          }
+        }
+      ],
+      "characters": [
+        {
+          "id": "special-agent",
+          "name": "Special Agent",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "sheriff-harry-s-truman",
+          "name": "Sheriff Harry S. Truman",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "shelly-johnson",
+          "name": "Shelly Johnson",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "bobby-briggs",
+          "name": "Bobby Briggs",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "benjamin-horne",
+          "name": "Benjamin Horne",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "donna-hayward",
+          "name": "Donna Hayward",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "audrey-horne",
+          "name": "Audrey Horne",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "dr-will-hayward",
+          "name": "Dr. Will Hayward",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "norma-jennings",
+          "name": "Norma Jennings",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "james-hurley",
+          "name": "James Hurley",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "ed-hurley",
+          "name": "Ed Hurley",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "pete-martell",
+          "name": "Pete Martell",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "leland-palmer",
+          "name": "Leland Palmer",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "jocelyn-josie-packard",
+          "name": "Jocelyn \"Josie\" Packard",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "catherine-martell",
+          "name": "Catherine Martell",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "lucy-moran",
+          "name": "Lucy Moran",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/img/shrines/twinpeaks/22328093.jpg",
+          "alt": "Still from the show: the red room"
+        },
+        {
+          "src": "/img/shrines/twinpeaks/22328242.jpg",
+          "alt": "Still from the show: the sheriff's station"
+        },
+        {
+          "src": "/img/shrines/twinpeaks/22329046.jpg",
+          "alt": "Still from the show: the great northern"
+        },
+        {
+          "src": "/img/shrines/twinpeaks/22332154.jpg",
+          "alt": "Still from the show: the log lady"
+        }
+      ],
+      "links": []
+    },
+    "sanctuary": {
+      "slug": "sanctuary",
+      "title": "Sanctuary For All",
+      "description": "A refuge for the abnormal, keeping the world safe from what it cannot understand.",
+      "image": {
+        "src": "/img/shrines/sanctuary/sanctuary.jpg",
+        "alt": "A gothic sanctuary lit at dusk"
+      },
+      "color-scheme": {
+        "primary": "teal",
+        "secondary": "bronze",
+        "accent": "black"
+      },
+      "content": [
+        {
+          "copy": "<p>Sanctuary started life as a web series in 2007 before Syfy picked it up as a full show in 2008. It's got that late 2000s green-screen look, almost everything shot on a soundstage with the backgrounds painted in digitally, which gives it this weird, half-real quality that either pulls you in or throws you right out. For me it pulled me in.</p><p>At the center of it is Dr. Helen Magnus, a 157 year old scientist who runs a network of sanctuaries around the world, safe houses for \"abnormals,\" basically anything that isn't strictly human. Some of these creatures are monstrous, some are just misunderstood, and the show spends a lot of time in that gray area instead of just doing monster of the week.</p><p>Where it gets really good is the Victorian backstory. Magnus was part of a group called the Five, along with Nikola Tesla, John Druitt, James Watson, and Nigel Griffin, all of them Victorian era scientists who experimented on themselves with abnormal source blood and came out the other side with extended life and strange abilities. Half the fun of the show is those flashbacks and how they tie into what's happening in the present day plotlines with the Cabal.</p><p>It only ran four seasons before Syfy cancelled it, and the ending feels a little rushed because of that (which it was), but I still go back to it.</p>",
+          "title": "Overview",
+          "id": "overview"
+        },
+        {
+          "copy": "<p>The history of Dr. Magnus is gradually revealed. In her youth she was trained by her father, a gifted Victorian-era scientist, to study the world and protect the unusual. Helen was a member of a group of experimental scientists known as \"The Five\", which also included <a href=\"https://en.wikipedia.org/wiki/List_of_Sanctuary_characters#Nikola_Tesla\">Nikola Tesla</a> (<a href=\"https://en.wikipedia.org/wiki/Jonathon_Young\">Jonathon Young</a>), <a href=\"https://en.wikipedia.org/wiki/List_of_Sanctuary_characters#Clara_Griffin\">Nigel Griffin</a>, <a href=\"https://en.wikipedia.org/wiki/List_of_Sanctuary_characters#James_Watson\">Dr. James Watson</a> (<a href=\"https://en.wikipedia.org/wiki/Peter_Wingfield\">Peter Wingfield</a>), and Magnus' lover <a href=\"https://en.wikipedia.org/wiki/List_of_Sanctuary_characters#John_Druitt\">John Druitt</a> (Heyerdahl again), who wanted to push the boundaries of their understanding of the physical world through unconventional means. At some point during their partnership, Magnus acquired a vial of untainted vampire blood and used it in a serum that \"The Five\" injected into themselves. After the injection, they each developed Abnormal traits: Magnus experienced drastically slowed aging, and longevity with no clear limit; Nigel Griffin acquired the power to become invisible at will; Dr. James Watson's intellect was tremendously heightened; Nikola Tesla underwent transformation into a vampire, with the additional power of electrical manipulation; John Druitt developed longevity and the ability to teleport through time and space, but, already unstable and soon possessed by a malevolent energy creature (explained Season 2 Episode 11), he was driven to give in to his dark impulses, and becomes <a href=\"https://en.wikipedia.org/wiki/Jack_the_Ripper\">Jack the Ripper</a>.</p><__IMAGE__><p>Episode 3 introduces \"the Cabal\", a powerful shadow organization that captures, studies, and experiments on Abnormals, in the belief that the Abnormal population is a threat to the human species. During the first-season finale, \"<a href=\"https://en.wikipedia.org/wiki/List_of_Sanctuary_episodes#Episodes\">Revelations</a>\", they test a small amount of a biological weapon named Lazarus that causes all types of Abnormals to become extremely violent, attacking anyone nearby and then dying painfully. This is part of The Cabal's overall plan to incite humanity against the Abnormals so that they can wipe out the entire Abnormal population and gain greater influence over humanity. They brainwash Ashley, and in season two, convert her into a vampiric supersoldier, using her as a template for a small army which attacks the Sanctuary network. Against all odds, Magnus and her teams stop them at the Old City Sanctuary, and Ashley, in a moment of clarity, apparently sacrifices herself. Her father, Druitt, hunts down and kills the heads of the Cabal, which seems to disband.</p>",
+          "title": "First season",
+          "id": "first-season",
+          "image": {
+            "src": "",
+            "alt": ""
+          },
+          "citation": {
+            "link": {
+              "label": "Main article: Sanctuary (season 1)",
+              "href": "https://en.wikipedia.org/wiki/Sanctuary_(season_1)"
+            }
+          }
+        },
+        {
+          "copy": "<p>As season two progresses, Magnus grapples with denial, then grief, and finally accepts the loss of Ashley. Meanwhile, the team adjusts to newcomer Kate Freelander (<a href=\"https://en.wikipedia.org/wiki/Agam_Darshi\">Agam Darshi</a>), a former freelance Cabal operative. They also deal with their relationships (Magnus's in particular) to the remaining members of the Five, and increased international coordination in the wake of the Cabal's attacks on the Global Sanctuary Network that Magnus had established.</p><__IMAGE__><p>It emerges that an enormous marine Abnormal, Big Bertha, had been preserved rather than euthanized by Magnus, and that Bertha is, somehow, a sapient being named <a href=\"https://en.wikipedia.org/wiki/Kali\">Kali</a> existing on a psychic or spirit plane, intricately tied to nature and Abnormals around the world. At the end of the second season and beginning of the third, a man named Edward Forsythe (<a href=\"https://en.wikipedia.org/wiki/Callum_Blue\">Callum Blue</a>) tries to take control of Bertha, and NY Sanctuary House Head Terrence Wexford (<a href=\"https://en.wikipedia.org/wiki/Paul_McGillion\">Paul McGillion</a>) goes rogue trying to destroy her, even attempting to depose and kill Magnus.</p>",
+          "title": "Second season",
+          "id": "second-season",
+          "image": {
+            "src": "",
+            "alt": ""
+          },
+          "citation": {
+            "link": {
+              "label": "Main article: Sanctuary (season 2)",
+              "href": "https://en.wikipedia.org/wiki/Sanctuary_(season_2)"
+            }
+          }
+        },
+        {
+          "copy": "<p>Ultimately, Bertha/Kali is saved and Wexford is ousted, but more questions are raised than answered. Will visits the spirit plane via induced cardiac arrest, and while there he sees two other powerful beings in addition to Kali; encounters Helen's father, who gives Will a message for her; and then spontaneously returns to life with no brain damage after an unprecedented length of time.</p><p>The Sanctuary team speculate that the beings are avatars of Abnormals as powerful as Big Bertha, one of which may have been the source of the earthquake that stopped a destructive tidal wave started by Kali's wrath. Meanwhile, Gregory Magnus's message leads the Sanctuary team to old birthday gifts that he had given to Helen years before, which in conjunction produce a tangible holographic map or miniature representing an unknown <a href=\"https://en.wikipedia.org/wiki/Steampunk\">steampunk</a>-style city. This is eventually revealed to be Praxis, an advanced underground civilization of humans and Abnormals.</p><__IMAGE__><p>After an initial period of mistrust (exacerbated by the antics of Adam Worth (<a href=\"https://en.wikipedia.org/wiki/Ian_Tracey\">Ian Tracey</a>), an old enemy of Helen's who inspired <a href=\"https://en.wikipedia.org/wiki/Jekyll_and_Hyde\">Jekyll and Hyde</a>), Helen and her team save the world and reach an entente, with Gregory acting as ambassador. However, the peace does not last long. Worth, who escaped, manipulated unhappy Abnormals in Praxis while experimenting with a dangerously unstable energy source to power a time machine. The end results of his machinations were the destruction of Praxis, several armies of displaced Abnormals marching on the upper world, and his escape to the past to attempt to save his daughter, with Magnus hot on his heels.</p>",
+          "title": "Third season",
+          "id": "third-season",
+          "image": {
+            "src": "",
+            "alt": ""
+          },
+          "citation": {
+            "link": {
+              "label": "Main article: Sanctuary (season 3)",
+              "href": "https://en.wikipedia.org/wiki/Sanctuary_(season_3)"
+            }
+          }
+        },
+        {
+          "copy": "<p>Magnus is able to thwart Worth and prevent any major changes to the timeline, then returns to the present by living through the intervening years again. She and her team manage to end the Abnormal assault on humanity without too much bloodshed, but still must contend with increasing persecution from the Special Counter-Insurgency Unit (SCIU), an anti-Abnormal agency. Magnus is forced to cut the Sanctuary network's ties to the UN, reputable banking institutions, etc. in order to maintain independence, a move made possible by her extensive preparations during her second trip through the twentieth century.</p><__IMAGE__><p>Additionally, a number of Hollow Earth Abnormals refuse to remain quietly underground and engage in terrorist activities against humans. Matters come to a head when a contingent of these Abnormals, led by Caleb, agree to cease their violent activities in exchange for Magnus' help in establishing a homeland in Old City. She agrees, but SCIU is highly suspicious due to the group's former attacks. This skepticism proves justified, since Caleb plans to release a substance that would bring out latent Abnormal traits in normal humans, effectively eradicating the species. Magnus is also prepared for this betrayal, taking Caleb out with a massive explosion that destroys the Sanctuary.</p><p>Now presumed dead, she is free to begin anew in an Edenic underground city based on the work of <a href=\"https://en.wikipedia.org/wiki/Buckminster_Fuller\">Buckminster Fuller</a> and <a href=\"https://en.wikipedia.org/wiki/Albert_Einstein\">Albert Einstein</a>, one last secret from her repeated century.</p>",
+          "title": "Fourth season",
+          "id": "fourth-season",
+          "image": {
+            "src": "",
+            "alt": ""
+          },
+          "citation": {
+            "link": {
+              "label": "Main article: Sanctuary (season 4)",
+              "href": "https://en.wikipedia.org/wiki/Sanctuary_(season_4)"
+            }
+          }
+        }
+      ],
+      "characters": [
+        {
+          "id": "dr-helen-magnus",
+          "name": "Dr. Helen Magnus",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "will-zimmerman",
+          "name": "Will Zimmerman",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "kate-freelander",
+          "name": "Kate Freelander",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "henry-foss",
+          "name": "Henry Foss",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "john-druitt",
+          "name": "John Druitt",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "ashley-magnus",
+          "name": "Ashley Magnus",
+          "series": "",
+          "quote": "",
+          "cardImage": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "image": {
+            "src": "",
+            "alt": "",
+            "width": "300"
+          },
+          "content": []
+        }
+      ],
+      "gallery": [
+        {
+          "src": "/img/shrines/sanctuary/sanctuary-characters-ready.jpg",
+          "alt": "Still from the show: the main cast"
+        },
+        {
+          "src": "/img/shrines/sanctuary/sanctuary-bigfoot-ashley.jpg",
+          "alt": "Still from the show: Bigfoot and Ashley"
+        },
+        {
+          "src": "/img/shrines/sanctuary/sanctuary-402-helen-magnus.jpg",
+          "alt": "Still from the show: Helen Magnus"
+        },
+        {
+          "src": "/img/shrines/sanctuary/thumb-1920-323348.jpg",
+          "alt": "Still from the show: the sanctuary halls"
+        }
+      ],
+      "links": []
+    }
+  }
+}

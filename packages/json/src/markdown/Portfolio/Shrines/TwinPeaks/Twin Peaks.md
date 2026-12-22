@@ -22,7 +22,7 @@ Twin Peaks wasn't my introduction to David Lynch, but it was the thing that made
 
 Who Kill Laura Palmer?
 
-### Cast
+## Cast
 
 #### Special Agent
 
@@ -121,9 +121,9 @@ Quote:
 CardImage: "/img/shrines/twinpeaks/",
 
 
-### Seasons
+## Seasons
 
-#### Season 1
+### Season 1
 
 Main article: [List of Twin Peaks episodes](https://en.wikipedia.org/wiki/List_of_Twin_Peaks_episodes "List of Twin Peaks episodes")
 
@@ -151,7 +151,7 @@ image
 src: "/img/shrines/twinpeaks/
 alt: 
 
-#### Season 2 - Episodes 1–9
+### Season 2 - Episodes 1–9
 
 Lying hurt in his hotel room, Cooper has a vision in which a [giant](https://en.wikipedia.org/wiki/The_Giant_\(Twin_Peaks\) "The Giant (Twin Peaks)") appears and reveals three clues: "There is a man in a smiling bag," "the owls are not what they seem," and "without chemicals, he points." He takes a gold ring off Cooper's finger and explains that when Cooper understands the three premonitions, his ring will be returned.
 
@@ -171,7 +171,7 @@ image
 src: "/img/shrines/twinpeaks/
 alt: 
 
-#### Season 2 - Episodes 10–22
+### Season 2 - Episodes 10–22
 
 Cooper is set to leave Twin Peaks when he is framed for drug trafficking by [Jean Renault](https://en.wikipedia.org/wiki/Jean_Renault "Jean Renault") and is suspended from the FBI. Another FBI agent, Denise Bryson, comes to Twin Peaks to help him. Renault holds Cooper responsible for the death of his brothers, Jacques and Bernard. Jean Renault is killed in a shootout with police, and Cooper is cleared of all charges.
 
@@ -197,7 +197,7 @@ image
 src: "/img/shrines/twinpeaks/
 alt: 
 
-#### Season 3
+### Season 3
 
 Main article: [Twin Peaks season 3](https://en.wikipedia.org/wiki/Twin_Peaks_season_3 "Twin Peaks season 3")
 

@@ -26,7 +26,7 @@ Where it gets really good is the Victorian backstory. Magnus was part of a group
 
 It only ran four seasons before Syfy cancelled it, and the ending feels a little rushed because of that (which it was), but I still go back to it.
 
-### Cast
+## Cast
 
 #### Dr. Helen Magnus: 
 Quote:  
@@ -58,7 +58,7 @@ Quote:
 
 CardImage: "/img/shrines/sanctuary/",
 
-### Seasons
+## Seasons
 
 ### First season
 

@@ -3,8 +3,9 @@
 Stargate Command
 
 ## Image
-src
-alt
+
+"src": "/img/shrines/stargate/207_messageinabottle_03.jpg",
+"alt": "A dark stone ring set against a starry backdrop"
 
 ## Tagline
 
@@ -22,7 +23,7 @@ In 1994 the movie Stargate came out. I was a kid who was still obsessed with any
 
 This was a show that I grew up with and still watch to this day. Even though the Egypt and Ancient world inspirations were soon pushed away for the Ancients, it was still a show I devoured.
 
-### Cast
+## Cast
 
 #### Jack O'Neill
 
@@ -48,13 +49,13 @@ Quote:  That's just how I feel about it. What do you think?
 
 CardImage: "/img/shrines/stargate/characters/daniel.png",
 
-### Arcs
+## Arcs
 
 From [Wikpidia](https://en.wikipedia.org/wiki/Stargate_SG-1)
 
 ### Apophis Arc
 
-Main article: [Apophis (_Stargate_)](<https://en.wikipedia.org/wiki/Apophis_(Stargate)> 'Apophis (Stargate)')
+citation: Main article: [Apophis (_Stargate_)](<https://en.wikipedia.org/wiki/Apophis_(Stargate)> 'Apophis (Stargate)')
 
 
 The pilot episode ("[Children of the Gods](https://en.wikipedia.org/wiki/Children_of_the_Gods 'Children of the Gods')"), set one year after the events of the original feature film, introduces the Goa'uld [System Lord](https://en.wikipedia.org/wiki/System_Lord 'System Lord') [Apophis](<https://en.wikipedia.org/wiki/Apophis_(Stargate)> 'Apophis (Stargate)') ([Peter Williams](<https://en.wikipedia.org/wiki/Peter_Williams_(actor)> 'Peter Williams (actor)')) as the main antagonist when he attacks Earth's mothballed SGC military base through the Stargate and kidnaps an airman. The SGC is brought back into action when the Stargate is revealed to be part of an interplanetary network connecting countless planets. 

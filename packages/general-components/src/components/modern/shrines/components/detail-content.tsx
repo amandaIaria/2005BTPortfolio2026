@@ -60,9 +60,7 @@ export function DetailContent({ shrine }: DetailCharacterProps) {
               id={shrine.content[0].id}
               className=""
             >
-              <p className="m-0 pt-10 pb-0 max-w-200 w-full mx-auto text-foreground text-3xl leading-10">
-                {shrine.content[0].copy}
-              </p>
+              <div className="detail-intro" dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(shrine.content[0].copy)}} />
             </CharacterSections>
 
             <CharacterSections
@@ -70,22 +68,24 @@ export function DetailContent({ shrine }: DetailCharacterProps) {
               id="main-characters"
               className=""
             >
-              {shrine.characters.map((character, index) => (
-                <CharacterDetailCard
-                  id={character.id}
-                  name={character.name}
-                  quote={character.quote}
-                  cardImage={character.cardImage}
-                  link={{
-                    href: `/shrines/${shrine.slug}/character/${character.id}`,
-                    label: 'To Profile',
-                  }}
-                  series=""
-                  content={character.content}
-                  key={`${character.name}_${index}`}
-                  align={index > 1 ? 'right' : 'left'}
-                />
-              ))}
+              <div className="flex flex-wrap w-full">
+                {shrine.characters.map((character) => (
+                  <CharacterDetailCard
+                    length={shrine.characters.length}
+                    id={character.id}
+                    name={character.name}
+                    quote={character.quote}
+                    cardImage={character.cardImage}
+                    link={{
+                      href: `/shrines/${shrine.slug}/character/${character.id}`,
+                      label: 'To Profile',
+                    }}
+                    series=""
+                    content={character.content}
+                    key={character.id}
+                  />
+                ))}
+              </div>
             </CharacterSections>
 
             <CharacterSections title="arcs" id="arcs" className="">
@@ -118,7 +118,7 @@ export function DetailContent({ shrine }: DetailCharacterProps) {
               {shrine.gallery.map((image: ImageProps, index: number) => (
                 <div
                   key={index}
-                  className="aspect-square overflow-hidden bg-(--surface)"
+                  className="aspect-square h-auto overflow-hidden bg-(--surface)"
                 >
                   <ImageModal
                     src={image.src}

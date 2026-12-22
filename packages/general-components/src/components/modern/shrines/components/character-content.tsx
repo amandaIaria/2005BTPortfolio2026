@@ -124,7 +124,7 @@ function History({ groups }: Pick<CharacterHistorySection, 'groups'>) {
         </div>
       </div>
     </React.Fragment>
-    
+
   ));
 }
 
@@ -145,11 +145,13 @@ function Images({ images }: { images: ImageProps[] }) {
 function Episodes({ items }: Pick<CharacterEpisodeListSection, 'items'>) {
   return (
     <div className="grid">
-      {Object.entries(items[0]).map(([seasonName, episodes]) => (
-        <div className="flex w-full gap-4" key={seasonName}>
+      
+      {items.flatMap((seasonGroup) => (
+        Object.entries(seasonGroup).map(([seasonKey, episodes]) => (
+        <div className="flex w-full gap-4" key={seasonKey}>
           <div className="w-full basis-1/4 bg-accent">
             <div className="bg-foreground text-background p-2 uppercase text-center">
-              {seasonName.replace('_', ' ')}
+              {seasonKey.replace(/^season_/, 'Season ')}
             </div>
           </div>
 
@@ -157,11 +159,13 @@ function Episodes({ items }: Pick<CharacterEpisodeListSection, 'items'>) {
             <div className="w-full basis-10 strip-background text-[#ccc]" />
 
             <div className="w-full grid gap-8">
+              
               {episodes.map((ep, idx) => (
                 <div
                   className="flex gap-20 w-full"
-                  key={`${seasonName}__${idx}`}
+                  key={`${seasonKey}__${idx}`}
                 >
+                  
                   <div className="flex-1">
                     <div className="grid gap-4 mb-4">
                       <h3 className="uppercase text-foreground text-4xl font-inter font-black">
@@ -214,7 +218,7 @@ function Episodes({ items }: Pick<CharacterEpisodeListSection, 'items'>) {
             </div>
           </div>
         </div>
-      ))}
+      ))))}
     </div>
   );
 }

@@ -1,5 +1,5 @@
 import { Container, ShrineDetailCharacter } from '@general/components';
-import json from '@json/data/json/shrines.json';
+import json from '@json/data/json/shrine-test.json';
 import { notFound, useParams } from '@tanstack/react-router';
 import type {
   ShrineItemProps,

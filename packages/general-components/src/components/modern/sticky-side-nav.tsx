@@ -133,7 +133,7 @@ export const StickySideNav = (props: StickySideNavProps) => {
               <a
                 href={`#${link.id}`}
                 className={cn(
-                  'text-foreground before:-bottom-[1px] group flex gap-4 border-l-2 pl-4 text-sm transition-colors no-underline',
+                  'text-foreground before:-bottom-px capitalize group flex gap-4 border-l-2 pl-4 text-sm transition-colors no-underline',
                   link.id === activeId ||
                     link.children.some((child) => child.id === activeId) ||
                     (activeId === '0' && idx === 0)

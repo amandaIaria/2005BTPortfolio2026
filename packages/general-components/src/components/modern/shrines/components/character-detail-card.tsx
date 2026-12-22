@@ -4,17 +4,56 @@ import { PortfolioButton } from '../../../atoms/portfolio-button';
 import { InternalTransitionLink } from '../../../page-transition/internal-transition-link';
 import { cn } from '@/lib/utils';
 import { ArrowRightIcon } from '@phosphor-icons/react';
+import { useLayoutEffect, useRef, useState } from 'react';
 
 function CharacterDetailCard({
   link,
   name,
   cardImage,
   quote,
-  align = 'left',
+  content,
+  length
 }: CharacterCardProps) {
+  const cardRef = useRef<HTMLDivElement>(null);
+  const [align, setAlign] = useState<'left' | 'right'>('left');
+
+  useLayoutEffect(() => {
+    const card = cardRef.current;
+    const container = card?.parentElement;
+
+    if (!card || !container) return;
+
+    const updateAlign = () => {
+      const cardRect = card.getBoundingClientRect();
+      const containerRect = container.getBoundingClientRect();
+      const cardCenter = cardRect.left + cardRect.width / 2;
+      const containerCenter = containerRect.left + containerRect.width / 2;
+      const nextAlign = cardCenter > containerCenter ? 'right' : 'left';
+
+      setAlign((currentAlign) =>
+        currentAlign === nextAlign ? currentAlign : nextAlign,
+      );
+    };
+
+    updateAlign();
+
+    const observer = new ResizeObserver(updateAlign);
+    observer.observe(container);
+    observer.observe(card);
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <div
-      className="group relative h-100 w-full hover:z-20 focus-within:z-20"
+      ref={cardRef}
+      className={cn(
+        'w-[calc(100%-16px)] group relative h-100 hover:z-20 focus-within:z-20 basis-1/6 shrink-0',
+        {
+          "grow-0": length >= 6,
+          "grow": length < 6,
+        }
+      )}
       data-component="character-detail-card"
     >
       <div className="relative h-full w-full">
@@ -66,7 +105,7 @@ function CharacterDetailCard({
                         'text-left': align === 'left',
                       })}>{quote}</div>
 
-                  {link && (
+                  {(content.length !== 0 && link) && (
                     <div className={cn("w-full h-full flex items-end px-4", 
                       {
                         'justify-start': align === 'right',
