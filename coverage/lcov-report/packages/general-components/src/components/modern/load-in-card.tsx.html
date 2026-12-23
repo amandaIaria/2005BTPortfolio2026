@@ -1,0 +1,847 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for packages/general-components/src/components/modern/load-in-card.tsx</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../../../prettify.css" />
+    <link rel="stylesheet" href="../../../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../../../index.html">All files</a> / <a href="index.html">packages/general-components/src/components/modern</a> load-in-card.tsx</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">8.54% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>10/117</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>0/0</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">0% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>0/3</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">8.54% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>10/117</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line low'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a>
+<a name='L142'></a><a href='#L142'>142</a>
+<a name='L143'></a><a href='#L143'>143</a>
+<a name='L144'></a><a href='#L144'>144</a>
+<a name='L145'></a><a href='#L145'>145</a>
+<a name='L146'></a><a href='#L146'>146</a>
+<a name='L147'></a><a href='#L147'>147</a>
+<a name='L148'></a><a href='#L148'>148</a>
+<a name='L149'></a><a href='#L149'>149</a>
+<a name='L150'></a><a href='#L150'>150</a>
+<a name='L151'></a><a href='#L151'>151</a>
+<a name='L152'></a><a href='#L152'>152</a>
+<a name='L153'></a><a href='#L153'>153</a>
+<a name='L154'></a><a href='#L154'>154</a>
+<a name='L155'></a><a href='#L155'>155</a>
+<a name='L156'></a><a href='#L156'>156</a>
+<a name='L157'></a><a href='#L157'>157</a>
+<a name='L158'></a><a href='#L158'>158</a>
+<a name='L159'></a><a href='#L159'>159</a>
+<a name='L160'></a><a href='#L160'>160</a>
+<a name='L161'></a><a href='#L161'>161</a>
+<a name='L162'></a><a href='#L162'>162</a>
+<a name='L163'></a><a href='#L163'>163</a>
+<a name='L164'></a><a href='#L164'>164</a>
+<a name='L165'></a><a href='#L165'>165</a>
+<a name='L166'></a><a href='#L166'>166</a>
+<a name='L167'></a><a href='#L167'>167</a>
+<a name='L168'></a><a href='#L168'>168</a>
+<a name='L169'></a><a href='#L169'>169</a>
+<a name='L170'></a><a href='#L170'>170</a>
+<a name='L171'></a><a href='#L171'>171</a>
+<a name='L172'></a><a href='#L172'>172</a>
+<a name='L173'></a><a href='#L173'>173</a>
+<a name='L174'></a><a href='#L174'>174</a>
+<a name='L175'></a><a href='#L175'>175</a>
+<a name='L176'></a><a href='#L176'>176</a>
+<a name='L177'></a><a href='#L177'>177</a>
+<a name='L178'></a><a href='#L178'>178</a>
+<a name='L179'></a><a href='#L179'>179</a>
+<a name='L180'></a><a href='#L180'>180</a>
+<a name='L181'></a><a href='#L181'>181</a>
+<a name='L182'></a><a href='#L182'>182</a>
+<a name='L183'></a><a href='#L183'>183</a>
+<a name='L184'></a><a href='#L184'>184</a>
+<a name='L185'></a><a href='#L185'>185</a>
+<a name='L186'></a><a href='#L186'>186</a>
+<a name='L187'></a><a href='#L187'>187</a>
+<a name='L188'></a><a href='#L188'>188</a>
+<a name='L189'></a><a href='#L189'>189</a>
+<a name='L190'></a><a href='#L190'>190</a>
+<a name='L191'></a><a href='#L191'>191</a>
+<a name='L192'></a><a href='#L192'>192</a>
+<a name='L193'></a><a href='#L193'>193</a>
+<a name='L194'></a><a href='#L194'>194</a>
+<a name='L195'></a><a href='#L195'>195</a>
+<a name='L196'></a><a href='#L196'>196</a>
+<a name='L197'></a><a href='#L197'>197</a>
+<a name='L198'></a><a href='#L198'>198</a>
+<a name='L199'></a><a href='#L199'>199</a>
+<a name='L200'></a><a href='#L200'>200</a>
+<a name='L201'></a><a href='#L201'>201</a>
+<a name='L202'></a><a href='#L202'>202</a>
+<a name='L203'></a><a href='#L203'>203</a>
+<a name='L204'></a><a href='#L204'>204</a>
+<a name='L205'></a><a href='#L205'>205</a>
+<a name='L206'></a><a href='#L206'>206</a>
+<a name='L207'></a><a href='#L207'>207</a>
+<a name='L208'></a><a href='#L208'>208</a>
+<a name='L209'></a><a href='#L209'>209</a>
+<a name='L210'></a><a href='#L210'>210</a>
+<a name='L211'></a><a href='#L211'>211</a>
+<a name='L212'></a><a href='#L212'>212</a>
+<a name='L213'></a><a href='#L213'>213</a>
+<a name='L214'></a><a href='#L214'>214</a>
+<a name='L215'></a><a href='#L215'>215</a>
+<a name='L216'></a><a href='#L216'>216</a>
+<a name='L217'></a><a href='#L217'>217</a>
+<a name='L218'></a><a href='#L218'>218</a>
+<a name='L219'></a><a href='#L219'>219</a>
+<a name='L220'></a><a href='#L220'>220</a>
+<a name='L221'></a><a href='#L221'>221</a>
+<a name='L222'></a><a href='#L222'>222</a>
+<a name='L223'></a><a href='#L223'>223</a>
+<a name='L224'></a><a href='#L224'>224</a>
+<a name='L225'></a><a href='#L225'>225</a>
+<a name='L226'></a><a href='#L226'>226</a>
+<a name='L227'></a><a href='#L227'>227</a>
+<a name='L228'></a><a href='#L228'>228</a>
+<a name='L229'></a><a href='#L229'>229</a>
+<a name='L230'></a><a href='#L230'>230</a>
+<a name='L231'></a><a href='#L231'>231</a>
+<a name='L232'></a><a href='#L232'>232</a>
+<a name='L233'></a><a href='#L233'>233</a>
+<a name='L234'></a><a href='#L234'>234</a>
+<a name='L235'></a><a href='#L235'>235</a>
+<a name='L236'></a><a href='#L236'>236</a>
+<a name='L237'></a><a href='#L237'>237</a>
+<a name='L238'></a><a href='#L238'>238</a>
+<a name='L239'></a><a href='#L239'>239</a>
+<a name='L240'></a><a href='#L240'>240</a>
+<a name='L241'></a><a href='#L241'>241</a>
+<a name='L242'></a><a href='#L242'>242</a>
+<a name='L243'></a><a href='#L243'>243</a>
+<a name='L244'></a><a href='#L244'>244</a>
+<a name='L245'></a><a href='#L245'>245</a>
+<a name='L246'></a><a href='#L246'>246</a>
+<a name='L247'></a><a href='#L247'>247</a>
+<a name='L248'></a><a href='#L248'>248</a>
+<a name='L249'></a><a href='#L249'>249</a>
+<a name='L250'></a><a href='#L250'>250</a>
+<a name='L251'></a><a href='#L251'>251</a>
+<a name='L252'></a><a href='#L252'>252</a>
+<a name='L253'></a><a href='#L253'>253</a>
+<a name='L254'></a><a href='#L254'>254</a>
+<a name='L255'></a><a href='#L255'>255</a></td><td class="line-coverage quiet"><span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">import { motion } from 'motion/react';
+import { useId, useRef, useState } from 'react';
+import { cn } from '../../lib/utils';
+import { usePageTransition } from '../page-transition/page-transition-context';
+import type {
+  LoadInCardProps,
+  RevealingTentacleProps,
+} from '@packages/general-components/src/components/types.ts';
+&nbsp;
+const TENTACLE_VIEWBOX = '0 0 423 513';
+&nbsp;
+// Traced from the reference sketch: bottom-left tail, up through a loop, down into
+// an S-curl, ending pointed rightward. Drives a mask stroke that reveals the
+// tentacle graphic in that same order — arrows in the sketch mark reveal direction.
+const REVEAL_PATH_D = `
+  M 40 480
+  C 70 420 55 360 90 320
+  C 115 292 100 265 120 255
+  C 150 240 130 150 150 100
+  C 165 65 205 35 235 55
+  C 270 78 268 130 240 158
+  C 218 180 222 205 245 200
+  C 275 193 300 230 305 270
+  C 312 320 300 365 270 385
+  C 250 398 255 420 275 410
+  C 300 398 320 375 345 355
+  C 365 338 390 330 405 320
+`;
+&nbsp;
+<span class="cstat-no" title="statement not covered" ><span class="fstat-no" title="function not covered" >function TentacleGraphic() {</span></span>
+<span class="cstat-no" title="statement not covered" >  return (</span>
+<span class="cstat-no" title="statement not covered" >    &lt;g&gt;</span>
+<span class="cstat-no" title="statement not covered" >      &lt;path</span>
+<span class="cstat-no" title="statement not covered" >        fill="currentColor"</span>
+<span class="cstat-no" title="statement not covered" >        stroke="none"</span>
+<span class="cstat-no" title="statement not covered" >        d="M188.000000,1.000000</span>
+C194.021149,1.000000 200.042297,1.000000 206.724213,1.355742
+C223.187378,3.750869 236.635254,10.296607 247.025314,22.580641
+C249.131180,25.070383 250.910187,27.833559 252.921387,30.406975
+C258.257172,37.234379 263.637573,44.026947 268.535217,50.891365
+C248.361832,50.911034 228.653458,50.872707 209.113007,50.552094
+C212.382339,46.490334 217.216721,43.893715 217.465378,38.087021
+C214.737701,40.160057 212.734238,42.942490 210.159637,45.015614
+C200.749100,52.593136 194.353027,62.331707 188.974838,72.961250
+C178.345779,93.968773 176.477631,116.436096 180.410400,138.928680
+C183.940338,159.117355 190.435806,178.775665 195.278320,198.751495
+C197.891281,209.530151 200.602036,220.394409 201.801147,231.380234
+C203.494278,246.892319 201.331238,262.410919 198.864349,277.755005
+C196.555969,292.113037 193.662933,306.377167 191.018448,320.681030
+C185.307465,351.571411 174.403580,380.795471 161.741302,409.349030
+C154.887344,424.804779 146.731750,439.688416 138.999222,454.745850
+C137.141724,458.362976 134.896622,461.855194 132.370743,465.040833
+C125.222702,474.055817 118.548241,483.033600 124.917152,495.361511
+C125.548775,496.584076 125.501923,498.157196 125.802742,499.740112
+C117.883423,504.608521 110.431625,510.255432 100.654434,511.233826
+C96.386757,511.660858 92.215210,513.048584 88.000000,514.000000
+C78.645767,514.000000 69.291542,514.000000 59.292389,513.653564
+C53.223354,512.159119 47.771065,511.230713 43.519741,507.067932
+C37.546356,501.218964 30.993761,495.915253 25.401119,489.733917
+C15.463072,478.749878 5.395774,467.720551 1.000000,453.000000
+C1.000000,451.285645 1.000000,449.571289 1.330700,447.278381
+C3.556042,444.510162 5.193093,442.010132 7.391007,440.185822
+C15.851538,433.163452 24.614689,426.504059 33.035774,419.436188
+C45.726494,408.784821 57.980167,397.472321 66.918129,383.488708
+C75.969124,369.328247 84.317612,354.600616 91.612442,339.465302
+C101.026398,319.933197 110.458939,300.220490 114.568382,278.674988
+C116.864494,266.636597 119.253922,254.462387 119.767189,242.272156
+C120.621117,221.990784 120.189873,201.644623 119.901123,181.331406
+C119.793945,173.791489 118.735031,166.246399 117.807144,158.741135
+C116.340195,146.875549 113.958488,135.086151 113.153458,123.184044
+C111.845993,103.853378 113.627182,84.853630 119.853821,66.175446
+C126.044571,47.604904 134.198608,30.767357 150.017365,18.390936
+C159.389496,11.058285 168.940552,4.352631 181.048676,2.447749
+C183.383896,2.080364 185.683807,1.488377 188.000000,1.000000
+z"
+<span class="cstat-no" title="statement not covered" >      /&gt;</span>
+<span class="cstat-no" title="statement not covered" >      &lt;path</span>
+<span class="cstat-no" title="statement not covered" >        fill="currentColor"</span>
+<span class="cstat-no" title="statement not covered" >        stroke="none"</span>
+<span class="cstat-no" title="statement not covered" >        d="M334.001862,394.166595</span>
+C342.700806,387.310974 341.585236,378.300598 339.561646,369.055511
+C336.697327,355.969116 328.971039,345.249573 322.398865,334.004242
+C311.765350,315.809784 303.029633,297.129150 300.787506,275.684021
+C299.164917,260.164551 299.391052,245.419250 308.963257,232.316895
+C319.464355,217.943207 332.562897,206.615250 349.948242,201.668030
+C364.659729,197.481705 379.994812,195.655380 394.639587,201.124710
+C408.121063,206.159592 418.122345,215.803513 423.668884,229.848923
+C424.000000,230.444443 424.000000,230.888901 424.000000,231.666672
+C420.420959,230.020462 416.821075,228.077499 413.266693,226.054611
+C402.042145,219.666382 390.750854,220.565201 379.970795,226.658371
+C369.990570,232.299484 360.131989,239.050949 359.018036,251.649475
+C358.444855,258.131897 359.744171,265.521942 362.546875,271.377167
+C366.232117,279.076019 371.964020,285.876221 377.291260,292.691193
+C388.489136,307.016205 402.470428,319.265198 410.336304,336.037018
+C412.491913,340.633301 413.528503,346.034637 413.879120,351.148773
+C415.415070,373.550903 409.603455,394.270386 399.584137,414.241394
+C394.898132,423.581787 390.560547,432.901886 382.557861,439.846008
+C378.857880,443.056549 374.826263,445.935883 370.714111,448.610321
+C360.932648,454.971924 350.336243,459.623718 338.674622,460.788208
+C332.997864,461.355133 327.115906,460.599976 321.400482,459.868103
+C313.624359,458.872437 305.891357,457.468353 298.189301,455.982971
+C286.726166,453.772278 277.657867,447.435883 270.815735,438.276215
+C265.248840,430.823730 260.612427,422.681976 255.382660,414.968475
+C253.713181,412.506104 251.464767,410.436218 250.204987,408.069397
+C268.314178,407.967072 285.699615,407.973236 303.085022,408.004364
+C306.782959,408.010986 310.480774,408.108551 313.928955,408.432617
+C308.647705,410.584808 303.616180,412.468597 298.584625,414.352417
+C298.730652,414.761322 298.876678,415.170258 299.022675,415.579193
+C307.201935,415.062866 314.731171,412.623993 321.461182,406.861816
+C323.341309,405.265350 325.089752,403.991943 326.563843,402.455353
+C329.132294,399.777924 331.531647,396.938263 334.001862,394.166595
+z"
+<span class="cstat-no" title="statement not covered" >      /&gt;</span>
+<span class="cstat-no" title="statement not covered" >      &lt;path</span>
+<span class="cstat-no" title="statement not covered" >        fill="transparent"</span>
+<span class="cstat-no" title="statement not covered" >        stroke="none"</span>
+<span class="cstat-no" title="statement not covered" >        d="M333.693604,394.014160</span>
+C331.531647,396.938263 329.132294,399.777924 326.563843,402.455353
+C325.089752,403.991943 323.341309,405.265350 321.052307,406.794617
+C318.318390,407.342743 316.248505,407.753479 314.178650,408.164215
+C310.480774,408.108551 306.782959,408.010986 303.085022,408.004364
+C285.699615,407.973236 268.314178,407.967072 250.463593,407.893616
+C244.642166,395.449585 238.749161,383.261688 234.090988,370.618805
+C229.998444,359.511139 227.205795,347.917236 223.995575,336.494110
+C221.484863,327.560120 219.077591,318.592133 216.871170,309.578827
+C214.140594,298.424438 212.667877,287.180878 213.889389,275.595734
+C214.754776,267.388245 214.719086,259.081696 214.987701,250.816193
+C215.489380,235.379837 215.522690,219.949539 219.832184,204.855789
+C222.462845,195.642075 223.852448,186.081665 226.148590,176.763000
+C229.342117,163.802475 229.071045,150.802582 227.017776,137.788849
+C225.187363,126.187653 223.780746,114.432518 220.757706,103.127556
+C216.520889,87.283554 211.072830,71.755844 205.866180,56.185364
+C204.853378,53.156597 205.854614,51.977894 208.586731,50.890602
+C228.653458,50.872707 248.361832,50.911034 268.535217,50.891365
+C272.337677,57.104774 276.781311,63.049213 278.754211,69.723938
+C281.739197,79.822777 283.223480,90.393944 284.943939,100.830589
+C287.149048,114.207069 289.729279,127.594124 290.689941,141.080475
+C291.460297,151.895020 291.254028,163.078796 289.347809,173.716431
+C286.224976,191.143021 280.383728,208.096741 277.508606,225.549652
+C274.299438,245.030029 273.359253,264.717316 277.564331,284.495636
+C281.548065,303.233093 287.141724,321.390686 294.037872,339.167969
+C299.811707,354.052185 307.943420,367.705566 318.432617,379.758881
+C322.908539,384.902191 328.371124,389.186859 333.693604,394.014160
+z"
+<span class="cstat-no" title="statement not covered" >      /&gt;</span>
+<span class="cstat-no" title="statement not covered" >      &lt;path</span>
+<span class="cstat-no" title="statement not covered" >        fill="#F3F9FD"</span>
+<span class="cstat-no" title="statement not covered" >        stroke="none"</span>
+<span class="cstat-no" title="statement not covered" >        d="M313.928955,408.432617</span>
+C316.248505,407.753479 318.318390,407.342743 320.797119,406.999207
+C314.731171,412.623993 307.201935,415.062866 299.022675,415.579193
+C298.876678,415.170258 298.730652,414.761322 298.584625,414.352417
+C303.616180,412.468597 308.647705,410.584808 313.928955,408.432617
+z"
+<span class="cstat-no" title="statement not covered" >      /&gt;</span>
+<span class="cstat-no" title="statement not covered" >    &lt;/g&gt;</span>
+  );
+<span class="cstat-no" title="statement not covered" >}</span>
+&nbsp;
+const reveal = {
+  hidden: { pathLength: 0, opacity: 0 },
+  visible: { pathLength: 1, opacity: 1 },
+};
+&nbsp;
+<span class="cstat-no" title="statement not covered" ><span class="fstat-no" title="function not covered" >function RevealingTentacle({</span></span>
+<span class="cstat-no" title="statement not covered" >  maskId,</span>
+<span class="cstat-no" title="statement not covered" >  hovered,</span>
+<span class="cstat-no" title="statement not covered" >  className,</span>
+<span class="cstat-no" title="statement not covered" >}: RevealingTentacleProps) {</span>
+<span class="cstat-no" title="statement not covered" >  const boxScale = { scale: 1.4 };</span>
+<span class="cstat-no" title="statement not covered" >  return (</span>
+<span class="cstat-no" title="statement not covered" >    &lt;svg</span>
+<span class="cstat-no" title="statement not covered" >      className={cn(</span>
+<span class="cstat-no" title="statement not covered" >        'absolute inset-0 w-full h-full pointer-events-none overflow-visible',</span>
+<span class="cstat-no" title="statement not covered" >        className,</span>
+<span class="cstat-no" title="statement not covered" >      )}</span>
+<span class="cstat-no" title="statement not covered" >      viewBox={TENTACLE_VIEWBOX}</span>
+<span class="cstat-no" title="statement not covered" >      style={{</span>
+<span class="cstat-no" title="statement not covered" >        top: '8px',</span>
+<span class="cstat-no" title="statement not covered" >        ...boxScale,</span>
+<span class="cstat-no" title="statement not covered" >      }}</span>
+    &gt;
+<span class="cstat-no" title="statement not covered" >      &lt;defs&gt;</span>
+<span class="cstat-no" title="statement not covered" >        &lt;mask</span>
+<span class="cstat-no" title="statement not covered" >          id={maskId}</span>
+<span class="cstat-no" title="statement not covered" >          maskUnits="userSpaceOnUse"</span>
+<span class="cstat-no" title="statement not covered" >          x="0"</span>
+<span class="cstat-no" title="statement not covered" >          y="0"</span>
+<span class="cstat-no" title="statement not covered" >          width="423"</span>
+<span class="cstat-no" title="statement not covered" >          height="513"</span>
+        &gt;
+<span class="cstat-no" title="statement not covered" >          &lt;motion.path</span>
+<span class="cstat-no" title="statement not covered" >            d={REVEAL_PATH_D}</span>
+<span class="cstat-no" title="statement not covered" >            fill="none"</span>
+<span class="cstat-no" title="statement not covered" >            stroke="white"</span>
+<span class="cstat-no" title="statement not covered" >            strokeWidth={220}</span>
+<span class="cstat-no" title="statement not covered" >            strokeLinecap="round"</span>
+<span class="cstat-no" title="statement not covered" >            strokeLinejoin="round"</span>
+<span class="cstat-no" title="statement not covered" >            variants={reveal}</span>
+<span class="cstat-no" title="statement not covered" >            initial="visible"</span>
+<span class="cstat-no" title="statement not covered" >            animate={hovered ? 'visible' : 'hidden'}</span>
+<span class="cstat-no" title="statement not covered" >            transition={{</span>
+<span class="cstat-no" title="statement not covered" >              pathLength: { duration: 1, ease: 'easeInOut' },</span>
+<span class="cstat-no" title="statement not covered" >              opacity: hovered ? { duration: 0 } : { duration: 0, delay: 1 },</span>
+<span class="cstat-no" title="statement not covered" >            }}</span>
+<span class="cstat-no" title="statement not covered" >          /&gt;</span>
+<span class="cstat-no" title="statement not covered" >        &lt;/mask&gt;</span>
+<span class="cstat-no" title="statement not covered" >      &lt;/defs&gt;</span>
+<span class="cstat-no" title="statement not covered" >      &lt;g mask={`url(#${maskId})`}&gt;</span>
+<span class="cstat-no" title="statement not covered" >        &lt;TentacleGraphic /&gt;</span>
+<span class="cstat-no" title="statement not covered" >      &lt;/g&gt;</span>
+<span class="cstat-no" title="statement not covered" >    &lt;/svg&gt;</span>
+  );
+<span class="cstat-no" title="statement not covered" >}</span>
+&nbsp;
+<span class="cstat-no" title="statement not covered" ><span class="fstat-no" title="function not covered" >export default function LoadInCard({</span></span>
+<span class="cstat-no" title="statement not covered" >  children,</span>
+<span class="cstat-no" title="statement not covered" >  className,</span>
+<span class="cstat-no" title="statement not covered" >  href,</span>
+<span class="cstat-no" title="statement not covered" >}: LoadInCardProps) {</span>
+<span class="cstat-no" title="statement not covered" >  const [groupHovered, setGroupHovered] = useState(false);</span>
+<span class="cstat-no" title="statement not covered" >  const maskId = useId();</span>
+<span class="cstat-no" title="statement not covered" >  const cardRef = useRef&lt;HTMLDivElement&gt;(null);</span>
+<span class="cstat-no" title="statement not covered" >  const { startTransition } = usePageTransition();</span>
+&nbsp;
+<span class="cstat-no" title="statement not covered" >  function handleClick() {</span>
+<span class="cstat-no" title="statement not covered" >    if (!href || !cardRef.current) return;</span>
+<span class="cstat-no" title="statement not covered" >    setGroupHovered(false);</span>
+<span class="cstat-no" title="statement not covered" >    startTransition({</span>
+<span class="cstat-no" title="statement not covered" >      rect: cardRef.current.getBoundingClientRect(),</span>
+<span class="cstat-no" title="statement not covered" >      href,</span>
+<span class="cstat-no" title="statement not covered" >      backgroundColor: getComputedStyle(cardRef.current).backgroundColor,</span>
+<span class="cstat-no" title="statement not covered" >    });</span>
+<span class="cstat-no" title="statement not covered" >  }</span>
+&nbsp;
+<span class="cstat-no" title="statement not covered" >  return (</span>
+<span class="cstat-no" title="statement not covered" >    &lt;motion.div</span>
+<span class="cstat-no" title="statement not covered" >      ref={cardRef}</span>
+<span class="cstat-no" title="statement not covered" >      className={`relative w-full h-full cursor-pointer ${className}`}</span>
+<span class="cstat-no" title="statement not covered" >      onHoverStart={() =&gt; setGroupHovered(true)}</span>
+<span class="cstat-no" title="statement not covered" >      onHoverEnd={() =&gt; setGroupHovered(false)}</span>
+<span class="cstat-no" title="statement not covered" >      onClick={handleClick}</span>
+    &gt;
+<span class="cstat-no" title="statement not covered" >      &lt;div className="absolute inset-0 w-full h-full z-10 pointer-events-none"&gt;</span>
+<span class="cstat-no" title="statement not covered" >        {children}</span>
+<span class="cstat-no" title="statement not covered" >        &lt;RevealingTentacle</span>
+<span class="cstat-no" title="statement not covered" >          maskId={maskId}</span>
+<span class="cstat-no" title="statement not covered" >          hovered={groupHovered}</span>
+<span class="cstat-no" title="statement not covered" >          className="text-accent"</span>
+<span class="cstat-no" title="statement not covered" >        /&gt;</span>
+<span class="cstat-no" title="statement not covered" >      &lt;/div&gt;</span>
+<span class="cstat-no" title="statement not covered" >    &lt;/motion.div&gt;</span>
+  );
+<span class="cstat-no" title="statement not covered" >}</span>
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-23T18:57:33.156Z
+            </div>
+        <script src="../../../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../../../sorter.js"></script>
+        <script src="../../../../../block-navigation.js"></script>
+    </body>
+</html>
+    

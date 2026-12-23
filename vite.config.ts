@@ -1,3 +1,4 @@
+
 import { defineConfig } from 'vite';
 import { devtools } from '@tanstack/devtools-vite';
 import tsconfigPaths from 'vite-tsconfig-paths';
@@ -25,6 +26,24 @@ const config = defineConfig({
     setupFiles: ['./setup-tests.ts'],
     globals: true,
     reporters: 'dot',
+    coverage: {
+      provider: 'v8',
+      reporter: ['text', 'lcov'],
+      reportsDirectory: './coverage',
+      include: [
+        'src/**/*.{ts,tsx}',
+        'packages/**/*.{ts,tsx}',
+        'netlify/functions/**/*.{ts,tsx}',
+      ],
+      exclude: [
+        '**/*.test.{ts,tsx}',
+        '**/*.spec.{ts,tsx}',
+        '**/__tests__/**',
+        '**/node_modules/**',
+        '**/dist/**',
+        '**/coverage/**',
+      ],
+    },
   },
 });
 
