@@ -20,9 +20,8 @@ function ShrineListing({ kicker, heading, intro }: ShrineListingProps) {
         {intro && <p className="text-(--sea-ink-soft)">{intro}</p>}
       </div>
 
-
       {items.map((item) => (
-        <ShrineListingCard {...item} />
+        <ShrineListingCard key={item.slug} {...item} />
       ))}
     </div>
   );
