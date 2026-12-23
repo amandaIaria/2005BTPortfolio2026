@@ -33,37 +33,37 @@ It's 1992 where's your 800 year old vampire?
 #### The Vampires
 
 #### Nick Knight
-Quote:  
+Quote:  Yeah, I learned that I have to live with the choice I made 800 years ago, and that forgiveness is not something you ask for, it's something that you earn here, among the living.
 
-CardImage: "/img/shrines/foreverknight/characters/",
+CardImage: "/img/shrines/foreverknight/niknight-3906004925.jpg",
 
 #### Jeanette
-Quote:  
+Quote:  Poor Nicholas...tortured by a soul he hasn't got.
 
-CardImage: "/img/shrines/foreverknight/characters/",
+CardImage: "/img/shrines/foreverknight/242410983369341f0fa4aa090b9e9124b55e23e5-685845117.jpg",
 
 #### Lucian Lacriox
-Quote:  
+Quote:  Does love. really exist in this hedonistic world of ours? Or is it only our selfish needs? Our own desires that fuel the potion. Does she love me, love me not... What does it really matter? One hellish _alchemy_ if it does.
 
-CardImage: "/img/shrines/foreverknight/characters/",
+CardImage: "/img/shrines/foreverknight/foreverknight1_lacroix-1264656778.jpg",
 
 
 #### The Humans
 
 #### Don Schanke
-Quote:  
+Quote:  You're not going to be young forever, Knight.
 
-CardImage: "/img/shrines/foreverknight/characters/",
+CardImage: "/img/shrines/foreverknight/fk-don-nick-1195783503.jpg",
 
 #### Natalie
-Quote:  
+Quote:  Only if you like watching celular mitosis as much as I do. *And* people say that I'm a boring person.
 
-CardImage: "/img/shrines/foreverknight/characters/",
+CardImage: "/img/shrines/foreverknight/foreverknight1_nat-998934313.jpg",
 
 #### Tracy Vetter
-Quote:  
+Quote:  Now that I've expressly told you I don't need your help... I need your help.
 
-CardImage: "/img/shrines/foreverknight/characters/",
+CardImage: "/img/shrines/foreverknight/latest-3957072930.webp",
 
 
 ## Seasons
@@ -95,3 +95,7 @@ src: "/img/shrines/foreverknight/dk063.jpg",
 alt: "Still from the show: fog over the harbor"
 
 ## Links and other fan sites
+
+https://foreverknight.fandom.com/wiki/Forever_Knight_Wiki
+
+https://www.foreverknight.net/

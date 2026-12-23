@@ -21,11 +21,11 @@ function Breadcrumb({ href, label, className, ...props }: BreadcrumbProps) {
             className="text-accent  h-6 w-6 rotate-90 group-hover:-translate-x-2 ease-in-out duration-300"
           />
         </span>
-        <span className="text-background group-hover:border-b-accent border-b-transparent font-bold ease-in-out duration-300 pb-1 border-b-2 mt-2 text-base">
+        <span className="text-white group-hover:dark:text-background group-hover:border-b-accent border-b-transparent font-bold ease-in-out duration-300 pb-1 border-b-2 mt-2 text-base">
           {label}
         </span>
       </InternalTransitionLink>
-      <div className="w-full h-0.5 bg-background" />
+      <div className="w-full h-0.5 bg-white" />
     </div>
   );
 }

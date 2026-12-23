@@ -1,19 +1,22 @@
-import * as React from 'react';
-import { useTranslation } from 'react-i18next';
-import { cn } from '../../../../lib/utils';
-import { Footer } from '../../footer';
-import { Breadcrumb } from '../../breadcrumb';
-import { StickySideNav } from '../../sticky-side-nav';
-import { ImageModal } from '../../../image-modal';
-import type { ShrineCharacterProps } from '@packages/general-components/src/components/types.ts';
-import { PortfolioImage } from '../../../atoms/portfolio-image';
-import { CircleIcon } from '@phosphor-icons/react';
+import { renderAccentMarkup } from "@/lib/render-accent-markup";
 
-function Title({copy, id}) {
+type TitleProps = {
+    copy: string;
+    id?: string;
+}
+
+type CharacterSectionsProps = {
+    children: string;
+    title: string; 
+    className: string;
+    id: string;
+}
+
+function Title({copy, id}: TitleProps) {
     return (
         <div className="p-10 bg-foreground mb-6" id={id}>
             <h2 className="border-0 font-black uppercase text-background font-inter">
-                {copy}
+                {renderAccentMarkup(copy)}
             </h2>
         </div>
     );
@@ -32,19 +35,7 @@ function Divider() {
     );
 }
 
-function Columns({columns, content}) {
-    return (
-        <>
-            {columns.map(() => (
-                <div>
-                    asdf
-                </div>
-            ))}
-        </>
-    )
-}
-
-export function CharacterSections({ children, title, className, id }) {
+export function CharacterSections({ children, title, className, id }: CharacterSectionsProps) {
     return (
         <section 
                 className=" w-full">

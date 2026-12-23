@@ -36,7 +36,7 @@ function ImageModal(props: ImageModalProps) {
           type="button"
           data-component="image-modal"
           aria-label={t('imageModal.viewFullLabel', { alt })}
-          className="aspect-square overflow-hidden block cursor-zoom-in"
+          className="h-full aspect-square overflow-hidden block cursor-zoom-in"
         >
           {isCompare && props.before && props.after ? (
             <ImageComparison

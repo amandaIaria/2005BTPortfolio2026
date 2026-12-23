@@ -19,6 +19,14 @@ import type {
   ImageProps,
 } from '../../../types';
 import React, { useRef } from 'react';
+import { renderAccentMarkup } from '@/lib/render-accent-markup';
+
+const CharacterSectionsWithChildren = CharacterSections as React.ComponentType<{
+  children: React.ReactNode;
+  title: string;
+  className: string;
+  id: string;
+}>;
 
 function Tags({ copy }: { copy: string }) {
   return (
@@ -47,8 +55,8 @@ function Stats({
   return (
     <>
       <div className="w-full">
-        <h3 id={`${id}-intro`} className="pb-4 font-mono text-right font-bold">
-          {intro_label}
+        <h3 id={`${id}-intro`} className="text-justify [text-justify:inter-character] [text-align-last:right] pb-4 font-mono font-bold">
+          {renderAccentMarkup(intro_label)}
         </h3>
 
         <div className="w-full grid gap-6">
@@ -70,12 +78,12 @@ function Stats({
       </div>
 
       <div className="w-full grid gap-6">
-        <div className="w-full flex flex-col gap-4">
+        <div className="w-full flex flex-col justify-between">
           {stats.map((stat, idx) => (
             <React.Fragment key={`stats__${idx}`}>
               <div className="flex gap-4">
-                <div className="w-full basis-[58px] h-full">
-                  <div className="strip-background text-accent grid items-center justify-center rounded-full h-20 w-20">
+                <div className="w-full basis-14.5 h-full">
+                  <div className="strip-background text-accent grid items-center justify-center rounded-full h-15 w-15">
                     {ArrayOfIcons[stat.icon]}
                   </div>
                 </div>
@@ -83,16 +91,18 @@ function Stats({
                   <div className="flex flex-col gap-4">
                     <div className="w-full block">
                       <span className="uppercase text-background bg-foreground p-2 font-black">
-                        {stat.label}
+                        {renderAccentMarkup(stat.label)}
                       </span>
                     </div>
                     <div className="w-full">
-                      <div className="uppercase font-bold">{stat.value}</div>
+                      <div className="uppercase text-[12px] font-sans font-bold">{renderAccentMarkup(stat.value)}</div>
                     </div>
                   </div>
                 </div>
               </div>
-              <div className="h-6 bg-foreground w-full block"></div>
+              {(idx + 1) !== stats.length && (
+                <div className="h-5 bg-foreground w-full block"></div>
+              )}
             </React.Fragment>
           ))}
         </div>
@@ -124,7 +134,6 @@ function History({ groups }: Pick<CharacterHistorySection, 'groups'>) {
         </div>
       </div>
     </React.Fragment>
-
   ));
 }
 
@@ -134,7 +143,7 @@ function Images({ images }: { images: ImageProps[] }) {
       <ImageModal
         src={image.src}
         alt={image.alt}
-        className="object-cover"
+        className="object-cover h-[250px]"
         imageClassName="h-full object-cover"
         figureClasses="h-full"
       />
@@ -145,80 +154,80 @@ function Images({ images }: { images: ImageProps[] }) {
 function Episodes({ items }: Pick<CharacterEpisodeListSection, 'items'>) {
   return (
     <div className="grid">
-      
-      {items.flatMap((seasonGroup) => (
+      {items.flatMap((seasonGroup) =>
         Object.entries(seasonGroup).map(([seasonKey, episodes]) => (
-        <div className="flex w-full gap-4" key={seasonKey}>
-          <div className="w-full basis-1/4 bg-accent">
-            <div className="bg-foreground text-background p-2 uppercase text-center">
-              {seasonKey.replace(/^season_/, 'Season ')}
+          <div className="flex w-full gap-4" key={seasonKey}>
+            <div className="w-full basis-1/4 bg-accent">
+              <div className="bg-foreground text-background p-2 uppercase font-black text-[24px] text-center">
+                {seasonKey.replace(/^season_/, 'Season ')}
+              </div>
             </div>
-          </div>
 
-          <div className="w-full flex gap-4 mb-10">
-            <div className="w-full basis-10 strip-background text-[#ccc]" />
+            <div className="w-full flex gap-4 mb-10">
+              <div className="w-full basis-10 strip-background text-[#ccc]" />
 
-            <div className="w-full grid gap-8">
-              
-              {episodes.map((ep, idx) => (
-                <div
-                  className="flex gap-20 w-full"
-                  key={`${seasonKey}__${idx}`}
-                >
-                  
-                  <div className="flex-1">
-                    <div className="grid gap-4 mb-4">
-                      <h3 className="uppercase text-foreground text-4xl font-inter font-black">
-                        {ep.title}
-                      </h3>
+              <div className="w-full grid gap-8">
+                {episodes.map((ep, idx) => (
+                  <div
+                    className="flex gap-20 w-full"
+                    key={`${seasonKey}__${idx}`}
+                  >
+                    <div className="flex-1">
+                      <div className="grid gap-4 mb-4">
+                        <h3 className="uppercase text-foreground text-4xl font-inter font-black">
+                          {ep.title}
+                        </h3>
 
-                      <div className="font-light bg-foreground text-background p-2">
-                        SEASON {ep.season}
-                        <span className="text-accent"> /// </span>
-                        EPISODE {ep.episode}
+                        <div className="font-light bg-foreground text-background p-2">
+                          SEASON {ep.season}
+                          <span className="text-accent"> /// </span>
+                          EPISODE {ep.episode}
+                        </div>
+
+                        <div>{ep.description}</div>
                       </div>
 
-                      <div>{ep.description}</div>
+                      <div className="flex justify-between">
+                        <div className="w-auto flex flex-col gap-4">
+                          {ep.character_tags.map((tag, tagIdx) => (
+                            <Tags copy={tag} key={`${tag}__${tagIdx}`} />
+                          ))}
+                        </div>
+
+                        <div className="grid items-end">
+                          {ep.link && (
+                            <PortfolioButton
+                              asChild
+                              size="lg"
+                              className="flex gap-1"
+                            >
+                              <ExternalTransitionLink href={ep.link}>
+                                <span>IMDB</span>
+                                <ArrowRightIcon className="h-10 w-10" />
+                              </ExternalTransitionLink>
+                            </PortfolioButton>
+                          )}
+                        </div>
+                      </div>
                     </div>
 
-                    <div className="flex justify-between">
-                      <div className="w-auto flex flex-col gap-4">
-                        {ep.character_tags.map((tag, tagIdx) => (
-                          <Tags copy={tag} key={`${tag}__${tagIdx}`} />
-                        ))}
-                      </div>
-
-                      <div className="grid items-end">
-                        <PortfolioButton
-                          asChild
-                          size="lg"
-                          className="flex gap-1"
-                        >
-                          <ExternalTransitionLink href="#">
-                            <span>IMDB</span>
-                            <ArrowRightIcon className="h-10 w-10" />
-                          </ExternalTransitionLink>
-                        </PortfolioButton>
-                      </div>
+                    <div className="grid items-center justify-center h-full">
+                      <PortfolioImage
+                        cn="rounded-full h-[185px] w-[185px] aspect-square overflow-hidden"
+                        imageClasses="h-full"
+                        image={{
+                          src: ep.image.src,
+                          alt: ep.image.alt,
+                        }}
+                      />
                     </div>
                   </div>
-
-                  <div className="grid items-center justify-center h-full">
-                    <PortfolioImage
-                      cn="rounded-full h-[185px] w-[185px] aspect-square overflow-hidden"
-                      imageClasses="h-full"
-                      image={{
-                        src: ep.image.src,
-                        alt: ep.image.alt,
-                      }}
-                    />
-                  </div>
-                </div>
-              ))}
+                ))}
+              </div>
             </div>
           </div>
-        </div>
-      ))))}
+        )),
+      )}
     </div>
   );
 }
@@ -233,12 +242,12 @@ export function CharacterContent({
   return (
     <div className="relative z-5">
       <div className="absolute z-1 bg-background/95 blur-3xl inset-0" />
-      <div className="relative z-2  ml-[250px] ">
+      <div className="relative z-2  ml-43.5 ">
         <div className="flex gap-10 max-w-[1500px] mx-auto">
           <div className="basis-[1200px]" ref={detailRef}>
             {content.map((section) => (
               <React.Fragment key={section.id}>
-                <CharacterSections
+                <CharacterSectionsWithChildren
                   title={section.title}
                   id={section.id}
                   className=""
@@ -260,7 +269,7 @@ export function CharacterContent({
                   {section.type === 'episode-list' && (
                     <Episodes items={section.items} />
                   )}
-                </CharacterSections>
+                </CharacterSectionsWithChildren>
               </React.Fragment>
             ))}
           </div>

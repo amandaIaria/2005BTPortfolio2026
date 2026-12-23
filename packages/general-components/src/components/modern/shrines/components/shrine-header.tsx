@@ -5,6 +5,7 @@ import type { ShrineCharacterProps } from '@packages/general-components/src/comp
 import { PortfolioImage } from '../../../atoms/portfolio-image';
 import { CircleIcon } from '@phosphor-icons/react';
 import DOMPurify from 'dompurify';
+import { renderAccentMarkup, sanitizeSeriesMarkup } from '@/lib/render-accent-markup';
 
 export function ShrineHeader({
   shrineSlug,
@@ -42,13 +43,13 @@ export function ShrineHeader({
               }
             </div>
             <div>
-              <h1 className="uppercase text-background text-8xl font-bold">
-                {type === 'character' ? (
-                  <span>{characterName}</span>
+              <h1 className="uppercase text-white text-8xl font-bold">
+                {type === 'character' && characterName ? (
+                  <span>{renderAccentMarkup(characterName)}</span>
                 ) : (
                   <span
                     dangerouslySetInnerHTML={{
-                      __html: DOMPurify.sanitize(series),
+                      __html: typeof series === 'string' ? sanitizeSeriesMarkup(series) : '',
                     }}
                   />
                 )}
@@ -81,9 +82,9 @@ export function ShrineHeader({
                   <CircleIcon className="text-accent h-21 w-21" />
                 </div>
                 <div
-                  className="text-white uppercase font-mono font-black -leading-1"
+                  className="text-background uppercase font-mono font-black leading-5 text-right flex flex-col justify-center text-[32px]"
                   dangerouslySetInnerHTML={{
-                    __html: DOMPurify.sanitize(series),
+                    __html: typeof series === 'string' ? sanitizeSeriesMarkup(series) : '',
                   }}
                 />
 
@@ -95,10 +96,10 @@ export function ShrineHeader({
             <div className="relative block w-full h-full">
               <div className="bg-accent inset-0 absolute z-1 m-10"></div>
 
-              {type === 'character' && (
+              {type === 'character' && characterName && (
                 <div className="top-1/2 left-0 right-0 bottom-1/2 absolute z-2">
                   <div className="text-white font-extrabold text-[87px] text-right uppercase leading-21.75">
-                    {characterName}
+                    {renderAccentMarkup(characterName)}
                   </div>
                 </div>
               )}

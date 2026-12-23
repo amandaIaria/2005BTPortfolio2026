@@ -18,11 +18,7 @@ function ShrineDetail({ shrine, className, ...props }: ShrineDetailProps) {
       <DetailContent
         shrine={{
           ...shrine,
-          content:
-            shrine.content?.map((block) => ({
-              ...block,
-              image: block.image!,
-            })) ?? [],
+          content: shrine.content ?? [],
           gallery: shrine.gallery ?? [],
           characters: shrine.characters ?? [],
         }}

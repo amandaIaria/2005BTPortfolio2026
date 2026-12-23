@@ -523,7 +523,7 @@ export interface ShrineListItemProps {
 }
 
 export interface ShrineCitationProps {
-  link?: NavLinkProps;
+  link: NavLinkProps;
 }
 
 export interface ShrineExternalLinkProps {
@@ -537,7 +537,7 @@ export interface ShrineContentBlockProps {
   id: string;
   title: string;
   copy: string;
-  image?: ImageProps;
+  image?: ImageProps | ImageProps[];
   citation?: ShrineCitationProps;
 }
 
@@ -805,14 +805,9 @@ export type CharacterContentSection =
 export interface DetailCharacterProps {
   shrine: {
     slug: string;
-    content: {
-      title: string;
-      id: string;
-      copy: string;
-      image: ImageProps;
-    }[];
+    content: ShrineContentBlockProps[];
     gallery: ImageProps[];
-    characters: CharacterCardProps[];
+    characters: ShrineCharacterEntryProps[];
   };
 }
 

@@ -25,47 +25,72 @@ Not to long in the future, humanity is among the stars. In their "Last, Best, Ho
 
 Babylon 5 will always be relavant. There are some ideas that could use updating but the story is timeless.
 
-### Cast (some of them)
+## Cast (some of them)
 
-#### Commander Sinclair
+### Commander Sinclair
 
-quote: 
+quote:  The best way to understand someone is to fight him, make him angry. That's when you see the real person.
 
-CardImage: "/img/shrines/babylon5/characters/",
+CardImage: "/img/shrines/babylon5/characters/Sinclairearthforce.webp",
 
-#### Captain Sheridan 
+### Captain Sheridan 
 
-quote: 
+quote: I apologize. I'm...sorry. I'm sorry we had to defend ourselves against an unwarranted attack. I'm sorry that your crew was **stupid** enough to fire on a station filled with a quarter million civilians, including your own people. And I'm sorry I waited as long as I did before I blew them all straight to hell!  As with everything else, it's the _thought_ that counts.
 
-CardImage: "/img/shrines/babylon5/characters/",
+CardImage: "/img/shrines/babylon5/characters/Sheridan_first.webp",
 
-#### Lt. Commander Ivanova
+### Lt. Commander Ivanova
 
-quote:
+quote: Captain, the day something happens around here and I _don't_ know about it, worry.
 
-CardImage: "/img/shrines/babylon5/characters/",
+CardImage: "/img/shrines/babylon5/characters/Ivanova.webp",
 
-#### Ambassador G'Kar
+### Ambassador G'Kar
 
-quote: 
+quote: No dictator, no invader can hold an imprisoned population by force of arms forever. There is no greater power in the universe than the need for freedom. Against that power, governments and tyrants and armies cannot stand. The Centauri learned this lesson once. We will teach it to them again. Though it take a thousand years, we will be free.
 
-CardImage: "/img/shrines/babylon5/characters/",
+CardImage: "/img/shrines/babylon5/characters/G'Kar.webp",
 
-#### Ambassador Londo
+### Ambassador Londo
 
-quote: 
+quote: Something my father said. He was old, very old at the time. I went into his room, and he was sitting alone in the dark, crying. So I asked him what was wrong, and he said, "My shoes are too tight, but it doesn't matter, because I have forgotten how to dance." I never understood what that meant until now. _My_ shoes are too tight, and I have forgotten how to dance.
 
-CardImage: "/img/shrines/babylon5/characters/",
+CardImage: "/img/shrines/babylon5/characters/Londo_motfl.webp",
 
-#### Ambassador Delenn
+### Ambassador Delenn
 
-quote: 
+quote: We are all born as molecules in the hearts of a billion stars. Molecules that do not understand politics or policies or differences. Over a billion years, we foolish molecules forget who we are and where we came from. In desperate acts of ego, we give ourselves names, fight over lines on maps, and pretend that our light is better than everyone else's.
 
-CardImage: "/img/shrines/babylon5/characters/",
+CardImage: "/img/shrines/babylon5/characters/Delenn02.webp",
 
-### Seasons
+### Michael Garibaldi
 
-Taken from [wikipedia](https://en.wikipedia.org/wiki/Babylon_5).
+quote: Afterwards, if you like, you can stop by my quarters and I can show you my most favorite thing in the universe. Okay, okay, my _second_ most favorite thing in the universe.
+
+CardImage: "/img/shrines/babylon5/characters/Garibaldi03.webp",
+
+### Lennier
+
+quote: I am about to embark on the mysteries of the "fuel injection system."
+
+CardImage: "/img/shrines/babylon5/characters/Lennier.webp",
+
+### Dr. Stephen Franklin
+
+quote: And then, just at the last, it's as if they look past you at something else, and the look on their face, it's like _nothing_ you can describe. And then, just as they look past you--the _moment_ that they look past you--you can't help but meet their gaze and _just_ for an instant, you see _God_ reflected in their eyes. _[pauses]_ I've seen a lot of reflected gods today, Susan. And I'm wondering how we can keep believing in them, when they've stopped believing in us.
+
+CardImage: "/img/shrines/babylon5/characters/Franklin.webp",
+
+### Vir Cotto
+quote: Prophecy is a guess that comes true. When it doesn't, it's a metaphor.
+
+CardImage: "/img/shrines/babylon5/characters/Vir_Cotto.webp",
+
+## Seasons
+
+citation
+href https://en.wikipedia.org/wiki/Babylon_5
+label Taken from wikipedia.
 
 #### Season 1: Signs and Portents (1994)
 
@@ -76,8 +101,8 @@ __IMAGE__
 The Narn ambassador G'Kar continually presses for concessions from their former overlords the Centauri Republic. Centauri ambassador Londo Mollari finds a new ally in the enigmatic Mr. Morden to strike back at the Narn. Meanwhile, xenophobic groups on Earth challenge humanity's tolerance of aliens. This tension culminates in the assassination of Earth's President Santiago, who favored such contact.
 
 image
-src: "/img/shrines/babylon5/"
-alt: 
+src: "/img/shrines/babylon5/characters/BelieversSinclairFranklin01.webp"
+alt: Stephen and Sinclair contemplating a tough decision 
 
 #### Season 2: The Coming of Shadows (1994–1995)
 
@@ -88,8 +113,8 @@ __IMAGE__
 Aided by Mr. Morden's "associates" the Shadows, the Centauri decimate the Narn. The war ends with a planetary bombardment of the Narn homeworld, followed by the enslavement of the surviving Narns. Delenn and Vorlon ambassador Kosh request Sheridan's help to fight against their ancient foe, the Shadows.
 
 image
-src: "/img/shrines/babylon5/"
-alt: 
+src: "/img/shrines/babylon5/Dreaming.webp"
+alt: Delenn and Lennier
 
 #### Season 3: Point of No Return (1995–1996)
 
@@ -100,8 +125,8 @@ __IMAGE__
 Sinclair travels back in time a thousand years to aid the Minbari in the previous Shadow War, becoming the legendary Minbari religious leader Valen. Sheridan discovers vulnerabilities in the Shadow vessels and learns to predict their objectives, leading to the first major military defeat of the Shadows. Despite Kosh's warnings, Sheridan confronts the Shadows on their homeworld Z'ha'dum. He crashes a spacecraft packed with nuclear weapons into the planet, seemingly dying in the explosion.
 
 image
-src: "/img/shrines/babylon5/"
-alt: 
+src: "/img/shrines/babylon5/characters/Derek_Mobotabwe.webp"
+alt: Derek is live from Mars
 
 #### Season 4: No Surrender, No Retreat (1996–1997)
 
@@ -112,8 +137,8 @@ __IMAGE__
 Sheridan realizes the Vorlons and Shadows have used the younger races in a [proxy war](https://en.wikipedia.org/wiki/Proxy_war 'Proxy war'), and convinces both sides to permanently end their conflict and to leave the younger races alone in peace. Sheridan next refocuses on returning democracy to Earth. He forges a new Interstellar Alliance along with the Minbari, Centauri, and Narn governments. With their help, Sheridan is able to win the Earth civil war and forces President Clark out of office. Sheridan is forced to resign from the Earth military, but is named president of the Interstellar Alliance.
 
 image
-src: "/img/shrines/babylon5/"
-alt: 
+src: "/img/shrines/babylon5/Centauri-War-Prime-Attack.webp"
+alt: Narn vs Centauri
 
 #### Season 5: The Wheel of Fire (1998)
 
@@ -124,8 +149,8 @@ __IMAGE__
 They infiltrate the Centauri government and orchestrate attacks against other Alliance members. Mollari attempts to purge the alien manipulation of his government but is too late. After a devastating attack by Alliance forces on Centauri Prime, Mollari is installed as emperor, but under Drakh control. He then withdraws the Centauri from the Interstellar Alliance. Twenty years later, Sheridan has a last reunion with his friends before leaving to join Lorien and the older races "beyond the rim".
 
 image
-src: "/img/shrines/babylon5/"
-alt: 
+src: "/img/shrines/babylon5/Garibaldidodger01.webp"
+alt: Garabaldie with someone special
 
 
 ## Images
@@ -143,3 +168,5 @@ src: "/img/shrines/babylon5/1015744-vertical-babylon-5-wallpaper-1920x1080.jpg",
 alt: "Still from the show: ambassadorial wing"
 
 ## Links and other fan sites
+
+[Babylon 5 | The Babylon Project | Fandom](https://babylon5.fandom.com/wiki/Babylon_5)

@@ -5,6 +5,7 @@ import { InternalTransitionLink } from '../../../page-transition/internal-transi
 import { cn } from '@/lib/utils';
 import { ArrowRightIcon } from '@phosphor-icons/react';
 import { useLayoutEffect, useRef, useState } from 'react';
+import { renderAccentMarkup } from '@/lib/render-accent-markup';
 
 function CharacterDetailCard({
   link,
@@ -48,7 +49,7 @@ function CharacterDetailCard({
     <div
       ref={cardRef}
       className={cn(
-        'w-[calc(100%-16px)] group relative h-100 hover:z-20 focus-within:z-20 basis-1/6 shrink-0',
+        'w-[calc(100%-16px)] group relative h-100 hover:z-20 focus-within:z-20 basis-1/6 shrink-1',
         {
           "grow-0": length >= 6,
           "grow": length < 6,
@@ -70,11 +71,11 @@ function CharacterDetailCard({
 
         <div
           className={cn(
-            'pointer-events-none absolute top-0 z-5 h-100 w-[800px] border-2 bg-background opacity-0 transition-opacity duration-200 group-hover:pointer-events-auto group-hover:opacity-100 group-focus-within:pointer-events-auto group-focus-within:opacity-100',
+            'pointer-events-none relative top-0 z-5 h-100 border-2 bg-background opacity-0 transition-opacity w-0 duration-200 group-hover:pointer-events-auto group-hover:opacity-100 group-hover:w-200 group-focus-within:pointer-events-auto group-focus-within:opacity-100',
             align === 'right' ? 'right-0' : 'left-0',
           )}
         >
-          <div className="flex gap-4 h-full">
+          <div className="flex gap-4 h-full w-full">
             {align === 'left' && (
               <PortfolioImage
                 imageClasses="h-full w-full object-cover object-center"
@@ -97,7 +98,7 @@ function CharacterDetailCard({
                       },
                     )}
                   >
-                    {name}
+                    {renderAccentMarkup(name)}
                   </div>
                   <div className="strip-background text-accent h-[40px] basis-[40px] w-full" />
                   <div className={cn("pr-4",{

@@ -51,11 +51,11 @@ CardImage: "/img/shrines/stargate/characters/daniel.png",
 
 ## Arcs
 
-From [Wikpidia](https://en.wikipedia.org/wiki/Stargate_SG-1)
-
 ### Apophis Arc
 
-citation: Main article: [Apophis (_Stargate_)](<https://en.wikipedia.org/wiki/Apophis_(Stargate)> 'Apophis (Stargate)')
+citation: 
+label Main article: Apophis Stargate
+href https://en.wikipedia.org/wiki/Apophis_(Stargate)
 
 
 The pilot episode ("[Children of the Gods](https://en.wikipedia.org/wiki/Children_of_the_Gods 'Children of the Gods')"), set one year after the events of the original feature film, introduces the Goa'uld [System Lord](https://en.wikipedia.org/wiki/System_Lord 'System Lord') [Apophis](<https://en.wikipedia.org/wiki/Apophis_(Stargate)> 'Apophis (Stargate)') ([Peter Williams](<https://en.wikipedia.org/wiki/Peter_Williams_(actor)> 'Peter Williams (actor)')) as the main antagonist when he attacks Earth's mothballed SGC military base through the Stargate and kidnaps an airman. The SGC is brought back into action when the Stargate is revealed to be part of an interplanetary network connecting countless planets. 
@@ -68,11 +68,13 @@ Another alien threat arises in the [Season 3](<https://en.wikipedia.org/wiki/Sta
 
 image
 src: "/img/shrines/stargate/apophis.png",
-alt: "Still from the show: team gearing up"
+alt: "Apophis stalking his prey"
 
 ### Anubis Arc
 
-Main article: [Anubis (_Stargate_)](<https://en.wikipedia.org/wiki/Anubis_(Stargate)> 'Anubis (Stargate)')
+citation
+label Main article: Anubis (_Stargate_)
+href https://en.wikipedia.org/wiki/Anubis_(Stargate)
 
 After Apophis's defeat, the half-Ascended Goa'uld System Lord [Anubis](<https://en.wikipedia.org/wiki/Anubis_(Stargate)> 'Anubis (Stargate)') ([David Palffy](https://en.wikipedia.org/wiki/David_Palffy 'David Palffy')) assumes the role of the primary antagonist of the show. This new villain possesses much of the knowledge of the Ancients and their technology. While Earth builds its first interstellar spaceship (the _[Prometheus](https://en.wikipedia.org/wiki/Prometheus_\(Stargate\) "Prometheus (Stargate)")_) in seasons [Season 6](https://en.wikipedia.org/wiki/Stargate_SG-1_\(season*6\) "Stargate SG-1 (season 6)") and [Season 7](https://en.wikipedia.org/wiki/Stargate_SG-1*\(season*7\) "Stargate SG-1 (season 7)"), Anubis creates an army of almost invincible [Kull Warriors](https://en.wikipedia.org/wiki/Kull_Warrior 'Kull Warrior') and wipes out or subordinates most of his adversaries amongst the System Lords. 
 
@@ -84,11 +86,13 @@ Near the end of Season 8 ("[Threads](https://en.wikipedia.org/wiki/Threads*\(Sta
 
 image
 src: "/img/shrines/stargate/anubis.png",
-alt: "Still from the show: team gearing up"
+alt: "Anubis about to blow something up"
 
 ### Ori Arc
 
-Main article: [Ori (_Stargate_)](<https://en.wikipedia.org/wiki/Ori_(Stargate)> 'Ori (Stargate)')
+citation
+href https://en.wikipedia.org/wiki/Ori_(Stargate)
+label Main article: Ori (Stargate)
 
 The original SG-1 team disbands after the events of Season 8 but slowly reunites under new team leader [Lt Col. Cameron Mitchell](<https://en.wikipedia.org/wiki/Cameron_Mitchell_(Stargate)> 'Cameron Mitchell (Stargate)') after the SGC inadvertently draws the attention of the Ori to the existence of sentient life in the Milky Way; the Ori are revealed to be a faction of ascended Ancients residing in another galaxy that are diametrically opposed to the Ancients' belief in strict noninterference in the lower planes of existence, sapping the energy from untold billions of "lower beings" (non-ascended sentient beings) by means of their worship in a religion called Origin. 
 
@@ -100,21 +104,21 @@ SG-1 searches for the Sangraal, an Ancient weapon that might defeat the Ori, whi
 
 image
 src: "/img/shrines/stargate/ori.png",
-alt: "Still from the show: team gearing up"
+alt: "The Ori preparing an invasion"
 
 ## Images
 
 src: "/img/shrines/stargate/sg1_1.png"
-alt
+alt Vala and Daniel have an argument 
 
-src: "/img/shrines/stargate/sg1_1.png"
-alt
+src: "/img/shrines/stargate/sg1_3.png"
+alt The team investigating a mystery
 
-src: "/img/shrines/stargate/sg1_1.png"
-alt
+src: "/img/shrines/stargate/sg1_2.png"
+alt In the middle of my backswing
 
-src: "/img/shrines/stargate/sg1_1.png"
-alt
+src: "/img/shrines/stargate/sg1_216_226.JPG"
+alt It's a black Hole sir
 
 ## Links and other fan sites
 

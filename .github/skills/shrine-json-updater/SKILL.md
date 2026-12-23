@@ -1,7 +1,17 @@
-# Updating Shrine JSON from Markdown
+---
+name: shrine-json-updater
+description: 'Use when updating shrine listing, page, season or arc, citation, image, or character JSON from shrine Markdown. Covers source mapping, preserving existing data, type synchronization, and validation.'
+---
 
-Update shrine data in `packages/json/src/json/shrines.json` using the source
-Markdown files under `packages/json/src/markdown/Portfolio/Shrines/`.
+# Shrine JSON Updater
+
+Update shrine JSON using the source Markdown files under
+`packages/json/src/markdown/Portfolio/Shrines/`.
+
+Use the JSON file the user explicitly identifies. If no target is specified,
+use `packages/json/src/json/shrine-test.json`. Never edit
+`packages/json/src/json/shrines.json` unless the user explicitly authorizes
+updating the canonical file.
 
 ## Source files
 
@@ -71,7 +81,13 @@ The JSON root contains `listing` and `shrine-pages`.
 - Convert Markdown links in copy to HTML anchors and Markdown emphasis to
   `<em>` or `<strong>`. Keep the words and URLs unchanged. Do not leave Markdown
   link syntax inside HTML copy.
-- For stat values, convert each `///` separator to `<accent>///</accent>`.
+- Preserve every source `<accent>...</accent>` tag exactly in its corresponding
+  JSON string. Do not strip it, escape it as `&lt;accent&gt;`, or rewrite it as
+  other markup. Apply this to any Markdown-derived text field, including
+  character names, series, headings, stats, history, episodes, and shrine copy.
+- For stat values, wrap each unmarked `///` separator in
+  `<accent>///</accent>`. Preserve an existing accent-wrapped separator without
+  adding nested or duplicate tags.
 - Keep IDs lowercase and kebab-case. Preserve existing IDs unless the source
   explicitly changes the corresponding heading or item.
 - Store season and episode numbers as JSON numbers, not quoted strings.
@@ -98,16 +114,31 @@ Update the matching `shrine-pages` object:
   place its season blocks consecutively in source order at `content[1 + index]`.
   Do not insert Cast blocks, gallery images, or standalone image blocks into
   that sequence; map cast and gallery data to their separate fields.
-- `content[].image`: use the section's image when present.
-- `content[].citation`: when a citation exists, preserve its label and URL in
-  this shape:
+- `content[].image`: when an arc or season section has image entries, copy each
+  `src`/`alt` pair into this field in source order. Keep a single image as an
+  object; use an array of image objects when there is more than one. A section
+  can contain multiple `src`/`alt` pairs after one `image` marker, so do not
+  stop after the first pair. Keep every `<__IMAGE__>` marker in `copy` at its
+  original position. When the marker count matches the image count, render one
+  image at each marker; when there is one marker and multiple images, render
+  all of them there. If an image value is missing or incomplete, preserve the
+  corresponding existing value; use `""` when there is no existing value. If
+  `src` only names a directory, use `""`; do not substitute a gallery image.
+  A missing closing quote alone does not make a clearly complete path
+  incomplete: if the remaining path is unambiguous, verify the exact file
+  under `public/` and use it. Never fill in truncated path characters.
+- `content[].citation`: read the citation metadata in the matching arc or
+  season section. Map its `label` and `href` into this shape. Markdown-escaped
+  parentheses in the href represent literal parentheses; do not otherwise
+  guess or rewrite a URL. Omit `citation` when the source has no citation, and
+  do not emit an empty citation object.
 
 ```json
 {
   "citation": {
     "link": {
       "label": "Main article: Apophis (Stargate)",
-      "href": ""
+      "href": "https://example.com/article"
     }
   }
 }
@@ -137,6 +168,13 @@ Update the matching `shrine-pages` object:
   fields and existing profile values. For a new character with no profile file,
   use empty strings for missing profile strings and `"content": []`. Do not
   invent profile details.
+- Update every cast member from the current Cast section, not only characters
+  whose profile fields changed. Before finishing, compare the JSON character
+  count and order with the source character headings, then compare each
+  character's name, quote, and card image path. Ignore group headings that do
+  not have character fields. Process every available `Characters/*.md` profile
+  and refresh all profile sections from those files; do not leave stale
+  stats, history, galleries, or episodes just because a cast card is present.
 
 ### Character profile
 
@@ -167,7 +205,9 @@ and `content`. The Cast section is authoritative for `quote` and `cardImage`;
 use the profile quote only when the Cast section has no quote. If a profile
 field is missing, preserve its existing value; for a new character, use an
 empty string. Use the exact cast name for `name` when there is no profile file,
-and an empty `series` when no series value is provided.
+and an empty `series` when no series value is provided. Always set
+`cardImage.alt` to the character's exact `name`. Preserve any source
+`<accent>...</accent>` markup in these string values as described above.
 
 The `content` array supports these section types:
 
@@ -211,10 +251,16 @@ use `""`. Do not modify or regenerate existing listing entries.
 
 Before finishing:
 
-1. Parse `shrines.json` to confirm it is valid JSON.
+1. Parse the target JSON file to confirm it is valid JSON.
 2. Check that only the requested shrine page was changed, except for a listing
    entry required by a new shrine folder.
-3. Confirm that TypeScript types match the JSON fields and run the narrowest
+3. Compare each cast heading and character profile against the JSON, including
+   character count/order, quotes, card image paths, and all profile sections.
+4. Compare the number and order of season/arc image entries with the Markdown;
+   verify each image is represented and each marker displays the intended
+   image(s). Check image paths against `public/` when available, especially
+   when the Markdown punctuation is malformed.
+5. Confirm that TypeScript types match the JSON fields and run the narrowest
    relevant type check or build available.
-4. Report any source values that were missing or incomplete and written as
+6. Report any source values that were missing or incomplete and written as
    empty strings.

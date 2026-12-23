@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, useMemo } from 'react';
 import { cn } from '@general/components/lib/utils.ts';
 import type { StickySideNavProps } from '@packages/general-components/src/components/types.ts';
+import { renderAccentMarkup } from '@/lib/render-accent-markup';
 
 type StickySideNavLink = {
   id: string;
@@ -142,7 +143,7 @@ export const StickySideNav = (props: StickySideNavProps) => {
                 )}
                 onClick={stickyNavClickHandler}
               >
-                <span className="font-bold py-4">{link.title}</span>
+                <span className="font-bold py-4">{renderAccentMarkup(link.title)}</span>
               </a>
               {(link.subnav && link.children.length > 1) && (
                 <ul className="py-2 pl-4 border-b border-[#333]">

@@ -140,6 +140,8 @@ export { ShrineDetailCharacter } from './components/modern/shrines/shrine-detail
 export { ShrineHeader } from './components/modern/shrines/components/shrine-header';
 export { CharacterContent } from './components/modern/shrines/components/character-content';
 export { DetailContent } from './components/modern/shrines/components/detail-content';
+export { Accent } from './components/atoms/accent';
+export { renderAccentMarkup, sanitizeSeriesMarkup } from './lib/render-accent-markup';
 
 // Pages
 export { default as UiKitPage } from './pages/ui-kit-page';
