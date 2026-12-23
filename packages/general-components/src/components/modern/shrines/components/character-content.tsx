@@ -127,8 +127,8 @@ function History({ groups }: Pick<CharacterHistorySection, 'groups'>) {
         </div>
         <div>
           <ul>
-            {group.items.map((item, idx) => (
-              <li key={`groups__${idx}`}>{item}</li>
+            {group.items.map((item, i) => (
+              <li key={`groups__${i}`}>{item}</li>
             ))}
           </ul>
         </div>
