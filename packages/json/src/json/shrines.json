@@ -82,59 +82,309 @@
           "id": "overview"
         },
         {
-          "copy": "",
-          "title": "",
-          "id": "overview-2",
+          "copy": "<p>The pilot episode (\"Children of the Gods\"), set one year after the events of the original feature film, introduces the Goa'uld System Lord Apophis as the main antagonist when he attacks Earth's mothballed SGC military base through the Stargate and kidnaps an airman. The SGC is brought back into action when the Stargate is revealed to be part of an interplanetary network connecting countless planets.</p><__IMAGE__><p>SG teams are created to help defend Earth against the Goa'uld, who have interstellar pyramid warships and vast armies of Jaffa at their disposal. Earth's flagship team SG-1, which includes Apophis's defected First Prime Teal'c, initiates several alliances with other cultures in the galaxy, such as the Tok'ra, the Tollan, the Nox, the Asgard and remnants of the powerful Ancients.</p><p>Another alien threat arises in the Season 3 finale (\"Nemesis\") in the form of sentient machines called Replicators. Meanwhile, rogue agents of a shadowy intelligence agency on Earth, the NID, repeatedly attempt to take control of the Stargate and other alien technology. Despite Apophis's death in the Season 5 premiere (\"Enemies\"), the Goa'uld Empire remains a major foe in Stargate SG-1 until the end of Season 8.</p>",
+          "title": "Apophis Arc",
+          "id": "apophis-arc",
           "image": {
-            "src": "/img/shrines/stargate/sg1_202_055.JPG",
-            "alt": "Still from the show: gate room, chevrons lit"
+            "src": "/img/shrines/stargate/apophis.png",
+            "alt": "Still from the show: team gearing up"
+          },
+          "citation": {
+            
           }
         },
         {
-          "copy": "Jack O'Neill: Leader of SG1. Specializes in Black ops and explosives.\n\nSam Carter: Second in command. Ph. D. in astrophysics.\n\nTeal'c: A jaffa who was the first Prime of Apophis and now fights with SG1.\n\nDaniel Jackson: An archeologist who traveled with the original team to Abydos. Now he searches for his wife.\n\nHammond: The head of the SGC.\n\nJanet Fraiser: Head surgeon at the SGC.",
-          "title": "Cast",
-          "id": "cast"
-        },
-        {
-          "copy": "",
-          "title": "",
-          "id": "cast-2",
+          "copy": "<p>After Apophis's defeat, the half-Ascended Goa'uld System Lord Anubis assumes the role of the primary antagonist of the show. This new villain possesses much of the knowledge of the Ancients and their technology. While Earth builds its first interstellar spaceship (the Prometheus) in seasons 6 and 7, Anubis creates an army of almost invincible Kull Warriors and wipes out or subordinates most of his adversaries amongst the System Lords.</p><__IMAGE__><p> In the Season 7 finale (\"Lost City\"), SG-1 discovers a powerful weapon in an Ancient outpost in Antarctica that annihilates Anubis's entire fleet and also sets the stage for the spin-off series Stargate Atlantis. Ba'al subsumes much of Anubis's power in Season 8, while Anubis, who survived the destruction of his fleet in a disembodied form, quietly begins to re-assert his influence. Human-form Replicators begin to conquer the System Lords, but SG-1 finds and adjusts an Ancient weapon to destroy all Replicators throughout the galaxy.</p><p> Near the end of Season 8 (\"Threads\"), it is revealed that the benevolent Ascended being Oma Desala is responsible for Anubis's original ascension. When she engages Anubis in an eternal stalemated battle on the Ascended plane, the Replicators and most System Lords have already been annihilated and the Jaffa win their freedom from Goa'uld rule.</p>",
+          "title": "Anubis Arc",
+          "id": "anubis-arc",
           "image": {
-            "src": "/img/shrines/stargate/sg1_202_057.JPG",
+            "src": "/img/shrines/stargate/anubis.png",
             "alt": "Still from the show: team gearing up"
           }
         },
         {
-          "copy": "The pilot episode (\"Children of the Gods\"), set one year after the events of the original feature film, introduces the Goa'uld System Lord Apophis as the main antagonist when he attacks Earth's mothballed SGC military base through the Stargate and kidnaps an airman. The SGC is brought back into action when the Stargate is revealed to be part of an interplanetary network connecting countless planets. SG teams are created to help defend Earth against the Goa'uld, who have interstellar pyramid warships and vast armies of Jaffa at their disposal. Earth's flagship team SG-1, which includes Apophis's defected First Prime Teal'c, initiates several alliances with other cultures in the galaxy, such as the Tok'ra, the Tollan, the Nox, the Asgard and remnants of the powerful Ancients. Another alien threat arises in the Season 3 finale (\"Nemesis\") in the form of sentient machines called Replicators. Meanwhile, rogue agents of a shadowy intelligence agency on Earth, the NID, repeatedly attempt to take control of the Stargate and other alien technology. Despite Apophis's death in the Season 5 premiere (\"Enemies\"), the Goa'uld Empire remains a major foe in Stargate SG-1 until the end of Season 8.",
-          "title": "Apophis Arc",
-          "id": "apophis-arc"
-        },
-        {
-          "copy": "After Apophis's defeat, the half-Ascended Goa'uld System Lord Anubis assumes the role of the primary antagonist of the show. This new villain possesses much of the knowledge of the Ancients and their technology. While Earth builds its first interstellar spaceship (the Prometheus) in seasons 6 and 7, Anubis creates an army of almost invincible Kull Warriors and wipes out or subordinates most of his adversaries amongst the System Lords. In the Season 7 finale (\"Lost City\"), SG-1 discovers a powerful weapon in an Ancient outpost in Antarctica that annihilates Anubis's entire fleet and also sets the stage for the spin-off series Stargate Atlantis. Ba'al subsumes much of Anubis's power in Season 8, while Anubis, who survived the destruction of his fleet in a disembodied form, quietly begins to re-assert his influence. Human-form Replicators begin to conquer the System Lords, but SG-1 finds and adjusts an Ancient weapon to destroy all Replicators throughout the galaxy. Near the end of Season 8 (\"Threads\"), it is revealed that the benevolent Ascended being Oma Desala is responsible for Anubis's original ascension. When she engages Anubis in an eternal stalemated battle on the Ascended plane, the Replicators and most System Lords have already been annihilated and the Jaffa win their freedom from Goa'uld rule.",
-          "title": "Anubis Arc",
-          "id": "anubis-arc"
-        },
-        {
-          "copy": "The original SG-1 team disbands after the events of Season 8 but slowly reunites under new team leader Lt Col. Cameron Mitchell after the SGC inadvertently draws the attention of the Ori to the existence of sentient life in the Milky Way; the Ori are revealed to be a faction of ascended Ancients residing in another galaxy that are diametrically opposed to the Ancients' belief in strict noninterference in the lower planes of existence, sapping the energy from untold billions of \"lower beings\" by means of their worship in a religion called Origin. While the Ori send enhanced human beings named Priors to the Milky Way to convert the galaxy to Origin, Ba'al and some minor Goa'uld infiltrate Earth through The Trust to rebuild their power. At the end of Season 9 (\"Camelot\"), the Ori begin an evangelistic crusade with their warships and effortlessly wipe out the combined fleet of Earth and its allies. The leader of the Ori, Adria, is introduced in the premiere of Season 10. SG-1 searches for the Sangraal, an Ancient weapon that might defeat the Ori, while Ba'al and his clones attempt to find the weapon for their own purposes. With the help of the powerful Ancient Merlin, SG-1 finds the construction plans of the Sangraal and sends a working version to the Ori galaxy. Shortly thereafter, Adria ascends. The direct-to-DVD film Stargate: The Ark of Truth ends the Ori Arc. The only influential Goa'uld in the last two seasons of Stargate SG-1 is the System Lord Ba'al, who is defeated in the direct-to-DVD film Stargate: Continuum.",
+          "copy": "<p>The original SG-1 team disbands after the events of Season 8 but slowly reunites under new team leader Lt Col. Cameron Mitchell after the SGC inadvertently draws the attention of the Ori to the existence of sentient life in the Milky Way; the Ori are revealed to be a faction of ascended Ancients residing in another galaxy that are diametrically opposed to the Ancients' belief in strict noninterference in the lower planes of existence, sapping the energy from untold billions of \"lower beings\" by means of their worship in a religion called Origin.</p><p> While the Ori send enhanced human beings named Priors to the Milky Way to convert the galaxy to Origin, Ba'al and some minor Goa'uld infiltrate Earth through The Trust to rebuild their power. At the end of Season 9 (\"Camelot\"), the Ori begin an evangelistic crusade with their warships and effortlessly wipe out the combined fleet of Earth and its allies. The leader of the Ori, Adria, is introduced in the premiere of Season 10. </p><__IMAGE__><p>SG-1 searches for the Sangraal, an Ancient weapon that might defeat the Ori, while Ba'al and his clones attempt to find the weapon for their own purposes. With the help of the powerful Ancient Merlin, SG-1 finds the construction plans of the Sangraal and sends a working version to the Ori galaxy. Shortly thereafter, Adria ascends. The direct-to-DVD film Stargate: The Ark of Truth ends the Ori Arc. The only influential Goa'uld in the last two seasons of Stargate SG-1 is the System Lord Ba'al, who is defeated in the direct-to-DVD film Stargate: Continuum.</p>",
           "title": "Ori Arc",
-          "id": "ori-arc"
+          "id": "ori-arc",
+          "image": {
+            "src": "/img/shrines/stargate/ori.png",
+            "alt": "Still from the show: team gearing up"
+          }
+        }
+      ],
+      "characters": [
+        {
+          "id": "samantha-carter",
+          "name": "SAMANTHA CARTER",
+          "series": "<span className=\"text-4xl\">stargate</span><br /><span className=\"text-5xl text-accent\">SG-1</span>",
+          "quote": "Amazing. This is what was missing from the dig at Giza. This is how they controlled it. It took us 15 years and 3 supercomputers to MacGyver a system for the gate on Earth. Look how small it is!",
+          "cardImage": {
+            "src": "/img/shrines/stargate/characters/sam.png",
+            "alt": "kjh",
+            "width": "300"
+          },
+          "link": {
+            "href": ""
+          },
+          "image": {
+            "src": "/img/shrines/stargate/characters/sam/Rectangle 31.png",
+            "alt": "kjh",
+            "width": "300"
+          },
+          "content": [
+            {
+              "id": "who-she-is",
+              "type": "stats",
+              "title": "WHO SHE IS",
+              "intro_label": "Col. Dr. SAMANTHA CARTER Ph.D — STATS",
+              "summary": "From saving the galaxy to designing the x300 series she has done a lot for hummanity.",
+              "stats": [
+                {
+                  "id": "date-of-birth",
+                  "label": "DATE OF BIRTH",
+                  "icon": "calendar",
+                  "value": "DECEMBER 29, 1968 <accent>///</accent> COLORADO SPRINGS CO"
+                },
+                {
+                  "id": "current-rank",
+                  "label": "CURRENT RANK",
+                  "icon": "star",
+                  "value": "AS OF SGU <accent>///</accent> COLONEL"
+                },
+                {
+                  "id": "specialty",
+                  "label": "SPECIALTY",
+                  "icon": "pencil",
+                  "value": "ASTROPHYSICS <accent>///</accent> COMPUTERS <accent>///</accent> ANCIENT TECH"
+                }
+              ]
+            },
+            {
+              "id": "history",
+              "type": "history",
+              "title": "HISTORY",
+              "groups": [
+                {
+                  "id": "accomplishments",
+                  "title": "ACCOMPLISHMENTS",
+                  "raw_text": "Blew up a star Created the first generation Naqada Reactors Was on SG-1 Created the gun that kills the super solder Saved Lives Became a tokra Help designed the X300 Series Was in charge of Atlantis Helped design the Carter and Mac’ Kay Bridge",
+                  "items": [
+                    "Blew up a star",
+                    "Created the first generation Naqada Reactors",
+                    "Was on SG-1",
+                    "Created the gun that kills the super solder",
+                    "Saved Lives",
+                    "Became a tokra",
+                    "Help designed the X300 Series",
+                    "Was in charge of Atlantis",
+                    "Helped design the Carter and Mac’ Kay Bridge"
+                  ],
+                  "itemization_status": "inferred_from_continuous_text_layer"
+                },
+                {
+                  "id": "challenges",
+                  "title": "CHALLENGES",
+                  "raw_text": "Dead boyfriends Working with MacKay Captured by Fifth",
+                  "items": [
+                    "Dead boyfriends",
+                    "Working with MacKay",
+                    "Captured by Fifth"
+                  ],
+                  "itemization_status": "inferred_from_continuous_text_layer"
+                }
+              ]
+            },
+            {
+              "id": "images",
+              "type": "image-gallery",
+              "title": "IMAGES",
+              "items": [
+                {
+                  "src": "/img/shrines/stargate/characters/sam/Rectangle 7.png",
+                  "alt": "asdf"
+                },
+                {
+                  "src": "/img/shrines/stargate/characters/sam/Rectangle 8.png",
+                  "alt": "asdf"
+                },
+                {
+                  "src": "/img/shrines/stargate/characters/sam/Rectangle 9.png",
+                  "alt": "asdf"
+                },
+                {
+                  "src": "/img/shrines/stargate/characters/sam/Rectangle 20.png",
+                  "alt": "asdf"
+                }
+              ],
+              "placeholder_count": 4,
+              "captions_status": "not_retrieved"
+            },
+            {
+              "id": "best-sam-episodes",
+              "type": "episode-list",
+              "title": "BEST SAM EPISODES",
+              "items": [
+                {
+                  "season_2": [
+                    {
+                      "id": "in-the-line-of-duty",
+                      "title": "IN THE LINE OF DUTY",
+                      "season": 2,
+                      "episode": 2,
+                      "description": "Samantha Carter becomes the host of a Goa'uld when she was trying to save the life of the previous host.",
+                      "character_tags": [
+                        "Tok'ra",
+                        "assassin"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/sam/Rectangle 30.png",
+                        "alt": "kjh",
+                        "width": "300"
+                      }
+                    }
+                  ],
+                  "season_3": [
+                    {
+                      "id": "foothold",
+                      "title": "FOOTHOLD",
+                      "season": 3,
+                      "episode": 4,
+                      "description": "An alien incursion takes control of the base.",
+                      "character_tags": [
+                        "Tok'ra",
+                        "assassin"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/sam/Rectangle 32.png",
+                        "alt": "kjh",
+                        "width": "300"
+                      }
+                    }
+                  ],
+                  "season_4": [
+                    {
+                      "id": "upgrades",
+                      "title": "UPGRADES",
+                      "season": 4,
+                      "episode": 4,
+                      "description": "The SGC is visited by a Tok'ra named Anise who brings some armbands used by the soldiers of a long extinct race, which are supposed to increase the abilities of the wearers. O'Neill, Carter and Jackson put the armbands on and it increases their physical strength, but it also causes them to make rash decisions. Can they get the armbands off before they cause their deaths?",
+                      "character_tags": [
+                        "Tok'ra",
+                        "assassin"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/sam/Rectangle 33.png",
+                        "alt": "kjh",
+                        "width": "300"
+                      }
+                    },
+                    {
+                      "id": "divide-and-conquer",
+                      "title": "DIVIDE AND CONQUER",
+                      "season": 4,
+                      "episode": 5,
+                      "description": "When an SG-team member tries to assassinate the Tok'ra leader, it is believed that some of the SGC have been converted into Za'tarc - programmed assassins. The Tok'ra Freya comes to the SGC with Martouf to try and test all SG-team members. But the Za'tarc detector suggests that O'Neill and Carter are actually Za'tarcs. Is this correct and is there another Za'tarc at the SGC?",
+                      "character_tags": [
+                        "Tok'ra",
+                        "assassin"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/sam/Rectangle 34.png",
+                        "alt": "kjh",
+                        "width": "300"
+                      }
+                    }
+                  ],
+                  "season_7": [
+                    {
+                      "id": "grace",
+                      "title": "GRACE",
+                      "season": 7,
+                      "episode": 4,
+                      "description": "During an engine cool down break from hyperspace travel the crew of the Prometheus, with Major Carter as an advisor, encounter a space craft of unknown configuration. They hail the ship to no avail; the unknown craft opens fire upon the Prometheus. Carter attempts to override the safety protocols on the hyperdrive to make a short jump into a gas cloud, but in the attempt is knocked unconscious. She awakes to find the ship devoid of all its crew and, as she tries to escape the gas cloud by herself, she begins to hallucinate.",
+                      "character_tags": [
+                        "Tok'ra",
+                        "assassin"
+                      ],
+                      "image": {
+                        "src": "/img/shrines/stargate/characters/sam/Rectangle 35.png",
+                        "alt": "kjh",
+                        "width": "300"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jack-oneill",
+          "name": "Jack O'Neill",
+          "series": "<span className=\"text-4xl\">stargate</span><br /><span className=\"text-5xl text-accent\">SG-1</span>",
+          "quote": "That's O'Neill with two L's. There is one with one L but he has no sense of humor.",
+          "cardImage": {
+            "src": "/img/shrines/stargate/characters/jack.png",
+            "alt": "kjh",
+            "width": "300"
+          },
+          "image": {
+            "src": "/img/shrines/stargate/characters/sam/Rectangle 31.png",
+            "alt": "kjh",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "daneil-jackson",
+          "name": "Daneil Jackson",
+          "series": "<span className=\"text-4xl\">stargate</span><br /><span className=\"text-5xl text-accent\">SG-1</span>",
+          "quote": "That's just how I feel about it. What do you think?",
+          "cardImage": {
+            "src": "/img/shrines/stargate/characters/daniel.png",
+            "alt": "kjh",
+            "width": "300"
+          },
+          "image": {
+            "src": "/img/shrines/stargate/characters/sam/Rectangle 31.png",
+            "alt": "kjh",
+            "width": "300"
+          },
+          "content": []
+        },
+        {
+          "id": "tealc",
+          "name": "Teal'c",
+          "series": "<span className=\"text-4xl\">stargate</span><br /><span className=\"text-5xl text-accent\">SG-1</span>",
+          "quote": "A serpent guard, a Horus guard and a Setesh guard meet on a neutral planet. It is a tense moment. The serpent guard's eyes glow. The Horus guard's beak glistens.The Setesh guard's nose drips.",
+          "cardImage": {
+            "src": "/img/shrines/stargate/characters/tealc.png",
+            "alt": "kjh",
+            "width": "300"
+          },
+          "image": {
+            "src": "/img/shrines/stargate/characters/sam/Rectangle 31.png",
+            "alt": "kjh",
+            "width": "300"
+          },
+          "content": []
         }
       ],
       "gallery": [
         {
-          "src": "/img/shrines/stargate/213_spirits_05.jpg",
+          "src": "/img/shrines/stargate/sg1_1.png",
           "alt": "Still from the show: gate room, chevrons lit"
         },
         {
-          "src": "/img/shrines/stargate/304_legacy_01b.jpg",
+          "src": "/img/shrines/stargate/sg1_2.png",
           "alt": "Still from the show: team gearing up"
         },
         {
-          "src": "/img/shrines/stargate/308_demons_05b.jpg",
+          "src": "/img/shrines/stargate/sg1_3.png",
           "alt": "Still from the show: desert planet vista"
         },
         {
-          "src": "/img/shrines/stargate/313_thedevilyouknow_01.jpg",
+          "src": "/img/shrines/stargate/sg1_4.png",
           "alt": "Still from the show: control room monitors"
         }
       ]
@@ -216,6 +466,7 @@
           "id": "season-5"
         }
       ],
+      "characters": [],
       "gallery": [
         {
           "src": "/img/shrines/babylon5/814382.jpg",
@@ -298,6 +549,7 @@
           "id": "season-three"
         }
       ],
+      "characters": [],
       "gallery": [
         {
           "src": "/img/shrines/foreverknight/ata041.JPG",
@@ -346,6 +598,7 @@
           }
         }
       ],
+      "characters": [],
       "gallery": [
         {
           "src": "/img/shrines/twinpeaks/22328093.jpg",
@@ -384,7 +637,6 @@
           "title": "Overview",
           "id": "overview"
         },
-
         {
           "copy": "",
           "title": "",
@@ -394,7 +646,6 @@
             "alt": "Still from the show: Sanctuary poster art"
           }
         },
-
         {
           "copy": "Dr. Helen Magnus: Founder and head of the Sanctuary network. Over 150 years old thanks to abnormal blood, brilliant, and carrying about a century and a half of guilt and secrets around with her.\n\nWill Zimmerman: A criminal psychologist Magnus recruits early on. He's the audience surrogate for a while, the normal guy getting pulled into her world, but he grows into it fast.\n\nKate Freelander: A former con artist and thief who ends up working security for the Sanctuary. Prickly, funny, good in a fight.\n\nHenry Foss: The resident tech genius who also happens to be a werewolf, or an \"HAP\" as the show insists on calling it. Builds most of the gadgets and holds the place together.\n\nJohn Druitt: Also known as Jack the Ripper. Magnus's former lover from her Victorian days, gained the ability to teleport through space after the Five's experiments, and spends most of the show somewhere between villain and tragic ally.\n\nAshley Magnus: Helen's daughter, a field agent for the Sanctuary. Leaves the show partway through, which changes the whole family dynamic for the back half.",
           "title": "Cast",
@@ -430,6 +681,7 @@
           "id": "season-4"
         }
       ],
+      "characters": [],
       "gallery": [
         {
           "src": "/img/shrines/sanctuary/sanctuary-characters-ready.jpg",

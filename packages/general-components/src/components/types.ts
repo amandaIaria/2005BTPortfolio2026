@@ -13,6 +13,7 @@ import type { TooltipContent } from './ui/tooltip';
 export interface ImageProps {
   src: string;
   alt: string;
+  width?: string;
   className?: string;
 }
 
@@ -42,6 +43,7 @@ interface ImageModalBaseProps extends React.ComponentProps<'button'> {
   thumbnail?: ImageProps;
   imageClassName?: string;
   className?: string;
+  figureClasses?: string;
 }
 
 export interface ImageModalDefaultProps
@@ -515,6 +517,19 @@ export interface ShrineListItemProps {
   title: string;
   description?: string;
   image: ImageProps;
+  video?: {
+    id: string;
+  };
+}
+
+export interface ShrineCitationProps {
+  link: NavLinkProps;
+}
+
+export interface ShrineExternalLinkProps {
+  label: string;
+  href: string;
+  image?: ImageProps;
 }
 
 // shrines.json `shrine-pages` content blocks
@@ -522,7 +537,8 @@ export interface ShrineContentBlockProps {
   id: string;
   title: string;
   copy: string;
-  image?: ImageProps;
+  image?: ImageProps | ImageProps[];
+  citation?: ShrineCitationProps;
 }
 
 // shrines.json `shrine-pages` entries — full detail page data
@@ -531,8 +547,16 @@ export interface ShrineItemProps {
   title: string;
   description?: string;
   image: ImageProps;
+  'color-scheme'?: {
+    primary: string;
+    secondary: string;
+    accent: string;
+  };
   gallery?: ImageProps[];
+  links?: ShrineExternalLinkProps[];
   content?: ShrineContentBlockProps[];
+  characters?: ShrineCharacterEntryProps[];
+  shrine?: DetailCharacterProps[];
 }
 
 export interface ShrineListingProps {
@@ -623,6 +647,7 @@ export interface CaseStudyDetailProps extends React.ComponentProps<'div'> {
 export interface StickySideNavProps {
   content: { content?: Array<{ id: string; title: string }> };
   navLabel: string;
+  containerRef?: React.RefObject<HTMLElement | null>;
 }
 
 // modern/load-in-card.tsx
@@ -689,5 +714,149 @@ export interface SocialBarProps extends React.ComponentProps<'div'> {
 export type YoutubeOnHoverProps = {
   video: {
     id: string;
-  }
+  };
+};
+
+export interface ShrineCharacterProps {
+  shrineSlug: string;
+  characterName?: string;
+  type: 'series' | 'character';
+  quote?: string;
+  series: string | Node;
+  image: ImageProps;
+  description?: string;
+  biography?: string;
+  gallery?: ImageProps[];
+  // character?: ShrineCharaterDetailProps[];
+  className?: string;
 }
+
+export interface ShrineCharacterEntryProps {
+  id: string;
+  name: string;
+  quote: string;
+  series: string;
+  cardImage: ImageProps;
+  image: ImageProps;
+  content: CharacterContentSection[];
+  link?: NavLinkProps;
+  length: number;
+}
+
+export interface CharacterStat {
+  id: string;
+  label: string;
+  icon: 'calendar' | 'star' | 'pencil';
+  value: string;
+}
+
+export interface CharacterEpisode {
+  id: string;
+  title: string;
+  season: number;
+  episode: number;
+  description: string;
+  link?: string;
+  character_tags: string[];
+  image: ImageProps;
+}
+
+interface CharacterContentBase {
+  id: string;
+  title: string;
+}
+
+export interface CharacterStatsSection extends CharacterContentBase {
+  type: 'stats';
+  intro_label: string;
+  summary: string;
+  stats: CharacterStat[];
+}
+
+export interface CharacterHistorySection extends CharacterContentBase {
+  type: 'history';
+  groups: {
+    id: string;
+    title: string;
+    items: string[];
+    raw_text?: string;
+    itemization_status?: string;
+  }[];
+}
+
+export interface CharacterImageGallerySection extends CharacterContentBase {
+  type: 'image-gallery';
+  items: ImageProps[];
+  placeholder_count?: number;
+  captions_status?: string;
+}
+
+export interface CharacterEpisodeListSection extends CharacterContentBase {
+  type: 'episode-list';
+  items: Record<string, CharacterEpisode[]>[];
+}
+
+export type CharacterContentSection =
+  | CharacterStatsSection
+  | CharacterHistorySection
+  | CharacterImageGallerySection
+  | CharacterEpisodeListSection;
+
+export interface DetailCharacterProps {
+  shrine: {
+    slug: string;
+    content: ShrineContentBlockProps[];
+    gallery: ImageProps[];
+    characters: ShrineCharacterEntryProps[];
+  };
+}
+
+export type ShrineCharaterDetailProps = {
+  shrineSlug: string;
+  character: {
+    id: string;
+    name: string;
+    image: ImageProps;
+    quote: string;
+    series: string;
+    content: CharacterContentSection[];
+  };
+  className?: string;
+};
+
+export type CharacterSections = {
+  id: string;
+  title: string;
+  intro_label: string;
+  character: CharacterCardProps;
+  summary: string;
+  name: string;
+  quote: string;
+  series: string;
+  groups?: {
+    id: string;
+    title: string;
+    items: string[];
+  }[];
+  items?: {
+    id: string;
+    title: string;
+    description: string;
+    character_tags: string[];
+    image: ImageProps;
+    src?: string;
+    alt?: string;
+  };
+  stats?: {
+    id: string;
+    label: string;
+    icon: string;
+    value: string;
+  }[];
+  image: ImageProps;
+};
+
+export type CharacterCardProps = Pick<
+  ShrineCharacterEntryProps,
+  'id' | 'name' | 'quote' | 'series' | 'content' | 'cardImage' | 'link' | 'length'
+>;
