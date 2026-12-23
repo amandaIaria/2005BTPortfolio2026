@@ -19,4 +19,5 @@ deno.lock
 
 *.code-workspace
 /public/watermarked/
-/_mdbase/*
+**/_mdbase/**
+**/mdbase.yaml
