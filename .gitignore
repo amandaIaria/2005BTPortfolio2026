@@ -21,3 +21,6 @@ deno.lock
 /public/watermarked/
 **/_mdbase/**
 **/mdbase.yaml
+
+# Test coverage reports
+coverage/
