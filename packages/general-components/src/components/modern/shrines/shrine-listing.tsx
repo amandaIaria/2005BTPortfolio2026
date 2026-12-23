@@ -1,4 +1,4 @@
-import json from '@json/data/json/shrine-test.json';
+import json from '@json/data/json/shrines.json';
 import type { ShrineListItemProps, ShrineListingProps } from '@general/types';
 import { ShrineListingCard } from './shrine-listing-card';
 
