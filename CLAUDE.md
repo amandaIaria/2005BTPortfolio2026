@@ -51,6 +51,7 @@ Invoke with `/` in Claude Code:
 | `seo-and-meta`                  | Meta tags, Open Graph, structured data   |
 | `responsive-layout`             | Mobile-first, breakpoints, spacing       |
 | `shade-extension`               | Extend shadcn/ui without modifying       |
+| `shrine-json-updater`            | Update shrine JSON from Markdown sources |
 
 ## New Component Workflow
 

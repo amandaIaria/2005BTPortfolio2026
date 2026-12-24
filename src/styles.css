@@ -291,6 +291,14 @@
     content: '›';
     @apply absolute left-0 text-[24px] leading-6 text-accent;
   }
+
+  .detail-intro {
+    @apply m-0 pt-10 pb-0 max-w-200 w-full mx-auto;
+
+    p {
+      @apply text-foreground text-2xl leading-9;
+    }
+  }
 }
 
 @utility prose {
@@ -308,4 +316,8 @@
   -webkit-text-stroke-width: 1px;
   -webkit-text-stroke-color: #ffffff;
   text-stroke: 1px #ffffff;
+}
+
+@utility strip-background {
+  background: repeating-linear-gradient(45deg, transparent 0 4px, currentColor 4px 8px);
 }

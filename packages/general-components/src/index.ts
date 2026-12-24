@@ -98,6 +98,7 @@ export { AppHeader } from './components/app-header';
 export { AnimatedTitle } from './components/2005/animated-title';
 export { GlitchEffect } from './components/glitch-effect';
 export { Slider } from './components/slider';
+export { CharacterDetailCard } from './components/modern/shrines/components/character-detail-card';
 export {
   Tooltip,
   TooltipContent,
@@ -114,7 +115,7 @@ export { PageTransitionProvider } from './components/page-transition/page-transi
 export { usePageTransition } from './components/page-transition/page-transition-context';
 export { ExternalTransitionLink } from './components/page-transition/external-transition-link';
 export { InternalTransitionLink } from './components/page-transition/internal-transition-link';
-export { PortfolioImage } from './components/atoms/portfolio-image'
+export { PortfolioImage } from './components/atoms/portfolio-image';
 
 // 2005 theme components
 export { ImageHeader } from './components/2005/image-header';
@@ -122,8 +123,8 @@ export { SidebarOld } from './components/2005/sidebar-old';
 
 // Modern theme components
 export { ArtGallery } from './components/modern/art-gallery';
-export { ShrineListing } from './components/modern/shrine-listing';
-export { ShrineDetail } from './components/modern/shrine-detail';
+export { ShrineListing } from './components/modern/shrines/shrine-listing';
+export { ShrineDetail } from './components/modern/shrines/shrine-detail';
 export { HomeLoadingOverlay } from './components/modern/home-loading-overlay';
 export { default as LoadInCard } from './components/modern/load-in-card';
 export { HomepageNavigation } from './components/modern/homepage-navigation';
@@ -133,9 +134,14 @@ export { ThemeToggle } from './components/modern/theme-toggle';
 export { Breadcrumb } from './components/modern/breadcrumb';
 export { Footer } from './components/modern/footer';
 export { SocialBar } from './components/modern/social-bar';
-
-export { ShrineListingCard } from './components/modern/shrine-listing-card';
+export { ShrineListingCard } from './components/modern/shrines/shrine-listing-card';
 export { YoutubeOnHover } from './components/atoms/youtube-onhover';
+export { ShrineDetailCharacter } from './components/modern/shrines/shrine-detail-character';
+export { ShrineHeader } from './components/modern/shrines/components/shrine-header';
+export { CharacterContent } from './components/modern/shrines/components/character-content';
+export { DetailContent } from './components/modern/shrines/components/detail-content';
+export { Accent } from './components/atoms/accent';
+export { renderAccentMarkup, sanitizeSeriesMarkup } from './lib/render-accent-markup';
 
 // Pages
 export { default as UiKitPage } from './pages/ui-kit-page';
@@ -199,6 +205,13 @@ export type {
   ShrineListItemProps,
   ShrineContentBlockProps,
   ShrineItemProps,
+  CharacterContentSection,
+  CharacterEpisode,
+  CharacterHistorySection,
+  CharacterImageGallerySection,
+  CharacterEpisodeListSection,
+  CharacterStat,
+  CharacterStatsSection,
   ShrineListingProps,
   ShrineDetailProps,
   ArtItemProps,

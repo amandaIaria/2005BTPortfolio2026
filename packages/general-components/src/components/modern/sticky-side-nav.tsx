@@ -1,22 +1,82 @@
 import { useEffect, useRef, useState, useMemo } from 'react';
 import { cn } from '@general/components/lib/utils.ts';
 import type { StickySideNavProps } from '@packages/general-components/src/components/types.ts';
+import { renderAccentMarkup } from '@/lib/render-accent-markup';
 
-// should the memo be in this component or should it be in the parent
+type StickySideNavLink = {
+  id: string;
+  title: string;
+  subnav: boolean;
+  children: Array<{ id: string; title: string }>;
+};
+
+type FlatSideNavLink = { id: string; title: string; depth: 0 | 1 };
 
 export const StickySideNav = (props: StickySideNavProps) => {
-  const { content, navLabel } = props;
+  const { content, navLabel, containerRef } = props;
   const stickyNavRef = useRef<HTMLDivElement | null>(null);
   const [activeId, setActiveId] = useState<string | null>('0');
-  const linksObj = useMemo(() => {
-    const obj: Array<{ id: string; title: string }> = [];
+  const contentLinks = useMemo(() => {
+    const links: StickySideNavLink[] = [];
     content.content?.forEach((block) => {
       if (block.title && block.id) {
-        obj.push({ id: block.id, title: block.title });
+        links.push({
+          id: block.id,
+          title: block.title,
+          subnav: false,
+          children: [],
+        });
       }
     });
-    return obj;
+    return links;
   }, [content.content]);
+  const [linksObj, setLinksObj] = useState(contentLinks);
+
+  useEffect(() => {
+    const container = containerRef?.current;
+    if (!container) {
+      setLinksObj(contentLinks);
+      return;
+    }
+
+    const sectionLinks = Array.from(
+      container.querySelectorAll<HTMLElement>(
+        '[data-component="character-section"]',
+      ),
+    ).flatMap((section): StickySideNavLink[] => {
+      const heading = section.querySelector<HTMLHeadingElement>('h2');
+      const id = heading?.closest<HTMLElement>('[id]')?.id;
+      if (!heading || !id) return [];
+
+      const children = Array.from(
+        section.querySelectorAll<HTMLHeadingElement>('h3[id]'),
+      ).map((subheading) => ({
+        id: subheading.id,
+        title: subheading.textContent.trim() || '',
+      }));
+
+      return [
+        {
+          id,
+          title: heading.textContent.trim() || '',
+          subnav: children.length > 0,
+          children,
+        },
+      ];
+    });
+
+    setLinksObj(sectionLinks.length > 0 ? sectionLinks : contentLinks);
+  }, [containerRef, contentLinks]);
+
+  const allLinks = useMemo(
+    () =>
+      linksObj.flatMap((link) => [
+        { id: link.id, title: link.title, depth: 0 as const },
+        ...link.children.map((child) => ({ ...child, depth: 1 as const })),
+      ]),
+    [linksObj],
+  );
+
   const stickyNavClickHandler = (
     event:
       | React.MouseEvent<HTMLAnchorElement>
@@ -39,7 +99,7 @@ export const StickySideNav = (props: StickySideNavProps) => {
   useEffect(() => {
     if (linksObj.length === 0) return;
 
-    const headings = linksObj
+    const headings = allLinks
       .map((link) => document.getElementById(link.id))
       .filter((node): node is HTMLElement => node !== null);
 
@@ -56,7 +116,7 @@ export const StickySideNav = (props: StickySideNavProps) => {
 
     headings.forEach((heading) => observer.observe(heading));
     return () => observer.disconnect();
-  }, [linksObj]);
+  }, [allLinks]);
 
   return (
     <aside
@@ -74,29 +134,49 @@ export const StickySideNav = (props: StickySideNavProps) => {
               <a
                 href={`#${link.id}`}
                 className={cn(
-                  'text-foreground before:-bottom-[1px] group flex gap-4 border-l-2 pl-4 text-sm transition-colors no-underline',
-                  link.id === activeId || (activeId === '0' && idx === 0)
+                  'text-foreground before:-bottom-px capitalize group flex gap-4 border-l-2 pl-4 text-sm transition-colors no-underline',
+                  link.id === activeId ||
+                    link.children.some((child) => child.id === activeId) ||
+                    (activeId === '0' && idx === 0)
                     ? 'border-accent'
                     : 'border-transparent',
                 )}
                 onClick={stickyNavClickHandler}
               >
-                <span className="font-bold py-4">
-                  {link.title}
-                </span>
+                <span className="font-bold py-4">{renderAccentMarkup(link.title)}</span>
               </a>
+              {(link.subnav && link.children.length > 1) && (
+                <ul className="py-2 pl-4 border-b border-[#333]">
+                  {link.children.map((subLink) => (
+                    <li key={subLink.id} className="block w-full">
+                      <a
+                        href={`#${subLink.id}`}
+                        className={cn(
+                          'text-foreground font-bold inline-block w-[calc(100%-16px)]  py-2 pl-4 text-sm no-underline before:content-none hover:text-accent',
+                          subLink.id === activeId
+                            ? 'bg-accent hover:bg-foreground'
+                            : 'bg-background',
+                        )}
+                        onClick={stickyNavClickHandler}
+                      >
+                        {subLink.title}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </li>
           ))}
         </ul>
         <div className="block md:hidden flex-1">
           <select onChange={stickyNavClickHandler} className="w-full text-lg ">
-            {linksObj.map((link, idx) => (
+            {allLinks.map((link: FlatSideNavLink) => (
               <option
                 key={link.id}
                 value={link.id}
                 className="text-foreground dark:text-foreground group-hover:border-b-accent border-b-transparent font-bold ease-in-out duration-300 pb-1 border-b-2 mt-1"
               >
-                {link.title}
+                {link.depth === 1 ? `— ${link.title}` : link.title}
               </option>
             ))}
           </select>
