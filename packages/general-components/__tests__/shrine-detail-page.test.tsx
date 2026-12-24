@@ -13,7 +13,7 @@ import shrines from '@json/data/json/shrines.json';
 // Correct shrine lookup, not-found behavior, rendered detail component
 
 describe('Shrine detail route', () => {
-  it('When needing to look up a shrine from the shrine json make sure it is the correct object.', async () => {
+  it('When needing to look up a shrine from the shrine json make sure it is the correct object', async () => {
     const expectedShrine = shrines['shrine-pages'].babylon5;
     const router = createRouter({
       routeTree,
