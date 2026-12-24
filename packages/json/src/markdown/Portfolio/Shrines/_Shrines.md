@@ -1,6 +1,6 @@
 - [[Stargate]]
 - [[Forever Knight]]
-- [[twin peaks]]
+- [[Twin Peaks]]
 - [[Babylon 5]]
 - [[Sanctuary]]
 
