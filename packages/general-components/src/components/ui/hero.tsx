@@ -100,7 +100,10 @@ function renderSegments(segments: Segment[]) {
     if (segment.kind === 'break') return <br key={`break-${index}`} />;
     if (segment.accent) {
       return (
-        <span key={`accent-${index}`} className="text-accent font-art [-webkit-text-stroke:0]">
+        <span
+          key={`accent-${index}`}
+          className="text-accent font-art [-webkit-text-stroke:0]"
+        >
           {segment.text}
         </span>
       );
@@ -154,7 +157,6 @@ function Hero({
   startAnimation = true,
   ...props
 }: HeroProps) {
-  
   const prefersReducedMotion = useReducedMotion();
   const [stage, setStage] = useState<Stage>(() => {
     if (prefersReducedMotion) return 'done';
@@ -207,7 +209,6 @@ function Hero({
   ) {
     return renderSegments(phase === 'active' ? typed : segments);
   }
-  
 
   return (
     <div
@@ -215,10 +216,13 @@ function Hero({
       className={cn('relative h-dvh w-dvw overflow-hidden bg-black', className)}
       {...props}
     >
-      
       <h1 className="sr-only">{hiddenH1}</h1>
-      <div className="grid justify-center absolute bottom-0 h-full w-full">
-        <PortfolioImage image={image} />         
+      <div className="absolute inset-0 w-full h-full">
+        <PortfolioImage
+          image={image}
+          cn="w-full h-full"
+          imageClasses="block w-full h-full object-cover object-center"
+        />
       </div>
 
       <div className="absolute inset-x-0 -top-12 md:-top-20.5 px-6 py-10 text-center">
@@ -228,10 +232,15 @@ function Hero({
       </div>
 
       <div className="hidden md:grid content-center mx-auto max-w-7xl w-full h-full">
-      {/* Desktop verion */}
+        {/* Desktop verion */}
         <div className="   p-4 text-center h-fit w-125">
           <p className="text-6xl font-bold font-heading leading-none tracking-tight text-white uppercase mix-blend-difference ">
-            <span className={cn(namePhase === 'pending' && 'invisible', "[-webkit-text-stroke:1.5px_black]")}>
+            <span
+              className={cn(
+                namePhase === 'pending' && 'invisible',
+                '[-webkit-text-stroke:1.5px_black]',
+              )}
+            >
               {contentFor(namePhase, nameSegments, nameTyper.visible)}
             </span>
             &nbsp;
@@ -246,7 +255,7 @@ function Hero({
             </span>
           </p>
         </div>
-{/* [-webkit-text-stroke:1.5px_black] */}
+        {/* [-webkit-text-stroke:1.5px_black] */}
 
         <div className="  p-4 text-center h-fit w-125">
           <p
@@ -266,7 +275,6 @@ function Hero({
             {contentFor(captionPhase, captionSegments, captionTyper.visible)}
           </p>
         </div>
-
       </div>
 
       {/* Mobile Version */}
