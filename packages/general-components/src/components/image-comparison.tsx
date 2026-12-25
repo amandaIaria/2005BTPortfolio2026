@@ -96,14 +96,20 @@ const ImageComparison = React.forwardRef<HTMLDivElement, ImageComparisonProps>(
             'absolute inset-0 h-full w-full object-cover',
             before.className,
           )}>
-          <PortfolioImage image={before} />
+          <PortfolioImage 
+            imageClasses='h-full'
+            cn="h-full"
+            image={before} />
         </div>
         <div className={cn(
             'absolute inset-0 h-full w-full object-cover',
             after.className,
           )}
           style={{ clipPath: `inset(0 ${100 - position}% 0 0)` }}>
-          <PortfolioImage image={after} />
+          <PortfolioImage 
+            imageClasses='h-full'
+            cn="h-full"
+            image={after} />
         </div>
         
         <span className="sr-only">{resolvedBeforeLabel}</span>
@@ -145,7 +151,9 @@ const ImageComparison = React.forwardRef<HTMLDivElement, ImageComparisonProps>(
         {...props}
       >
          
-        <PortfolioImage image={before} imageClasses={cn(
+        <PortfolioImage 
+          image={before}
+          imageClasses={cn(
             'absolute inset-0 h-full w-full object-cover',
             before.className,
         )} />
