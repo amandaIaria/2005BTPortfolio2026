@@ -740,7 +740,6 @@ export interface ShrineCharacterEntryProps {
   image: ImageProps;
   content: CharacterContentSection[];
   link?: NavLinkProps;
-  length: number;
 }
 
 export interface CharacterStat {
@@ -858,5 +857,7 @@ export type CharacterSections = {
 
 export type CharacterCardProps = Pick<
   ShrineCharacterEntryProps,
-  'id' | 'name' | 'quote' | 'series' | 'content' | 'cardImage' | 'link' | 'length'
->;
+  'id' | 'name' | 'quote' | 'series' | 'content' | 'cardImage' | 'link'
+> & {
+  length: number;
+};
