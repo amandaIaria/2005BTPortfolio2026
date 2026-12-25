@@ -43,10 +43,11 @@ export function PortfolioImage({
         alt={image.alt}
         {...dimensions}
         breakpoints={[400, 800, 1200, 1980]}
+        sizes="(max-width: 768px) 100vw, 50vw"
         transformer={transform}
         loading='lazy'
         operations={{
-          fit: 'cover',
+          fit: 'contain',
           fm: 'webp',
           q: 80,
         }}

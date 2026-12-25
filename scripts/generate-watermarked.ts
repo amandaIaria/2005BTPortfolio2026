@@ -1,19 +1,12 @@
+import sharp from 'sharp';
+import fs from 'node:fs/promises';
+import path from 'node:path';
 
-import sharp from "sharp";
-import fs from "node:fs/promises";
-import path from "node:path";
+const inputDir = 'public/img';
+const outputDir = 'public/watermarked';
+const watermarkPath = 'public/img/watermark.svg';
 
-const inputDir = "public/img";
-const outputDir = "public/watermarked";
-const watermarkPath = "public/img/watermark.svg";
-
-const supportedExtensions = [
-  ".jpg",
-  ".jpeg",
-  ".png",
-  ".webp",
-  ".avif",
-];
+const supportedExtensions = ['.jpg', '.jpeg', '.png', '.webp', '.avif'];
 
 const watermark = await fs.readFile(watermarkPath);
 
@@ -32,16 +25,14 @@ async function getImages(dir: string): Promise<string[]> {
 
       if (
         entry.isFile() &&
-        supportedExtensions.includes(
-          path.extname(entry.name).toLowerCase()
-        ) &&
-        entry.name !== "watermark.png"
+        supportedExtensions.includes(path.extname(entry.name).toLowerCase()) &&
+        entry.name !== 'watermark.png'
       ) {
         return [fullPath];
       }
 
       return [];
-    })
+    }),
   );
 
   return files.flat();
@@ -54,10 +45,7 @@ await fs.mkdir(outputDir, { recursive: true });
 for (const image of images) {
   const relativePath = path.relative(inputDir, image);
 
-  const outputPath = path.join(
-    outputDir,
-    relativePath
-  );
+  const outputPath = path.join(outputDir, relativePath);
 
   await fs.mkdir(path.dirname(outputPath), {
     recursive: true,
@@ -78,16 +66,14 @@ for (const image of images) {
     .resize({
       width: watermarkWidth,
       height: watermarkHeight,
-      fit: "inside",
+      fit: 'inside',
       withoutEnlargement: true,
     })
     .png()
     .toBuffer();
 
   // Verify watermark dimensions
-  const watermarkMetadata = await sharp(
-    resizedWatermark
-  ).metadata();
+  const watermarkMetadata = await sharp(resizedWatermark).metadata();
 
   if (
     watermarkMetadata.width > imageWidth ||
@@ -101,9 +87,8 @@ for (const image of images) {
     .composite([
       {
         input: resizedWatermark,
-        gravity: "center",
-        blend: "over",
-        
+        gravity: 'center',
+        blend: 'over',
       },
     ])
     .png()
