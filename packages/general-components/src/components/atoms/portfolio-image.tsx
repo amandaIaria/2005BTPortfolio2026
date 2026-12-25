@@ -47,7 +47,7 @@ export function PortfolioImage({
         transformer={transform}
         loading='lazy'
         operations={{
-          fit: 'cover',
+          fit: 'contain',
           fm: 'webp',
           q: 80,
         }}
