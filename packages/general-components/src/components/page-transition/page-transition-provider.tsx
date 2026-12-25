@@ -71,13 +71,16 @@ export function PageTransitionProvider({
         return;
       }
 
-      navigate({ to: href });
+      try {
+        await navigate({ to: href });
 
-      await waitForNextPaint();
+        await waitForNextPaint();
 
-      await animate(opacity, 0, FADE_TRANSITION);
-      setActive(false);
-      isRunningRef.current = false;
+        await animate(opacity, 0, FADE_TRANSITION);
+      } finally {
+        setActive(false);
+        isRunningRef.current = false;
+      }
     },
     [navigate, shouldReduceMotion, top, left, width, height, opacity],
   );
